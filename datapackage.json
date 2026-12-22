@@ -1,7 +1,7 @@
 {
   "name": "largest-us-cities",
   "title": "Largest US Cities by Population since 1790",
-  "description": "St. Louis was America's fourth-largest city in 1900 and has lost two-thirds of its people since 1950. The 100 largest US cities at every census since 1790, with rank, population and land area, plus yearly estimates since 2020.",
+  "description": "St. Louis was America's fourth-largest city in 1900 and has lost two-thirds of its people since 1950. The largest US cities at every census since 1790, 100 of them from 1840, with rank and population, plus yearly estimates since 2020.",
   "keywords": [
     "largest us cities",
     "us cities by population",
@@ -78,7 +78,7 @@
     {
       "path": "data/census-top-100.csv",
       "name": "census-top-100",
-      "title": "The 100 largest US cities at each census, 1790 to 2020",
+      "title": "The largest US cities at each census, 1790 to 2020 (up to 100)",
       "mediatype": "text/csv",
       "format": "csv",
       "encoding": "utf-8",

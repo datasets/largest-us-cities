@@ -1,4 +1,4 @@
-St. Louis was the fourth-largest city in the United States in 1900 and had about 857,000 people in 1950. It now has about 278,000. This dataset lists the 100 largest US cities at every census since 1790, with yearly estimates since 2020.
+St. Louis was the fourth-largest city in the United States in 1900 and had about 857,000 people in 1950. It now has about 278,000. This dataset lists the largest US cities at every census since 1790, 100 of them from 1840 on, with yearly estimates since 2020.
 
 Updated annually, after the Census Bureau's new city estimates in May (see Upkeep).
 
