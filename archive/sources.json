@@ -1,0 +1,236 @@
+{
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
+  "files": [
+    {
+      "name": "census-2000.csv (cdp)",
+      "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/18/query?where=POP100%3E%3D2500+AND+STATE%3C%2760%27&outFields=GEOID%2CNAME%2CBASENAME%2CSTATE%2CPOP100%2CAREALAND&returnGeometry=false&orderByFields=GEOID&f=json",
+      "bytes": 355306,
+      "sha256": "8b8a359486de52eb7c31d82a4c75c88f42c3c75bc2cbefbe9f94d17c56205426",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "census-2000.csv (place)",
+      "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/17/query?where=POP100%3E%3D2500+AND+STATE%3C%2760%27&outFields=GEOID%2CNAME%2CBASENAME%2CSTATE%2CPOP100%2CAREALAND&returnGeometry=false&orderByFields=GEOID&f=json",
+      "bytes": 829088,
+      "sha256": "4996afdb4b0938bbb9fc0c18c5c908f45b4b415cec35d033ef2ba672b7f50eed",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "census-2000.csv (town)",
+      "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/14/query?where=POP100%3E%3D2500+AND+STATE+IN+%28%2709%27%2C%2723%27%2C%2725%27%2C%2733%27%2C%2744%27%2C%2750%27%29&outFields=GEOID%2CNAME%2CBASENAME%2CSTATE%2CPOP100%2CAREALAND&returnGeometry=false&orderByFields=GEOID&f=json",
+      "bytes": 103940,
+      "sha256": "57ed2cedd7f2c5d3fe46a691627dcc2cf3daf3258728ef60f81da8b4b9e85e0e",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "census-2010.csv (cdp)",
+      "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/12/query?where=POP100%3E%3D2500+AND+STATE%3C%2760%27&outFields=GEOID%2CNAME%2CBASENAME%2CSTATE%2CPOP100%2CAREALAND&returnGeometry=false&orderByFields=GEOID&f=json",
+      "bytes": 385318,
+      "sha256": "9e7e9d42a31dc4cbeabb52766e2a8da3ac3ac3ba011e682248e8ee430963e782",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "census-2010.csv (place)",
+      "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/11/query?where=POP100%3E%3D2500+AND+STATE%3C%2760%27&outFields=GEOID%2CNAME%2CBASENAME%2CSTATE%2CPOP100%2CAREALAND&returnGeometry=false&orderByFields=GEOID&f=json",
+      "bytes": 873673,
+      "sha256": "dd7eee756cbdf2cd7bfc9c64a4e60b747142b147e11304f1880db2db9f33e7e2",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "census-2010.csv (town)",
+      "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/8/query?where=POP100%3E%3D2500+AND+STATE+IN+%28%2709%27%2C%2723%27%2C%2725%27%2C%2733%27%2C%2744%27%2C%2750%27%29&outFields=GEOID%2CNAME%2CBASENAME%2CSTATE%2CPOP100%2CAREALAND&returnGeometry=false&orderByFields=GEOID&f=json",
+      "bytes": 106669,
+      "sha256": "1d8cf613578070a18ad74d0470fb1de2855fdc34351ed03c894e457ed44b2063",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "census-2020.csv (cdp)",
+      "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/5/query?where=POP100%3E%3D2500+AND+STATE%3C%2760%27&outFields=GEOID%2CNAME%2CBASENAME%2CSTATE%2CPOP100%2CAREALAND&returnGeometry=false&orderByFields=GEOID&f=json",
+      "bytes": 418892,
+      "sha256": "3391fb01fefc81e3ab9072059923abedf4582a150aa7ce75e4e8f7aa4802ff21",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "census-2020.csv (place)",
+      "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/4/query?where=POP100%3E%3D2500+AND+STATE%3C%2760%27&outFields=GEOID%2CNAME%2CBASENAME%2CSTATE%2CPOP100%2CAREALAND&returnGeometry=false&orderByFields=GEOID&f=json",
+      "bytes": 887105,
+      "sha256": "b789d362675d2653f767fde9ea6014557f153159b7a5f1b862547ff88a73fac2",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "census-2020.csv (town)",
+      "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=POP100%3E%3D2500+AND+STATE+IN+%28%2709%27%2C%2723%27%2C%2725%27%2C%2733%27%2C%2744%27%2C%2750%27%29&outFields=GEOID%2CNAME%2CBASENAME%2CSTATE%2CPOP100%2CAREALAND&returnGeometry=false&orderByFields=GEOID&f=json",
+      "bytes": 106723,
+      "sha256": "c0919103d21a572ad7284157b2b1089bcf9fe7453b3742a135ccde1db09b90fd",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "estimates.csv (cut from sub-est2025.csv)",
+      "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv",
+      "bytes": 7464556,
+      "sha256": "e3508f5201465913476d4ddf91740f191f7977c9f2614a2a7e30b5fd22027934",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "pop-twps0027/tab01.txt",
+      "url": "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab01.txt",
+      "bytes": 40665,
+      "sha256": "86b831f9564521930b06c768a59cb9cef2db83bcf8ca004b47478adff8611dff",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "pop-twps0027/tab02.txt",
+      "url": "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab02.txt",
+      "bytes": 1903,
+      "sha256": "696f176e15fa769b6d6df5b98e0d7bf6024c17123051153f0744dbc78486d6ae",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "pop-twps0027/tab03.txt",
+      "url": "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab03.txt",
+      "bytes": 2465,
+      "sha256": "e535d78fe0ccb39e3674dafd58b071a02c30165c0c0afc779c93d26f2f8d6168",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "pop-twps0027/tab04.txt",
+      "url": "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab04.txt",
+      "bytes": 3272,
+      "sha256": "4ddcc2969bfbd91f2a62eba92c907c8c6ff168be7c568654ce2118dbd98f1318",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "pop-twps0027/tab05.txt",
+      "url": "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab05.txt",
+      "bytes": 4071,
+      "sha256": "9129b703990e5d244cf294ca5c23662ed1f6421fe1c15ddcb8cc79baf1a91dcf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "pop-twps0027/tab06.txt",
+      "url": "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab06.txt",
+      "bytes": 5812,
+      "sha256": "00a7cc884177ff01904441e8158d522f05b864e3ea3e82ac21567ce3bbc8d82e",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "pop-twps0027/tab07.txt",
+      "url": "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab07.txt",
+      "bytes": 6391,
+      "sha256": "deaba9886bc1cb38ff9f63909de0e6f4ae3098930c6b40f5b8a127bbc39736a8",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "pop-twps0027/tab08.txt",
+      "url": "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab08.txt",
+      "bytes": 6557,
+      "sha256": "2e5dfd2408c80087d6b2940f33d6583d7afd11fb9300bb08c908b31312b539e5",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "pop-twps0027/tab09.txt",
+      "url": "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab09.txt",
+      "bytes": 6391,
+      "sha256": "4eaa510b8accbddb1a12ab763d1cabb35cdabc0ee177fddd5d6200cda9315482",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "pop-twps0027/tab10.txt",
+      "url": "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab10.txt",
+      "bytes": 6392,
+      "sha256": "b2928640d5daa0896cf241915ad7a54a7e66ccaf22252f5e3141e125a8637e90",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "pop-twps0027/tab11.txt",
+      "url": "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab11.txt",
+      "bytes": 6392,
+      "sha256": "a1e36af27b0bf53493f5c4a2d2540e3b676be6e0f41a79eb6623972ef8fe8886",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "pop-twps0027/tab12.txt",
+      "url": "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab12.txt",
+      "bytes": 6392,
+      "sha256": "58b5b560fb25d3a8d66a2fdc416db89e07bdffbb30f043832db10a5c57cda371",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "pop-twps0027/tab13.txt",
+      "url": "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab13.txt",
+      "bytes": 6251,
+      "sha256": "e436fdf515b785335faabf8847ff9a31949d1bda9690ced3ac756706df932e91",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "pop-twps0027/tab14.txt",
+      "url": "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab14.txt",
+      "bytes": 6775,
+      "sha256": "4dc4d074627a93988f5117b95046eb48699a03130bc64d5c6ab45a184e833427",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "pop-twps0027/tab15.txt",
+      "url": "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab15.txt",
+      "bytes": 6958,
+      "sha256": "7e377eb267548882f67f68f3a4601619fb13c54c02842cfc08e6e86adf699d91",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "pop-twps0027/tab16.txt",
+      "url": "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab16.txt",
+      "bytes": 7175,
+      "sha256": "9013a673ad31a74a8c4df090bd97f3d8d5e3ffb86c637d74b8d5d53c17934ec8",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "pop-twps0027/tab17.txt",
+      "url": "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab17.txt",
+      "bytes": 7068,
+      "sha256": "69fdd2a93da8403db36ec0e9e663cfc796d96de8fbe3cec602d83f69681c6135",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "pop-twps0027/tab18.txt",
+      "url": "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab18.txt",
+      "bytes": 7068,
+      "sha256": "6562bfe0b7799f817f113f36af8df1d577bf443307d99ef3fe8d295044362ace",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "pop-twps0027/tab19.txt",
+      "url": "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab19.txt",
+      "bytes": 6990,
+      "sha256": "e89b2e23182f2027b3f887e154e56c76dc3fbfa58545eda85d3f8cadb51f5805",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "pop-twps0027/tab20.txt",
+      "url": "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab20.txt",
+      "bytes": 6990,
+      "sha256": "46317aaf1ebed0ac9b511cd1b2d8d748e7f0cb7b9d94eaca7b428410aba6ca14",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "pop-twps0027/tab21.txt",
+      "url": "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab21.txt",
+      "bytes": 6990,
+      "sha256": "bac3461708ef3c0fcc1edc9c06d654283360457b59832c45ab2bee6e2750d7d7",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "pop-twps0027/tab22.txt",
+      "url": "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab22.txt",
+      "bytes": 6990,
+      "sha256": "c46d474569822d1e9043229e2c9c67e8b43d200225d7f70bc1e854835423d896",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "pop-twps0027/tab23.txt",
+      "url": "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab23.txt",
+      "bytes": 23149,
+      "sha256": "d41d048d07062d2ca1d2c24f3e0198943c79937fed9516dc9dbc817dd0ace958",
+      "retrieved": "2026-12-22"
+    }
+  ]
+}

@@ -1,0 +1,2155 @@
+year,rank,city,state,population,land_area_sq_miles,name_as_published,fips
+1790,1,New York,NY,33131,,"New York city, NY",3651000
+1790,2,Philadelphia,PA,28522,,"Philadelphia city, PA",4260000
+1790,3,Boston,MA,18320,,"Boston town, MA",2507000
+1790,4,Charleston,SC,16359,,"Charleston city, SC",4513330
+1790,5,Baltimore,MD,13503,,"Baltimore town, MD",2404000
+1790,6,Northern Liberties,PA,9913,,"Northern Liberties township, PA",
+1790,7,Salem,MA,7921,,"Salem town, MA",2559105
+1790,8,Newport,RI,6716,,"Newport town, RI",4449960
+1790,9,Providence,RI,6380,,"Providence town, RI",4459000
+1790,10,Marblehead,MA,5661,,"Marblehead town, MA",2500938400
+1790,10,Southwark,PA,5661,,"Southwark district, PA",
+1790,12,Gloucester,MA,5317,,"Gloucester town, MA",2526150
+1790,13,Newburyport,MA,4837,,"Newburyport town, MA",2545245
+1790,14,Portsmouth,NH,4720,,"Portsmouth town, NH",3362900
+1790,15,Nantucket,MA,4620,,"Sherburne town (Nantucket), MA",2501943790
+1790,16,Middleborough,MA,4526,,"Middleborough town, MA",2502340850
+1790,17,New Haven,CT,4487,,"New Haven city, CT",0952000
+1790,18,Richmond,VA,3761,,"Richmond city, VA",5167000
+1790,19,Albany,NY,3498,,"Albany city, NY",3601000
+1790,20,Norfolk,VA,2959,,"Norfolk borough, VA",5157000
+1790,21,Petersburg,VA,2828,,"Petersburg town, VA",5161832
+1790,22,Alexandria,VA,2748,,"Alexandria town, VA",5101000
+1790,23,Hartford,CT,2683,,"Hartford city, CT",0937000
+1790,24,Hudson,NY,2584,,"Hudson city, NY",3635969
+1800,1,New York,NY,60515,,"New York city, NY",3651000
+1800,2,Philadelphia,PA,41220,,"Philadelphia city, PA",4260000
+1800,3,Baltimore,MD,26514,,"Baltimore city, MD",2404000
+1800,4,Boston,MA,24937,,"Boston town, MA",2507000
+1800,5,Charleston,SC,18824,,"Charleston city, SC",4513330
+1800,6,Northern Liberties,PA,10718,,"Northern Liberties township, PA",
+1800,7,Southwark,PA,9621,,"Southwark district, PA",
+1800,8,Salem,MA,9457,,"Salem town, MA",2559105
+1800,9,Providence,RI,7614,,"Providence town, RI",4459000
+1800,10,Norfolk,VA,6926,,"Norfolk borough, VA",5157000
+1800,11,Newport,RI,6739,,"Newport town, RI",4449960
+1800,12,Newburyport,MA,5946,,"Newburyport town, MA",2545245
+1800,13,Richmond,VA,5737,,"Richmond city, VA",5167000
+1800,14,Nantucket,MA,5617,,"Nantucket town, MA",2501943790
+1800,15,Portsmouth,NH,5339,,"Portsmouth town, NH",3362900
+1800,16,Gloucester,MA,5313,,"Gloucester town, MA",2526150
+1800,17,Albany,NY,5289,,"Albany city, NY",3601000
+1800,17,Schenectady,NY,5289,,"Schenectady city, NY",3665508
+1800,19,Marblehead,MA,5211,,"Marblehead town, MA",2500938400
+1800,20,New London,CT,5150,,"New London city, CT",0952280
+1800,21,Savannah,GA,5146,,"Savannah city, GA",1369000
+1800,22,Alexandria,VA,4971,,"Alexandria town, DC",5101000
+1800,23,Middleborough,MA,4458,,"Middleborough town, MA",2502340850
+1800,24,New Bedford,MA,4361,,"New Bedford town, MA",2545000
+1800,25,Lancaster,PA,4292,,"Lancaster borough, PA",4241216
+1800,26,New Haven,CT,4049,,"New Haven city, CT",0952000
+1800,27,Portland,ME,3704,,"Portland town, ME",2360545
+1800,28,Hudson,NY,3664,,"Hudson city, NY",3635969
+1800,29,Hartford,CT,3523,,"Hartford city, CT",0937000
+1800,30,Petersburg,VA,3521,,"Petersburg town, VA",5161832
+1800,31,Washington,DC,3210,,"Washington city, DC",1150000
+1800,32,Georgetown,DC,2993,,"Georgetown town, DC",
+1800,33,York,PA,2503,,"York borough, PA",4287048
+1810,1,New York,NY,96373,,"New York city, NY",3651000
+1810,2,Philadelphia,PA,53722,,"Philadelphia city, PA",4260000
+1810,3,Baltimore,MD,46555,,"Baltimore city, MD",2404000
+1810,4,Boston,MA,33787,,"Boston town, MA",2507000
+1810,5,Charleston,SC,24711,,"Charleston city, SC",4513330
+1810,6,Northern Liberties,PA,19874,,"Northern Liberties district, PA",
+1810,7,New Orleans,LA,17242,,"New Orleans city, LA",2255000
+1810,8,Southwark,PA,13707,,"Southwark district, PA",
+1810,9,Salem,MA,12613,,"Salem town, MA",2559105
+1810,10,Albany,NY,10762,,"Albany city, NY",3601000
+1810,11,Providence,RI,10071,,"Providence town, RI",4459000
+1810,12,Richmond,VA,9735,,"Richmond city, VA",5167000
+1810,13,Norfolk,VA,9193,,"Norfolk borough, VA",5157000
+1810,14,Washington,DC,8208,,"Washington city, DC",1150000
+1810,15,Newport,RI,7907,,"Newport town, RI",4449960
+1810,16,Newburyport,MA,7634,,"Newburyport town, MA",2545245
+1810,17,Alexandria,VA,7227,,"Alexandria town, DC",5101000
+1810,18,Portland,ME,7169,,"Portland town, ME",2360545
+1810,19,Portsmouth,NH,6934,,"Portsmouth town, NH",3362900
+1810,20,Nantucket,MA,6807,,"Nantucket town, MA",2501943790
+1810,21,Gloucester,MA,5943,,"Gloucester town, MA",2526150
+1810,22,Schenectady,NY,5903,,"Schenectady city, NY",3665508
+1810,23,Marblehead,MA,5900,,"Marblehead town, MA",2500938400
+1810,24,New Haven,CT,5772,,"New Haven city, CT",0952000
+1810,25,Petersburg,VA,5668,,"Petersburg town, VA",5161832
+1810,26,New Bedford,MA,5651,,"New Bedford town, MA",2545000
+1810,27,Lancaster,PA,5405,,"Lancaster borough, PA",4241216
+1810,28,Savannah,GA,5215,,"Savannah city, GA",1369000
+1810,29,Charlestown,MA,4959,,"Charlestown town, MA",
+1810,30,Georgetown,DC,4948,,"Georgetown town, DC",
+1810,31,Pittsburgh,PA,4768,,"Pittsburgh borough, PA",4261000
+1810,32,Beverly,MA,4608,,"Beverly town, MA",2505595
+1810,33,Brooklyn,NY,4402,,"Brooklyn town, NY",
+1810,34,Middleborough,MA,4400,,"Middleborough town, MA",2502340850
+1810,35,Lexington,KY,4326,,"Lexington town, KY",2146027
+1810,36,Plymouth,MA,4228,,"Plymouth town, MA",2502354310
+1810,37,Lynn,MA,4087,,"Lynn town, MA",2537490
+1810,38,Hudson,NY,4048,,"Hudson city, NY",3635969
+1810,39,Hartford,CT,3955,,"Hartford city, CT",0937000
+1810,40,Reading,PA,3462,,"Reading borough, PA",4263624
+1810,41,New London,CT,3238,,"New London city, CT",0952280
+1810,42,Trenton,NJ,3002,,"Trenton city, NJ",3474000
+1810,43,Elizabeth,NJ,2977,,"Elizabeth borough, NJ",3421000
+1810,44,Norwich,CT,2976,,"Norwich city, CT",0956200
+1810,45,York,PA,2847,,"York borough, PA",4287048
+1810,46,Cincinnati,OH,2540,,"Cincinnati town, OH",3915000
+1820,1,New York,NY,123706,,"New York city, NY",3651000
+1820,2,Philadelphia,PA,63802,,"Philadelphia city, PA",4260000
+1820,3,Baltimore,MD,62738,,"Baltimore city, MD",2404000
+1820,4,Boston,MA,43298,,"Boston town, MA",2507000
+1820,5,New Orleans,LA,27176,,"New Orleans city, LA",2255000
+1820,6,Charleston,SC,24780,,"Charleston city, SC",4513330
+1820,7,Northern Liberties,PA,19678,,"Northern Liberties district, PA",
+1820,8,Southwark,PA,14713,,"Southwark district, PA",
+1820,9,Washington,DC,13247,,"Washington city, DC",1150000
+1820,10,Salem,MA,12731,,"Salem town, MA",2559105
+1820,11,Albany,NY,12630,,"Albany city, NY",3601000
+1820,12,Richmond,VA,12067,,"Richmond city, VA",5167000
+1820,13,Providence,RI,11767,,"Providence town, RI",4459000
+1820,14,Cincinnati,OH,9642,,"Cincinnati city, OH",3915000
+1820,15,Portland,ME,8581,,"Portland town, ME",2360545
+1820,16,Norfolk,VA,8478,,"Norfolk borough, VA",5157000
+1820,17,Alexandria,VA,8218,,"Alexandria town, DC",5101000
+1820,18,Savannah,GA,7523,,"Savannah city, GA",1369000
+1820,19,Georgetown,DC,7360,,"Georgetown town, DC",
+1820,20,Portsmouth,NH,7327,,"Portsmouth town, NH",3362900
+1820,21,Newport,RI,7319,,"Newport town, RI",4449960
+1820,22,Nantucket,MA,7266,,"Nantucket town, MA",2501943790
+1820,23,Pittsburgh,PA,7248,,"Pittsburgh city, PA",4261000
+1820,24,Brooklyn,NY,7175,,"Brooklyn town, NY",
+1820,25,New Haven,CT,7147,,"New Haven city, CT",0952000
+1820,26,Kensington,PA,7118,,"Kensington district, PA",
+1820,27,Newburyport,MA,6852,,"Newburyport town, MA",2545245
+1820,28,Petersburg,VA,6690,,"Petersburg town, VA",5161832
+1820,29,Lancaster,PA,6633,,"Lancaster city, PA",4241216
+1820,30,Charlestown,MA,6591,,"Charlestown town, MA",
+1820,31,Gloucester,MA,6384,,"Gloucester town, MA",2526150
+1820,32,Marblehead,MA,5630,,"Marblehead town, MA",2500938400
+1820,33,Hudson,NY,5310,,"Hudson city, NY",3635969
+1820,34,Lexington,KY,5279,,"Lexington town, KY",2146027
+1820,35,Troy,NY,5264,,"Troy city, NY",3675484
+1820,36,Hartford,CT,4726,,"Hartford city, CT",0937000
+1820,37,Middleborough,MA,4687,,"Middleborough town, MA",2502340850
+1820,38,Taunton,MA,4520,,"Taunton town, MA",2569170
+1820,39,Lynn,MA,4515,,"Lynn town, MA",2537490
+1820,40,Plymouth,MA,4348,,"Plymouth town, MA",2502354310
+1820,41,Reading,PA,4332,,"Reading borough, PA",4263624
+1820,42,Beverly,MA,4283,,"Beverly town, MA",2505595
+1820,43,Roxbury,MA,4135,,"Roxbury town, MA",
+1820,44,Louisville,KY,4012,,"Louisville town, KY",2148006
+1820,45,New Bedford,MA,3947,,"New Bedford town, MA",2545000
+1820,46,Trenton,NJ,3942,,"Trenton city, NJ",3474000
+1820,47,Schenectady,NY,3939,,"Schenectady city, NY",3665508
+1820,48,New Bern,NC,3663,,"New Bern town, NC",3746340
+1820,49,Frederick,MD,3640,,"Frederick town, MD",2430325
+1820,50,York,PA,3545,,"York borough, PA",4287048
+1820,51,Fayetteville,NC,3532,,"Fayetteville town, NC",3722920
+1820,52,Elizabeth,NJ,3515,,"Elizabeth borough, NJ",3421000
+1820,53,Spring Garden,PA,3498,,"Spring Garden district, PA",
+1820,54,New London,CT,3330,,"New London city, CT",0952280
+1820,55,Harrisburg,PA,2990,,"Harrisburg borough, PA",4232800
+1820,56,Norwich,CT,2983,,"Norwich city, CT",0956200
+1820,57,Utica,NY,2972,,"Utica town, NY",3676540
+1820,58,Carlisle,PA,2908,,"Carlisle borough, PA",4211272
+1820,59,Raleigh,NC,2674,,"Raleigh city, NC",3755000
+1820,60,Wilmington,NC,2633,,"Wilmington town, NC",3774440
+1820,61,Middletown,CT,2618,,"Middletown city, CT",0947290
+1830,1,New York,NY,202589,,"New York city, NY",3651000
+1830,2,Baltimore,MD,80620,,"Baltimore city, MD",2404000
+1830,3,Philadelphia,PA,80462,,"Philadelphia city, PA",4260000
+1830,4,Boston,MA,61392,,"Boston city, MA",2507000
+1830,5,New Orleans,LA,46082,,"New Orleans city, LA",2255000
+1830,6,Charleston,SC,30289,,"Charleston city, SC",4513330
+1830,7,Northern Liberties,PA,28872,,"Northern Liberties district, PA",
+1830,8,Cincinnati,OH,24831,,"Cincinnati city, OH",3915000
+1830,9,Albany,NY,24209,,"Albany city, NY",3601000
+1830,10,Southwark,PA,20581,,"Southwark district, PA",
+1830,11,Washington,DC,18826,,"Washington city, DC",1150000
+1830,12,Providence,RI,16833,,"Providence town, RI",4459000
+1830,13,Richmond,VA,16060,,"Richmond city, VA",5167000
+1830,14,Salem,MA,13895,,"Salem town, MA",2559105
+1830,15,Kensington,PA,13394,,"Kensington district, PA",
+1830,16,Portland,ME,12598,,"Portland town, ME",2360545
+1830,17,Pittsburgh,PA,12568,,"Pittsburgh city, PA",4261000
+1830,18,Brooklyn,NY,12406,,"Brooklyn town, NY",
+1830,19,Troy,NY,11556,,"Troy city, NY",3675484
+1830,20,Spring Garden,PA,11140,,"Spring Garden district, PA",
+1830,21,Newark,NJ,10953,,"Newark township, NJ",3451000
+1830,22,Louisville,KY,10341,,"Louisville city, KY",2148006
+1830,23,New Haven,CT,10180,,"New Haven city, CT",0952000
+1830,24,Norfolk,VA,9814,,"Norfolk borough, VA",5157000
+1830,25,Rochester,NY,9207,,"Rochester town, NY",3663000
+1830,26,Charlestown,MA,8783,,"Charlestown town, MA",
+1830,27,Buffalo,NY,8668,,"Buffalo town, NY",3611000
+1830,28,Georgetown,DC,8441,,"Georgetown town, DC",
+1830,29,Utica,NY,8323,,"Utica town, NY",3676540
+1830,30,Petersburg,VA,8322,,"Petersburg town, VA",5161832
+1830,31,Alexandria,VA,8241,,"Alexandria town, DC",5101000
+1830,32,Portsmouth,NH,8026,,"Portsmouth town, NH",3362900
+1830,33,Newport,RI,8010,,"Newport town, RI",4449960
+1830,34,Lancaster,PA,7704,,"Lancaster city, PA",4241216
+1830,35,New Bedford,MA,7592,,"New Bedford town, MA",2545000
+1830,36,Gloucester,MA,7510,,"Gloucester town, MA",2526150
+1830,37,Savannah,GA,7303,,"Savannah city, GA",1369000
+1830,38,Nantucket,MA,7202,,"Nantucket town, MA",2501943790
+1830,39,Hartford,CT,7074,,"Hartford city, CT",0937000
+1830,40,Moyamensing,PA,6822,,"Moyamensing township, PA",
+1830,41,Springfield,MA,6784,,"Springfield town, MA",2567000
+1830,42,Augusta,GA,6710,,"Augusta city, GA",1304204
+1830,43,Lowell,MA,6474,,"Lowell town, MA",2537000
+1830,44,Newburyport,MA,6375,,"Newburyport town, MA",2545245
+1830,45,Lynn,MA,6138,,"Lynn town, MA",2537490
+1830,46,Cambridge,MA,6072,,"Cambridge town, MA",2511000
+1830,47,Taunton,MA,6042,,"Taunton town, MA",2569170
+1830,48,Lexington,KY,6026,,"Lexington town, KY",2146027
+1830,49,Reading,PA,5856,,"Reading borough, PA",4263624
+1830,50,Nashville,TN,5566,,"Nashville city, TN",4752006
+1830,51,Warwick,RI,5529,,"Warwick town, RI",4474300
+1830,52,Dover,NH,5449,,"Dover town, NH",3318820
+1830,53,Hudson,NY,5392,,"Hudson city, NY",3635969
+1830,54,Roxbury,MA,5247,,"Roxbury town, MA",
+1830,55,Marblehead,MA,5149,,"Marblehead town, MA",2500938400
+1830,56,Middleborough,MA,5008,,"Middleborough town, MA",2502340850
+1830,57,St. Louis,MO,4977,,"St. Louis city, MO",2965000
+1830,58,Plymouth,MA,4758,,"Plymouth town, MA",2502354310
+1830,59,Lynchburg,VA,4630,,"Lynchburg town, VA",5147672
+1830,60,Andover,MA,4530,,"Andover town, MA",2500901465
+1830,61,Frederick,MD,4427,,"Frederick town, MD",2430325
+1830,62,New London,CT,4335,,"New London city, CT",0952280
+1830,63,Harrisburg,PA,4312,,"Harrisburg borough, PA",4232800
+1830,64,Schenectady,NY,4268,,"Schenectady city, NY",3665508
+1830,65,Danvers,MA,4228,,"Danvers town, MA",2500916250
+1830,66,York,PA,4216,,"York borough, PA",4287048
+1830,67,Worcester,MA,4173,,"Worcester town, MA",2582000
+1830,68,Fall River,MA,4158,,"Fall River town, MA",2523000
+1830,69,Dorchester,MA,4074,,"Dorchester town, MA",
+1830,70,Beverly,MA,4073,,"Beverly town, MA",2505595
+1830,71,Trenton,NJ,3925,,"Trenton city, NJ",3474000
+1830,72,New Bern,NC,3796,,"New Bern town, NC",3746340
+1830,73,Wilmington,NC,3791,,"Wilmington town, NC",3774440
+1830,74,Carlisle,PA,3707,,"Carlisle borough, PA",4211272
+1830,75,Easton,PA,3529,,"Easton borough, PA",4221648
+1830,76,Elizabeth,NJ,3455,,"Elizabeth borough, NJ",3421000
+1830,77,Hagerstown,MD,3371,,"Hagerstown town, MD",2436075
+1830,78,Columbia,SC,3310,,"Columbia town, SC",4516000
+1830,79,Fredericksburg,VA,3308,,"Fredericksburg town, VA",5129744
+1830,80,Mobile,AL,3194,,"Mobile city, AL",0150000
+1830,81,Norwich,CT,3135,,"Norwich city, CT",0956200
+1830,82,Middletown,CT,3123,,"Middletown city, CT",0947290
+1830,83,Zanesville,OH,3094,,"Zanesville village, OH",3988084
+1830,84,Dayton,OH,2950,,"Dayton town, OH",3921000
+1830,85,Steubenville,OH,2937,,"Steubenville village, OH",3974608
+1830,86,Fayetteville,NC,2868,,"Fayetteville town, NC",3722920
+1830,87,Chillicothe,OH,2846,,"Chillicothe city, OH",3914184
+1830,88,Allegheny,PA,2801,,"Allegheny borough, PA",
+1830,89,Natchez,MS,2789,,"Natchez city, MS",2850440
+1830,90,Annapolis,MD,2623,,"Annapolis city, MD",2401600
+1840,1,New York,NY,312710,,"New York city, NY",3651000
+1840,2,Baltimore,MD,102313,,"Baltimore city, MD",2404000
+1840,3,New Orleans,LA,102193,,"New Orleans city, LA",2255000
+1840,4,Philadelphia,PA,93665,,"Philadelphia city, PA",4260000
+1840,5,Boston,MA,93383,,"Boston city, MA",2507000
+1840,6,Cincinnati,OH,46338,,"Cincinnati city, OH",3915000
+1840,7,Brooklyn,NY,36233,,"Brooklyn city, NY",
+1840,8,Northern Liberties,PA,34474,,"Northern Liberties district, PA",
+1840,9,Albany,NY,33721,,"Albany city, NY",3601000
+1840,10,Charleston,SC,29261,,"Charleston city, SC",4513330
+1840,11,Spring Garden,PA,27849,,"Spring Garden district, PA",
+1840,12,Southwark,PA,27548,,"Southwark district, PA",
+1840,13,Washington,DC,23364,,"Washington city, DC",1150000
+1840,14,Providence,RI,23171,,"Providence city, RI",4459000
+1840,15,Kensington,PA,22314,,"Kensington district, PA",
+1840,16,Louisville,KY,21210,,"Louisville city, KY",2148006
+1840,17,Pittsburgh,PA,21115,,"Pittsburgh city, PA",4261000
+1840,18,Lowell,MA,20796,,"Lowell city, MA",2537000
+1840,19,Rochester,NY,20191,,"Rochester city, NY",3663000
+1840,20,Richmond,VA,20153,,"Richmond city, VA",5167000
+1840,21,Troy,NY,19334,,"Troy city, NY",3675484
+1840,22,Buffalo,NY,18213,,"Buffalo city, NY",3611000
+1840,23,Newark,NJ,17290,,"Newark city, NJ",3451000
+1840,24,St. Louis,MO,16469,,"St. Louis city, MO",2965000
+1840,25,Portland,ME,15218,,"Portland city, ME",2360545
+1840,26,Salem,MA,15082,,"Salem city, MA",2559105
+1840,27,Moyamensing,PA,14573,,"Moyamensing township, PA",
+1840,28,New Haven,CT,12960,,"New Haven city, CT",0952000
+1840,29,Utica,NY,12782,,"Utica city, NY",3676540
+1840,30,Mobile,AL,12672,,"Mobile city, AL",0150000
+1840,31,New Bedford,MA,12087,,"New Bedford town, MA",2545000
+1840,32,Charlestown,MA,11484,,"Charlestown town, MA",
+1840,33,Savannah,GA,11214,,"Savannah city, GA",1369000
+1840,34,Petersburg,VA,11136,,"Petersburg town, VA",5161832
+1840,35,Springfield,MA,10985,,"Springfield town, MA",2567000
+1840,36,Norfolk,VA,10920,,"Norfolk borough, VA",5157000
+1840,37,Allegheny,PA,10089,,"Allegheny city, PA",
+1840,38,Hartford,CT,9468,,"Hartford city, CT",0937000
+1840,39,Lynn,MA,9367,,"Lynn town, MA",2537490
+1840,40,Detroit,MI,9102,,"Detroit city, MI",2622000
+1840,41,Roxbury,MA,9089,,"Roxbury town, MA",
+1840,42,Nantucket,MA,9012,,"Nantucket town, MA",2501943790
+1840,43,Bangor,ME,8627,,"Bangor city, ME",2302795
+1840,44,Alexandria,VA,8459,,"Alexandria town, DC",5101000
+1840,45,Lancaster,PA,8417,,"Lancaster city, PA",4241216
+1840,46,Reading,PA,8410,,"Reading borough, PA",4263624
+1840,47,Cambridge,MA,8409,,"Cambridge town, MA",2511000
+1840,48,Wilmington,DE,8367,,"Wilmington city, DE",1077580
+1840,49,Newport,RI,8333,,"Newport town, RI",4449960
+1840,50,Portsmouth,NH,7887,,"Portsmouth town, NH",3362900
+1840,51,Wheeling,WV,7885,,"Wheeling city, VA",5486452
+1840,52,Taunton,MA,7645,,"Taunton town, MA",2569170
+1840,53,Paterson,NJ,7596,,"Paterson township, NJ",3457000
+1840,54,Worcester,MA,7497,,"Worcester town, MA",2582000
+1840,55,Georgetown,DC,7312,,"Georgetown town, DC",
+1840,56,Newburyport,MA,7161,,"Newburyport town, MA",2545245
+1840,57,Lexington,KY,6997,,"Lexington city, KY",2146027
+1840,58,Nashville,TN,6929,,"Nashville city, TN",4752006
+1840,59,Schenectady,NY,6784,,"Schenectady city, NY",3665508
+1840,60,Fall River,MA,6738,,"Fall River town, MA",2523000
+1840,61,Warwick,RI,6726,,"Warwick town, RI",4474300
+1840,62,Portsmouth,VA,6477,,"Portsmouth town, VA",5164000
+1840,63,Dover,NH,6458,,"Dover town, NH",3318820
+1840,64,Augusta,GA,6403,,"Augusta city, GA",1304204
+1840,65,Lynchburg,VA,6395,,"Lynchburg town, VA",5147672
+1840,66,Gloucester,MA,6350,,"Gloucester town, MA",2526150
+1840,67,Cleveland,OH,6071,,"Cleveland city, OH",3916000
+1840,68,Dayton,OH,6067,,"Dayton town, OH",3921000
+1840,69,Nashua,NH,6054,,"Nashua town, NH",3350260
+1840,70,Columbus,OH,6048,,"Columbus city, OH",3918000
+1840,71,Harrisburg,PA,5980,,"Harrisburg borough, PA",4232800
+1840,72,Hudson,NY,5672,,"Hudson city, NY",3635969
+1840,73,Auburn,NY,5626,,"Auburn town, NY",3603078
+1840,74,Marblehead,MA,5575,,"Marblehead town, MA",2500938400
+1840,75,New London,CT,5519,,"New London city, CT",0952280
+1840,76,Wilmington,NC,5335,,"Wilmington town, NC",3774440
+1840,77,Augusta,ME,5314,,"Augusta town, ME",2302100
+1840,78,Plymouth,MA,5281,,"Plymouth town, MA",2502354310
+1840,79,Cumberland,RI,5225,,"Cumberland town, RI",4400720080
+1840,80,Andover,MA,5207,,"Andover town, MA",2500901465
+1840,81,Frederick,MD,5182,,"Frederick town, MD",2430325
+1840,82,Bath,ME,5141,,"Bath town, ME",2303355
+1840,83,Middleborough,MA,5085,,"Middleborough town, MA",2502340850
+1840,84,Gardiner,ME,5042,,"Gardiner town, ME",2327085
+1840,85,Danvers,MA,5020,,"Danvers town, MA",2500916250
+1840,86,Concord,NH,4897,,"Concord town, NH",3314200
+1840,87,Dorchester,MA,4875,,"Dorchester town, MA",
+1840,88,Easton,PA,4865,,"Easton borough, PA",4221648
+1840,89,York,PA,4779,,"York borough, PA",4287048
+1840,90,Zanesville,OH,4766,,"Zanesville village, OH",3988084
+1840,91,Beverly,MA,4689,,"Beverly town, MA",2505595
+1840,92,Chicago,IL,4470,,"Chicago city, IL",1714000
+1840,93,Carlisle,PA,4351,,"Carlisle borough, PA",4211272
+1840,94,Pottsville,PA,4345,,"Pottsville borough, PA",4262432
+1840,95,Columbia,SC,4340,,"Columbia town, SC",4516000
+1840,96,Haverhill,MA,4336,,"Haverhill town, MA",2529405
+1840,97,Barnstable,MA,4301,,"Barnstable town, MA",2503690
+1840,98,Fayetteville,NC,4285,,"Fayetteville town, NC",3722920
+1840,99,Steubenville,OH,4247,,"Steubenville village, OH",3974608
+1840,100,New Albany,IN,4226,,"New Albany city, IN",1852326
+1850,1,New York,NY,515547,,"New York city, NY",3651000
+1850,2,Baltimore,MD,169054,,"Baltimore city, MD",2404000
+1850,3,Boston,MA,136881,,"Boston city, MA",2507000
+1850,4,Philadelphia,PA,121376,,"Philadelphia city, PA",4260000
+1850,5,New Orleans,LA,116375,,"New Orleans city, LA",2255000
+1850,6,Cincinnati,OH,115435,,"Cincinnati city, OH",3915000
+1850,7,Brooklyn,NY,96838,,"Brooklyn city, NY",
+1850,8,St. Louis,MO,77860,,"St. Louis city, MO",2965000
+1850,9,Spring Garden,PA,58894,,"Spring Garden district, PA",
+1850,10,Albany,NY,50763,,"Albany city, NY",3601000
+1850,11,Northern Liberties,PA,47223,,"Northern Liberties district, PA",
+1850,12,Kensington,PA,46774,,"Kensington district, PA",
+1850,13,Pittsburgh,PA,46601,,"Pittsburgh city, PA",4261000
+1850,14,Louisville,KY,43194,,"Louisville city, KY",2148006
+1850,15,Charleston,SC,42985,,"Charleston city, SC",4513330
+1850,16,Buffalo,NY,42261,,"Buffalo city, NY",3611000
+1850,17,Providence,RI,41513,,"Providence city, RI",4459000
+1850,18,Washington,DC,40001,,"Washington city, DC",1150000
+1850,19,Newark,NJ,38894,,"Newark city, NJ",3451000
+1850,20,Southwark,PA,38799,,"Southwark district, PA",
+1850,21,Rochester,NY,36403,,"Rochester city, NY",3663000
+1850,22,Lowell,MA,33383,,"Lowell city, MA",2537000
+1850,23,Williamsburgh,NY,30780,,"Williamsburgh town, NY",
+1850,24,Chicago,IL,29963,,"Chicago city, IL",1714000
+1850,25,Troy,NY,28785,,"Troy city, NY",3675484
+1850,26,Richmond,VA,27570,,"Richmond city, VA",5167000
+1850,27,Moyamensing,PA,26979,,"Moyamensing district, PA",
+1850,28,Syracuse,NY,22271,,"Syracuse city, NY",3673000
+1850,29,Allegheny,PA,21262,,"Allegheny city, PA",
+1850,30,Detroit,MI,21019,,"Detroit city, MI",2622000
+1850,31,Portland,ME,20815,,"Portland city, ME",2360545
+1850,32,Mobile,AL,20515,,"Mobile city, AL",0150000
+1850,33,New Haven,CT,20345,,"New Haven city, CT",0952000
+1850,34,Salem,MA,20264,,"Salem city, MA",2559105
+1850,35,Milwaukee,WI,20061,,"Milwaukee city, WI",5553000
+1850,36,Roxbury,MA,18364,,"Roxbury city, MA",
+1850,37,Columbus,OH,17882,,"Columbus city, OH",3918000
+1850,38,Utica,NY,17565,,"Utica city, NY",3676540
+1850,39,Charlestown,MA,17216,,"Charlestown city, MA",
+1850,40,Worcester,MA,17049,,"Worcester city, MA",2582000
+1850,41,Cleveland,OH,17034,,"Cleveland city, OH",3916000
+1850,42,New Bedford,MA,16443,,"New Bedford city, MA",2545000
+1850,43,Reading,PA,15743,,"Reading city, PA",4263624
+1850,44,Savannah,GA,15312,,"Savannah city, GA",1369000
+1850,45,Cambridge,MA,15215,,"Cambridge city, MA",2511000
+1850,46,Bangor,ME,14432,,"Bangor city, ME",2302795
+1850,47,Norfolk,VA,14326,,"Norfolk city, VA",5157000
+1850,48,Lynn,MA,14257,,"Lynn city, MA",2537490
+1850,49,Lafayette (old),LA,14190,,"Lafayette city (old), LA",
+1850,50,Petersburg,VA,14010,,"Petersburg city, VA",5161832
+1850,51,Wilmington,DE,13979,,"Wilmington city, DE",1077580
+1850,52,Manchester,NH,13932,,"Manchester city, NH",3345140
+1850,53,Hartford,CT,13555,,"Hartford city, CT",0937000
+1850,54,Lancaster,PA,12369,,"Lancaster city, PA",4241216
+1850,55,Oswego,NY,12205,,"Oswego city, NY",3655574
+1850,56,Springfield,MA,11766,,"Springfield town, MA",2567000
+1850,57,Fall River,MA,11524,,"Fall River town, MA",2523000
+1850,58,Poughkeepsie,NY,11511,,"Poughkeepsie village, NY",3659641
+1850,59,Wheeling,WV,11435,,"Wheeling city, VA",5486452
+1850,60,Paterson,NJ,11334,,"Paterson township, NJ",3457000
+1850,61,Dayton,OH,10977,,"Dayton city, OH",3921000
+1850,62,Taunton,MA,10441,,"Taunton town, MA",2569170
+1850,63,Nashville,TN,10165,,"Nashville city, TN",4752006
+1850,64,Portsmouth,NH,9738,,"Portsmouth city, NH",3362900
+1850,65,Newburyport,MA,9572,,"Newburyport town, MA",2545245
+1850,66,Newport,RI,9563,,"Newport town, RI",4449960
+1850,67,Auburn,NY,9548,,"Auburn city, NY",3603078
+1850,68,Camden,NJ,9479,,"Camden city, NJ",3410000
+1850,69,Augusta,GA,9448,,"Augusta city, GA",1304204
+1850,70,Covington,KY,9408,,"Covington city, KY",2117848
+1850,71,New London,CT,8991,,"New London city, CT",0952280
+1850,72,Schenectady,NY,8921,,"Schenectady city, NY",3665508
+1850,73,Memphis,TN,8841,,"Memphis city, TN",4748000
+1850,74,Alexandria,VA,8734,,"Alexandria town, VA",5101000
+1850,75,Montgomery,AL,8728,,"Montgomery city, AL",0151000
+1850,76,Portsmouth,VA,8626,,"Portsmouth town, VA",5164000
+1850,77,Concord,NH,8576,,"Concord town, NH",3314200
+1850,78,Nantucket,MA,8452,,"Nantucket town, MA",2501943790
+1850,79,Georgetown,DC,8366,,"Georgetown town, DC",
+1850,80,Chicopee,MA,8291,,"Chicopee town, MA",2513660
+1850,81,Lawrence,MA,8282,,"Lawrence town, MA",2534550
+1850,82,Augusta,ME,8225,,"Augusta city, ME",2302100
+1850,83,Dover,NH,8196,,"Dover town, NH",3318820
+1850,84,New Albany,IN,8181,,"New Albany city, IN",1852326
+1850,85,Lexington,KY,8159,,"Lexington city, KY",2146027
+1850,86,Danvers,MA,8109,,"Danvers town, MA",2500916250
+1850,87,Indianapolis,IN,8091,,"Indianapolis city, IN",1836003
+1850,88,Lynchburg,VA,8071,,"Lynchburg town, VA",5147672
+1850,89,Bath,ME,8020,,"Bath city, ME",2303355
+1850,90,Madison,IN,8012,,"Madison city, IN",1845990
+1850,91,Dorchester,MA,7969,,"Dorchester town, MA",
+1850,92,Zanesville,OH,7929,,"Zanesville city, OH",3988084
+1850,93,Harrisburg,PA,7834,,"Harrisburg borough, PA",4232800
+1850,94,Gloucester,MA,7786,,"Gloucester town, MA",2526150
+1850,95,Warwick,RI,7740,,"Warwick town, RI",4474300
+1850,96,North Providence,RI,7680,,"North Providence town, RI",4400751760
+1850,97,Watervliet,NY,7564,,"West Troy town (Watervliet), NY",3678674
+1850,98,Pottsville,PA,7515,,"Pottsville borough, PA",4262432
+1850,99,Wilmington,NC,7264,,"Wilmington town, NC",3774440
+1850,100,Easton,PA,7250,,"Easton borough, PA",4221648
+1860,1,New York,NY,813669,,"New York city, NY",3651000
+1860,2,Philadelphia,PA,565529,,"Philadelphia city, PA",4260000
+1860,3,Brooklyn,NY,266661,,"Brooklyn city, NY",
+1860,4,Baltimore,MD,212418,,"Baltimore city, MD",2404000
+1860,5,Boston,MA,177840,,"Boston city, MA",2507000
+1860,6,New Orleans,LA,168675,,"New Orleans city, LA",2255000
+1860,7,Cincinnati,OH,161044,,"Cincinnati city, OH",3915000
+1860,8,St. Louis,MO,160773,,"St. Louis city, MO",2965000
+1860,9,Chicago,IL,112172,,"Chicago city, IL",1714000
+1860,10,Buffalo,NY,81129,,"Buffalo city, NY",3611000
+1860,11,Newark,NJ,71941,,"Newark city, NJ",3451000
+1860,12,Louisville,KY,68033,,"Louisville city, KY",2148006
+1860,13,Albany,NY,62367,,"Albany city, NY",3601000
+1860,14,Washington,DC,61122,,"Washington city, DC",1150000
+1860,15,San Francisco,CA,56802,,"San Francisco city, CA",0667000
+1860,16,Providence,RI,50666,,"Providence city, RI",4459000
+1860,17,Pittsburgh,PA,49221,,"Pittsburgh city, PA",4261000
+1860,18,Rochester,NY,48204,,"Rochester city, NY",3663000
+1860,19,Detroit,MI,45619,,"Detroit city, MI",2622000
+1860,20,Milwaukee,WI,45246,,"Milwaukee city, WI",5553000
+1860,21,Cleveland,OH,43417,,"Cleveland city, OH",3916000
+1860,22,Charleston,SC,40522,,"Charleston city, SC",4513330
+1860,23,New Haven,CT,39267,,"New Haven city, CT",0952000
+1860,24,Troy,NY,39235,,"Troy city, NY",3675484
+1860,25,Richmond,VA,37910,,"Richmond city, VA",5167000
+1860,26,Lowell,MA,36827,,"Lowell city, MA",2537000
+1860,27,Mobile,AL,29258,,"Mobile city, AL",0150000
+1860,28,Jersey City,NJ,29226,,"Jersey City city, NJ",3436000
+1860,29,Allegheny,PA,28702,,"Allegheny city, PA",
+1860,30,Syracuse,NY,28119,,"Syracuse city, NY",3673000
+1860,31,Hartford,CT,26917,,"Hartford city, CT",0937000
+1860,32,Portland,ME,26341,,"Portland city, ME",2360545
+1860,33,Cambridge,MA,26060,,"Cambridge city, MA",2511000
+1860,34,Roxbury,MA,25137,,"Roxbury city, MA",
+1860,35,Charlestown,MA,25065,,"Charlestown city, MA",
+1860,36,Worcester,MA,24960,,"Worcester city, MA",2582000
+1860,37,Reading,PA,23162,,"Reading city, PA",4263624
+1860,38,Memphis,TN,22623,,"Memphis city, TN",4748000
+1860,39,Utica,NY,22529,,"Utica city, NY",3676540
+1860,40,New Bedford,MA,22300,,"New Bedford city, MA",2545000
+1860,41,Savannah,GA,22292,,"Savannah city, GA",1369000
+1860,42,Salem,MA,22252,,"Salem city, MA",2559105
+1860,43,Wilmington,DE,21258,,"Wilmington city, DE",1077580
+1860,44,Manchester,NH,20107,,"Manchester city, NH",3345140
+1860,45,Dayton,OH,20081,,"Dayton city, OH",3921000
+1860,46,Paterson,NJ,19586,,"Paterson city, NJ",3457000
+1860,47,Lynn,MA,19083,,"Lynn city, MA",2537490
+1860,48,Indianapolis,IN,18611,,"Indianapolis city, IN",1836003
+1860,49,Columbus,OH,18554,,"Columbus city, OH",3918000
+1860,50,Petersburg,VA,18266,,"Petersburg city, VA",5161832
+1860,51,Lawrence,MA,17639,,"Lawrence city, MA",2534550
+1860,52,Lancaster,PA,17603,,"Lancaster city, PA",4241216
+1860,53,Trenton,NJ,17228,,"Trenton city, NJ",3474000
+1860,54,Nashville,TN,16988,,"Nashville city, TN",4752006
+1860,55,Oswego,NY,16816,,"Oswego city, NY",3655574
+1860,56,Covington,KY,16471,,"Covington city, KY",2117848
+1860,57,Bangor,ME,16407,,"Bangor city, ME",2302795
+1860,58,Taunton,MA,15376,,"Taunton town, MA",2569170
+1860,59,Springfield,MA,15199,,"Springfield city, MA",2567000
+1860,60,Poughkeepsie,NY,14726,,"Poughkeepsie city, NY",3659641
+1860,61,Norfolk,VA,14620,,"Norfolk city, VA",5157000
+1860,62,Camden,NJ,14358,,"Camden city, NJ",3410000
+1860,63,Wheeling,WV,14083,,"Wheeling city, VA",5486452
+1860,64,Norwich,CT,14048,,"Norwich city, CT",0956200
+1860,65,Peoria,IL,14045,,"Peoria city, IL",1759000
+1860,66,Fall River,MA,14026,,"Fall River city, MA",2523000
+1860,67,Sacramento,CA,13785,,"Sacramento city, CA",0664000
+1860,68,Toledo,OH,13768,,"Toledo city, OH",3977000
+1860,69,Quincy,IL,13718,,"Quincy city, IL",1762367
+1860,70,Harrisburg,PA,13405,,"Harrisburg city, PA",4232800
+1860,71,Newburyport,MA,13401,,"Newburyport city, MA",2545245
+1860,72,Chelsea,MA,13395,,"Chelsea city, MA",2513205
+1860,73,Dubuque,IA,13000,,"Dubuque city, IA",1922395
+1860,74,Alexandria,VA,12652,,"Alexandria city, VA",5101000
+1860,75,New Albany,IN,12647,,"New Albany city, IN",1852326
+1860,76,Newburgh,NY,12578,,"Newburgh village, NY",3650034
+1860,77,Augusta,GA,12493,,"Augusta city, GA",1304204
+1860,78,Bridgeport,CT,12106,,"Bridgeport city, CT",0908000
+1860,79,North Providence,RI,11818,,"North Providence town, RI",4400751760
+1860,80,Elizabeth,NJ,11567,,"Elizabeth city, NJ",3421000
+1860,81,Evansville,IN,11484,,"Evansville city, IN",1822000
+1860,82,Davenport,IA,11267,,"Davenport city, IA",1919000
+1860,83,New Brunswick,NJ,11256,,"New Brunswick city, NJ",3451210
+1860,84,Auburn,NY,10986,,"Auburn city, NY",3603078
+1860,85,Gloucester,MA,10904,,"Gloucester town, MA",2526150
+1860,86,Concord,NH,10896,,"Concord city, NH",3314200
+1860,87,Lockport,NY,10871,,"Lockport village, NY",3643082
+1860,88,Newport,RI,10508,,"Newport city, RI",4449960
+1860,89,St. Paul,MN,10401,,"St. Paul city, MN",2758000
+1860,90,New London,CT,10115,,"New London city, CT",0952280
+1860,91,Nashua,NH,10065,,"Nashua city, NH",3350260
+1860,92,Newport,KY,10046,,"Newport city, KY",2155884
+1860,93,Waterbury,CT,10004,,"Waterbury city, CT",0980000
+1860,94,Haverhill,MA,9995,,"Haverhill town, MA",2529405
+1860,95,Dorchester,MA,9769,,"Dorchester town, MA",
+1860,96,Hoboken,NJ,9662,,"Hoboken city, NJ",3432250
+1860,97,Columbus,GA,9621,,"Columbus city, GA",1319000
+1860,98,Schenectady,NY,9579,,"Schenectady city, NY",3665508
+1860,99,Atlanta,GA,9554,,"Atlanta city, GA",1304000
+1860,100,Wilmington,NC,9552,,"Wilmington town, NC",3774440
+1870,1,New York,NY,942292,,"New York city, NY",3651000
+1870,2,Philadelphia,PA,674022,,"Philadelphia city, PA",4260000
+1870,3,Brooklyn,NY,396099,,"Brooklyn city, NY",
+1870,4,St. Louis,MO,310864,,"St. Louis city, MO",2965000
+1870,5,Chicago,IL,298977,,"Chicago city, IL",1714000
+1870,6,Baltimore,MD,267354,,"Baltimore city, MD",2404000
+1870,7,Boston,MA,250526,,"Boston city, MA",2507000
+1870,8,Cincinnati,OH,216239,,"Cincinnati city, OH",3915000
+1870,9,New Orleans,LA,191418,,"New Orleans city, LA",2255000
+1870,10,San Francisco,CA,149473,,"San Francisco city, CA",0667000
+1870,11,Buffalo,NY,117714,,"Buffalo city, NY",3611000
+1870,12,Washington,DC,109199,,"Washington city, DC",1150000
+1870,13,Newark,NJ,105059,,"Newark city, NJ",3451000
+1870,14,Louisville,KY,100753,,"Louisville city, KY",2148006
+1870,15,Cleveland,OH,92829,,"Cleveland city, OH",3916000
+1870,16,Pittsburgh,PA,86076,,"Pittsburgh city, PA",4261000
+1870,17,Jersey City,NJ,82546,,"Jersey City city, NJ",3436000
+1870,18,Detroit,MI,79577,,"Detroit city, MI",2622000
+1870,19,Milwaukee,WI,71440,,"Milwaukee city, WI",5553000
+1870,20,Albany,NY,69422,,"Albany city, NY",3601000
+1870,21,Providence,RI,68904,,"Providence city, RI",4459000
+1870,22,Rochester,NY,62386,,"Rochester city, NY",3663000
+1870,23,Allegheny,PA,53180,,"Allegheny city, PA",
+1870,24,Richmond,VA,51038,,"Richmond city, VA",5167000
+1870,25,New Haven,CT,50840,,"New Haven city, CT",0952000
+1870,26,Charleston,SC,48956,,"Charleston city, SC",4513330
+1870,27,Indianapolis,IN,48244,,"Indianapolis city, IN",1836003
+1870,28,Troy,NY,46465,,"Troy city, NY",3675484
+1870,29,Syracuse,NY,43051,,"Syracuse city, NY",3673000
+1870,30,Worcester,MA,41105,,"Worcester city, MA",2582000
+1870,31,Lowell,MA,40928,,"Lowell city, MA",2537000
+1870,32,Memphis,TN,40226,,"Memphis city, TN",4748000
+1870,33,Cambridge,MA,39634,,"Cambridge city, MA",2511000
+1870,34,Hartford,CT,37180,,"Hartford city, CT",0937000
+1870,35,Scranton,PA,35092,,"Scranton city, PA",4269000
+1870,36,Reading,PA,33930,,"Reading city, PA",4263624
+1870,37,Paterson,NJ,33579,,"Paterson city, NJ",3457000
+1870,38,Kansas City,MO,32260,,"Kansas City city, MO",2938000
+1870,39,Mobile,AL,32034,,"Mobile city, AL",0150000
+1870,40,Toledo,OH,31584,,"Toledo city, OH",3977000
+1870,41,Portland,ME,31413,,"Portland city, ME",2360545
+1870,42,Columbus,OH,31274,,"Columbus city, OH",3918000
+1870,43,Wilmington,DE,30841,,"Wilmington city, DE",1077580
+1870,44,Dayton,OH,30473,,"Dayton city, OH",3921000
+1870,45,Lawrence,MA,28921,,"Lawrence city, MA",2534550
+1870,46,Utica,NY,28804,,"Utica city, NY",3676540
+1870,47,Charlestown,MA,28323,,"Charlestown city, MA",
+1870,48,Savannah,GA,28235,,"Savannah city, GA",1369000
+1870,49,Lynn,MA,28233,,"Lynn city, MA",2537490
+1870,50,Fall River,MA,26766,,"Fall River city, MA",2523000
+1870,51,Springfield,MA,26703,,"Springfield city, MA",2567000
+1870,52,Nashville,TN,25865,,"Nashville city, TN",4752006
+1870,53,Covington,KY,24505,,"Covington city, KY",2117848
+1870,54,Salem,MA,24117,,"Salem city, MA",2559105
+1870,55,Quincy,IL,24052,,"Quincy city, IL",1762367
+1870,56,Manchester,NH,23536,,"Manchester city, NH",3345140
+1870,57,Harrisburg,PA,23104,,"Harrisburg city, PA",4232800
+1870,58,Trenton,NJ,22874,,"Trenton city, NJ",3474000
+1870,59,Peoria,IL,22849,,"Peoria city, IL",1759000
+1870,60,Evansville,IN,21830,,"Evansville city, IN",1822000
+1870,61,Atlanta,GA,21789,,"Atlanta city, GA",1304000
+1870,62,New Bedford,MA,21320,,"New Bedford city, MA",2545000
+1870,63,Oswego,NY,20910,,"Oswego city, NY",3655574
+1870,64,Elizabeth,NJ,20832,,"Elizabeth city, NJ",3421000
+1870,65,North Providence,RI,20495,,"North Providence town, RI",4400751760
+1870,66,Hoboken,NJ,20297,,"Hoboken city, NJ",3432250
+1870,67,Lancaster,PA,20233,,"Lancaster city, PA",4241216
+1870,68,Poughkeepsie,NY,20080,,"Poughkeepsie city, NY",3659641
+1870,69,Camden,NJ,20045,,"Camden city, NJ",3410000
+1870,70,Davenport,IA,20038,,"Davenport city, IA",1919000
+1870,71,St. Paul,MN,20030,,"St. Paul city, MN",2758000
+1870,72,Erie,PA,19646,,"Erie city, PA",4224000
+1870,73,St. Joseph,MO,19565,,"St. Joseph city, MO",2964550
+1870,74,Wheeling,WV,19280,,"Wheeling city, WV",5486452
+1870,75,Norfolk,VA,19229,,"Norfolk city, VA",5157000
+1870,76,Bridgeport,CT,18969,,"Bridgeport city, CT",0908000
+1870,77,Petersburg,VA,18950,,"Petersburg city, VA",5161832
+1870,78,Taunton,MA,18629,,"Taunton city, MA",2569170
+1870,79,Chelsea,MA,18547,,"Chelsea city, MA",2513205
+1870,80,Dubuque,IA,18434,,"Dubuque city, IA",1922395
+1870,81,Bangor,ME,18289,,"Bangor city, ME",2302795
+1870,82,Leavenworth,KS,17873,,"Leavenworth city, KS",2039000
+1870,83,Fort Wayne,IN,17718,,"Fort Wayne city, IN",1825000
+1870,84,Springfield,IL,17364,,"Springfield city, IL",1772000
+1870,85,Auburn,NY,17225,,"Auburn city, NY",3603078
+1870,86,Newburgh,NY,17014,,"Newburgh city, NY",3650034
+1870,87,Norwich,CT,16653,,"Norwich city, CT",0956200
+1870,88,Grand Rapids,MI,16507,,"Grand Rapids city, MI",2634000
+1870,89,Sacramento,CA,16283,,"Sacramento city, CA",0664000
+1870,90,Terre Haute,IN,16103,,"Terre Haute city, IN",1875428
+1870,91,Omaha,NE,16083,,"Omaha city, NE",3137000
+1870,92,Williamsport,PA,16030,,"Williamsport city, PA",4285312
+1870,93,Elmira,NY,15863,,"Elmira city, NY",3624229
+1870,94,New Albany,IN,15396,,"New Albany city, IN",1852326
+1870,95,Augusta,GA,15389,,"Augusta city, GA",1304204
+1870,95,Gloucester,MA,15389,,"Gloucester town, MA",2526150
+1870,97,Cohoes,NY,15357,,"Cohoes city, NY",3616749
+1870,98,Newport,KY,15087,,"Newport city, KY",2155884
+1870,99,New Brunswick,NJ,15058,,"New Brunswick city, NJ",3451210
+1870,100,Burlington,IA,14930,,"Burlington city, IA",1909550
+1880,1,New York,NY,1206299,,"New York city, NY",3651000
+1880,2,Philadelphia,PA,847170,,"Philadelphia city, PA",4260000
+1880,3,Brooklyn,NY,566663,,"Brooklyn city, NY",
+1880,4,Chicago,IL,503185,,"Chicago city, IL",1714000
+1880,5,Boston,MA,362839,,"Boston city, MA",2507000
+1880,6,St. Louis,MO,350518,,"St. Louis city, MO",2965000
+1880,7,Baltimore,MD,332313,,"Baltimore city, MD",2404000
+1880,8,Cincinnati,OH,255139,,"Cincinnati city, OH",3915000
+1880,9,San Francisco,CA,233959,,"San Francisco city, CA",0667000
+1880,10,New Orleans,LA,216090,,"New Orleans city, LA",2255000
+1880,11,Cleveland,OH,160146,,"Cleveland city, OH",3916000
+1880,12,Pittsburgh,PA,156389,,"Pittsburgh city, PA",4261000
+1880,13,Buffalo,NY,155134,,"Buffalo city, NY",3611000
+1880,14,Washington,DC,147293,,"Washington city, DC",1150000
+1880,15,Newark,NJ,136508,,"Newark city, NJ",3451000
+1880,16,Louisville,KY,123758,,"Louisville city, KY",2148006
+1880,17,Jersey City,NJ,120722,,"Jersey City city, NJ",3436000
+1880,18,Detroit,MI,116340,,"Detroit city, MI",2622000
+1880,19,Milwaukee,WI,115587,,"Milwaukee city, WI",5553000
+1880,20,Providence,RI,104857,,"Providence city, RI",4459000
+1880,21,Albany,NY,90758,,"Albany city, NY",3601000
+1880,22,Rochester,NY,89366,,"Rochester city, NY",3663000
+1880,23,Allegheny,PA,78682,,"Allegheny city, PA",
+1880,24,Indianapolis,IN,75056,,"Indianapolis city, IN",1836003
+1880,25,Richmond,VA,63600,,"Richmond city, VA",5167000
+1880,26,New Haven,CT,62882,,"New Haven city, CT",0952000
+1880,27,Lowell,MA,59475,,"Lowell city, MA",2537000
+1880,28,Worcester,MA,58291,,"Worcester city, MA",2582000
+1880,29,Troy,NY,56747,,"Troy city, NY",3675484
+1880,30,Kansas City,MO,55785,,"Kansas City city, MO",2938000
+1880,31,Cambridge,MA,52669,,"Cambridge city, MA",2511000
+1880,32,Syracuse,NY,51792,,"Syracuse city, NY",3673000
+1880,33,Columbus,OH,51647,,"Columbus city, OH",3918000
+1880,34,Paterson,NJ,51031,,"Paterson city, NJ",3457000
+1880,35,Toledo,OH,50137,,"Toledo city, OH",3977000
+1880,36,Charleston,SC,49984,,"Charleston city, SC",4513330
+1880,37,Fall River,MA,48961,,"Fall River city, MA",2523000
+1880,38,Minneapolis,MN,46887,,"Minneapolis city, MN",2743000
+1880,39,Scranton,PA,45850,,"Scranton city, PA",4269000
+1880,40,Nashville,TN,43350,,"Nashville city, TN",4752006
+1880,41,Reading,PA,43278,,"Reading city, PA",4263624
+1880,42,Wilmington,DE,42478,,"Wilmington city, DE",1077580
+1880,43,Hartford,CT,42015,,"Hartford city, CT",0937000
+1880,44,Camden,NJ,41659,,"Camden city, NJ",3410000
+1880,45,St. Paul,MN,41473,,"St. Paul city, MN",2758000
+1880,46,Lawrence,MA,39151,,"Lawrence city, MA",2534550
+1880,47,Dayton,OH,38678,,"Dayton city, OH",3921000
+1880,48,Lynn,MA,38274,,"Lynn city, MA",2537490
+1880,49,Atlanta,GA,37409,,"Atlanta city, GA",1304000
+1880,50,Denver,CO,35629,,"Denver city, CO",0820000
+1880,51,Oakland,CA,34555,,"Oakland city, CA",0653000
+1880,52,Utica,NY,33914,,"Utica city, NY",3676540
+1880,53,Portland,ME,33810,,"Portland city, ME",2360545
+1880,54,Memphis,TN,33592,,"Memphis city, TN",4748000
+1880,55,Springfield,MA,33340,,"Springfield city, MA",2567000
+1880,56,Manchester,NH,32630,,"Manchester city, NH",3345140
+1880,57,St. Joseph,MO,32431,,"St. Joseph city, MO",2964550
+1880,58,Grand Rapids,MI,32016,,"Grand Rapids city, MI",2634000
+1880,59,Hoboken,NJ,30999,,"Hoboken city, NJ",3432250
+1880,60,Harrisburg,PA,30762,,"Harrisburg city, NJ",4232800
+1880,61,Wheeling,WV,30737,,"Wheeling city, WV",5486452
+1880,62,Savannah,GA,30709,,"Savannah city, GA",1369000
+1880,63,Omaha,NE,30518,,"Omaha city, NE",3137000
+1880,64,Trenton,NJ,29910,,"Trenton city, NJ",3474000
+1880,65,Covington,KY,29720,,"Covington city, KY",2117848
+1880,66,Evansville,IN,29280,,"Evansville city, IN",1822000
+1880,67,Peoria,IL,29259,,"Peoria city, IL",1759000
+1880,68,Mobile,AL,29132,,"Mobile city, AL",0150000
+1880,69,Elizabeth,NJ,28229,,"Elizabeth city, NJ",3421000
+1880,70,Erie,PA,27737,,"Erie city, PA",4224000
+1880,71,Bridgeport,CT,27643,,"Bridgeport city, CT",0908000
+1880,72,Salem,MA,27563,,"Salem city, MA",2559105
+1880,73,Quincy,IL,27268,,"Quincy city, IL",1762367
+1880,74,Fort Wayne,IN,26880,,"Fort Wayne city, IN",1825000
+1880,75,New Bedford,MA,26845,,"New Bedford city, MA",2545000
+1880,76,Terre Haute,IN,26042,,"Terre Haute city, IN",1875428
+1880,77,Lancaster,PA,25769,,"Lancaster city, PA",4241216
+1880,78,Somerville,MA,24933,,"Somerville city, MA",2562535
+1880,79,Wilkes-Barre,PA,23339,,"Wilkes-Barre city, PA",4285152
+1880,80,Des Moines,IA,22408,,"Des Moines city, IA",1921000
+1880,81,Dubuque,IA,22254,,"Dubuque city, IA",1922395
+1880,82,Galveston,TX,22248,,"Galveston city, TX",4828068
+1880,83,Norfolk,VA,21966,,"Norfolk city, VA",5157000
+1880,84,Auburn,NY,21924,,"Auburn city, NY",3603078
+1880,85,Holyoke,MA,21915,,"Holyoke city, MA",2530840
+1880,86,Augusta,GA,21891,,"Augusta city, GA",1304204
+1880,87,Davenport,IA,21831,,"Davenport city, IA",1919000
+1880,88,Chelsea,MA,21782,,"Chelsea city, MA",2513205
+1880,89,Petersburg,VA,21656,,"Petersburg city, VA",5161832
+1880,90,Sacramento,CA,21420,,"Sacramento city, CA",0664000
+1880,91,Taunton,MA,21213,,"Taunton city, MA",2569170
+1880,92,Oswego,NY,21116,,"Oswego city, NY",3655574
+1880,93,Salt Lake City,UT,20768,,"Salt Lake City city, UT",4967000
+1880,94,Springfield,OH,20730,,"Springfield city, OH",3974118
+1880,95,Bay City,MI,20693,,"Bay City city, MI",2606020
+1880,96,San Antonio,TX,20550,,"San Antonio city, TX",4865000
+1880,97,Elmira,NY,20541,,"Elmira city, NY",3624229
+1880,98,Newport,KY,20433,,"Newport city, KY",2155884
+1880,99,Poughkeepsie,NY,20207,,"Poughkeepsie city, NY",3659641
+1880,100,Springfield,IL,19743,,"Springfield city, IL",1772000
+1890,1,New York,NY,1515301,,"New York city, NY",3651000
+1890,2,Chicago,IL,1099850,,"Chicago city, IL",1714000
+1890,3,Philadelphia,PA,1046964,,"Philadelphia city, PA",4260000
+1890,4,Brooklyn,NY,806343,,"Brooklyn city, NY",
+1890,5,St. Louis,MO,451770,,"St. Louis city, MO",2965000
+1890,6,Boston,MA,448477,,"Boston city, MA",2507000
+1890,7,Baltimore,MD,434439,,"Baltimore city, MD",2404000
+1890,8,San Francisco,CA,298997,,"San Francisco city, CA",0667000
+1890,9,Cincinnati,OH,296908,,"Cincinnati city, OH",3915000
+1890,10,Cleveland,OH,261353,,"Cleveland city, OH",3916000
+1890,11,Buffalo,NY,255664,,"Buffalo city, NY",3611000
+1890,12,New Orleans,LA,242039,,"New Orleans city, LA",2255000
+1890,13,Pittsburgh,PA,238617,,"Pittsburgh city, PA",4261000
+1890,14,Washington,DC,230392,,"Washington city, DC",1150000
+1890,15,Detroit,MI,205876,,"Detroit city, MI",2622000
+1890,16,Milwaukee,WI,204468,,"Milwaukee city, WI",5553000
+1890,17,Newark,NJ,181830,,"Newark city, NJ",3451000
+1890,18,Minneapolis,MN,164738,,"Minneapolis city, MN",2743000
+1890,19,Jersey City,NJ,163003,,"Jersey City city, NJ",3436000
+1890,20,Louisville,KY,161129,,"Louisville city, KY",2148006
+1890,21,Omaha,NE,140452,,"Omaha city, NE",3137000
+1890,22,Rochester,NY,133896,,"Rochester city, NY",3663000
+1890,23,St. Paul,MN,133156,,"St. Paul city, MN",2758000
+1890,24,Kansas City,MO,132716,,"Kansas City city, MO",2938000
+1890,25,Providence,RI,132146,,"Providence city, RI",4459000
+1890,26,Denver,CO,106713,,"Denver city, CO",0820000
+1890,27,Indianapolis,IN,105436,,"Indianapolis city, IN",1836003
+1890,28,Allegheny,PA,105287,,"Allegheny city, PA",
+1890,29,Albany,NY,94923,,"Albany city, NY",3601000
+1890,30,Columbus,OH,88150,,"Columbus city, OH",3918000
+1890,31,Syracuse,NY,88143,,"Syracuse city, NY",3673000
+1890,32,New Haven,CT,86045,,"New Haven city, CT",0952000
+1890,33,Worcester,MA,84655,,"Worcester city, MA",2582000
+1890,34,Toledo,OH,81434,,"Toledo city, OH",3977000
+1890,35,Richmond,VA,81388,,"Richmond city, VA",5167000
+1890,36,Paterson,NJ,78347,,"Paterson city, NJ",3457000
+1890,37,Lowell,MA,77696,,"Lowell city, MA",2537000
+1890,38,Nashville,TN,76168,,"Nashville city, TN",4752006
+1890,39,Scranton,PA,75215,,"Scranton city, PA",4269000
+1890,40,Fall River,MA,74398,,"Fall River city, MA",2523000
+1890,41,Cambridge,MA,70028,,"Cambridge city, MA",2511000
+1890,42,Atlanta,GA,65533,,"Atlanta city, GA",1304000
+1890,43,Memphis,TN,64495,,"Memphis city, TN",4748000
+1890,44,Wilmington,DE,61431,,"Wilmington city, DE",1077580
+1890,45,Dayton,OH,61220,,"Dayton city, OH",3921000
+1890,46,Troy,NY,60956,,"Troy city, NY",3675484
+1890,47,Grand Rapids,MI,60278,,"Grand Rapids city, MI",2634000
+1890,48,Reading,PA,58661,,"Reading city, PA",4263624
+1890,49,Camden,NJ,58313,,"Camden city, NJ",3410000
+1890,50,Trenton,NJ,57458,,"Trenton city, NJ",3474000
+1890,51,Lynn,MA,55727,,"Lynn city, MA",2537490
+1890,52,Lincoln,NE,55154,,"Lincoln city, NE",3128000
+1890,53,Charleston,SC,54955,,"Charleston city, SC",4513330
+1890,54,Hartford,CT,53230,,"Hartford city, CT",0937000
+1890,55,St. Joseph,MO,52324,,"St. Joseph city, MO",2964550
+1890,56,Evansville,IN,50756,,"Evansville city, IN",1822000
+1890,57,Los Angeles,CA,50395,,"Los Angeles city, CA",0644000
+1890,58,Des Moines,IA,50093,,"Des Moines city, IA",1921000
+1890,59,Bridgeport,CT,48866,,"Bridgeport city, CT",0908000
+1890,60,Oakland,CA,48682,,"Oakland city, CA",0653000
+1890,61,Portland,OR,46385,,"Portland city, OR",4159000
+1890,62,Saginaw,MI,46322,,"Saginaw city, MI",2670520
+1890,63,Salt Lake City,UT,44843,,"Salt Lake City city, UT",4967000
+1890,64,Lawrence,MA,44654,,"Lawrence city, MA",2534550
+1890,65,Springfield,MA,44179,,"Springfield city, MA",2567000
+1890,66,Manchester,NH,44126,,"Manchester city, NH",3345140
+1890,67,Utica,NY,44007,,"Utica city, NY",3676540
+1890,68,Hoboken,NJ,43648,,"Hoboken city, NJ",3432250
+1890,69,Savannah,GA,43189,,"Savannah city, GA",1369000
+1890,70,Seattle,WA,42837,,"Seattle city, WA",5363000
+1890,71,Peoria,IL,41024,,"Peoria city, IL",1759000
+1890,72,New Bedford,MA,40733,,"New Bedford city, MA",2545000
+1890,73,Erie,PA,40634,,"Erie city, PA",4224000
+1890,74,Somerville,MA,40152,,"Somerville city, MA",2562535
+1890,75,Harrisburg,PA,39385,,"Harrisburg city, PA",4232800
+1890,76,Kansas City,KS,38316,,"Kansas City city, KS",2036000
+1890,77,Dallas,TX,38067,,"Dallas city, TX",4819000
+1890,78,Sioux City,IA,37806,,"Sioux City city, IA",1973335
+1890,79,Elizabeth,NJ,37764,,"Elizabeth city, NJ",3421000
+1890,80,Wilkes-Barre,PA,37718,,"Wilkes-Barre city, PA",4285152
+1890,81,San Antonio,TX,37673,,"San Antonio city, TX",4865000
+1890,82,Covington,KY,37371,,"Covington city, KY",2117848
+1890,83,Portland,ME,36425,,"Portland city, ME",2360545
+1890,84,Tacoma,WA,36006,,"Tacoma city, WA",5370000
+1890,85,Holyoke,MA,35637,,"Holyoke city, MA",2530840
+1890,86,Fort Wayne,IN,35393,,"Fort Wayne city, IN",1825000
+1890,87,Binghamton,NY,35005,,"Binghamton city, NY",3606607
+1890,88,Norfolk,VA,34871,,"Norfolk city, VA",5157000
+1890,89,Wheeling,WV,34522,,"Wheeling city, WV",5486452
+1890,90,Augusta,GA,33300,,"Augusta city, GA",1304204
+1890,91,Youngstown,OH,33220,,"Youngstown city, OH",3988000
+1890,92,Duluth,MN,33115,,"Duluth city, MN",2717000
+1890,93,Yonkers,NY,32033,,"Yonkers city, NY",3684000
+1890,94,Lancaster,PA,32011,,"Lancaster city, PA",4241216
+1890,95,Springfield,OH,31895,,"Springfield city, OH",3974118
+1890,96,Quincy,IL,31494,,"Quincy city, IL",1762367
+1890,97,Mobile,AL,31076,,"Mobile city, AL",0150000
+1890,98,Topeka,KS,31007,,"Topeka city, KS",2071000
+1890,99,Elmira,NY,30893,,"Elmira city, NY",3624229
+1890,100,Salem,MA,30801,,"Salem city, MA",2559105
+1900,1,New York,NY,3437202,,"New York city, NY",3651000
+1900,2,Chicago,IL,1698575,,"Chicago city, IL",1714000
+1900,3,Philadelphia,PA,1293697,,"Philadelphia city, PA",4260000
+1900,4,St. Louis,MO,575238,,"St. Louis city, MO",2965000
+1900,5,Boston,MA,560892,,"Boston city, MA",2507000
+1900,6,Baltimore,MD,508957,,"Baltimore city, MD",2404000
+1900,7,Cleveland,OH,381768,,"Cleveland city, OH",3916000
+1900,8,Buffalo,NY,352387,,"Buffalo city, NY",3611000
+1900,9,San Francisco,CA,342782,,"San Francisco city, CA",0667000
+1900,10,Cincinnati,OH,325902,,"Cincinnati city, OH",3915000
+1900,11,Pittsburgh,PA,321616,,"Pittsburgh city, PA",4261000
+1900,12,New Orleans,LA,287104,,"New Orleans city, LA",2255000
+1900,13,Detroit,MI,285704,,"Detroit city, MI",2622000
+1900,14,Milwaukee,WI,285315,,"Milwaukee city, WI",5553000
+1900,15,Washington,DC,278718,,"Washington city, DC",1150000
+1900,16,Newark,NJ,246070,,"Newark city, NJ",3451000
+1900,17,Jersey City,NJ,206433,,"Jersey City city, NJ",3436000
+1900,18,Louisville,KY,204731,,"Louisville city, KY",2148006
+1900,19,Minneapolis,MN,202718,,"Minneapolis city, MN",2743000
+1900,20,Providence,RI,175597,,"Providence city, RI",4459000
+1900,21,Indianapolis,IN,169164,,"Indianapolis city, IN",1836003
+1900,22,Kansas City,MO,163752,,"Kansas City city, MO",2938000
+1900,23,St. Paul,MN,163065,,"St. Paul city, MN",2758000
+1900,24,Rochester,NY,162608,,"Rochester city, NY",3663000
+1900,25,Denver,CO,133859,,"Denver city, CO",0820000
+1900,26,Toledo,OH,131822,,"Toledo city, OH",3977000
+1900,27,Allegheny,PA,129896,,"Allegheny city, PA",
+1900,28,Columbus,OH,125560,,"Columbus city, OH",3918000
+1900,29,Worcester,MA,118421,,"Worcester city, MA",2582000
+1900,30,Syracuse,NY,108374,,"Syracuse city, NY",3673000
+1900,31,New Haven,CT,108027,,"New Haven city, CT",0952000
+1900,32,Paterson,NJ,105171,,"Paterson city, NJ",3457000
+1900,33,Fall River,MA,104863,,"Fall River city, MA",2523000
+1900,34,St. Joseph,MO,102979,,"St. Joseph city, MO",2964550
+1900,35,Omaha,NE,102555,,"Omaha city, NE",3137000
+1900,36,Los Angeles,CA,102479,,"Los Angeles city, CA",0644000
+1900,37,Memphis,TN,102320,,"Memphis city, TN",4748000
+1900,38,Scranton,PA,102026,,"Scranton city, PA",4269000
+1900,39,Lowell,MA,94969,,"Lowell city, MA",2537000
+1900,40,Albany,NY,94151,,"Albany city, NY",3601000
+1900,41,Cambridge,MA,91886,,"Cambridge city, MA",2511000
+1900,42,Portland,OR,90426,,"Portland city, OR",4159000
+1900,43,Atlanta,GA,89872,,"Atlanta city, GA",1304000
+1900,44,Grand Rapids,MI,87565,,"Grand Rapids city, MI",2634000
+1900,45,Dayton,OH,85333,,"Dayton city, OH",3921000
+1900,46,Richmond,VA,85050,,"Richmond city, VA",5167000
+1900,47,Nashville,TN,80865,,"Nashville city, TN",4752006
+1900,48,Seattle,WA,80671,,"Seattle city, WA",5363000
+1900,49,Hartford,CT,79850,,"Hartford city, CT",0937000
+1900,50,Reading,PA,78961,,"Reading city, PA",4263624
+1900,51,Wilmington,DE,76508,,"Wilmington city, DE",1077580
+1900,52,Camden,NJ,75935,,"Camden city, NJ",3410000
+1900,53,Trenton,NJ,73307,,"Trenton city, NJ",3474000
+1900,54,Bridgeport,CT,70996,,"Bridgeport city, CT",0908000
+1900,55,Lynn,MA,68513,,"Lynn city, MA",2537490
+1900,56,Oakland,CA,66960,,"Oakland city, CA",0653000
+1900,57,Lawrence,MA,62559,,"Lawrence city, MA",2534550
+1900,58,New Bedford,MA,62442,,"New Bedford city, MA",2545000
+1900,59,Des Moines,IA,62139,,"Des Moines city, IA",1921000
+1900,60,Springfield,MA,62059,,"Springfield city, MA",2567000
+1900,61,Somerville,MA,61643,,"Somerville city, MA",2562535
+1900,62,Troy,NY,60651,,"Troy city, NY",3675484
+1900,63,Hoboken,NJ,59364,,"Hoboken city, NJ",3432250
+1900,64,Evansville,IN,59007,,"Evansville city, IN",1822000
+1900,65,Manchester,NH,56987,,"Manchester city, NH",3345140
+1900,66,Utica,NY,56383,,"Utica city, NY",3676540
+1900,67,Peoria,IL,56100,,"Peoria city, IL",1759000
+1900,68,Charleston,SC,55807,,"Charleston city, SC",4513330
+1900,69,Savannah,GA,54244,,"Savannah city, GA",1369000
+1900,70,Salt Lake City,UT,53531,,"Salt Lake City city, UT",4967000
+1900,71,San Antonio,TX,53321,,"San Antonio city, TX",4865000
+1900,72,Duluth,MN,52969,,"Duluth city, MN",2717000
+1900,73,Erie,PA,52733,,"Erie city, PA",4224000
+1900,74,Elizabeth,NJ,52130,,"Elizabeth city, NJ",3421000
+1900,75,Wilkes-Barre,PA,51721,,"Wilkes-Barre city, PA",4285152
+1900,76,Kansas City,KS,51418,,"Kansas City city, KS",2036000
+1900,77,Harrisburg,PA,50167,,"Harrisburg city, PA",4232800
+1900,78,Portland,ME,50145,,"Portland city, ME",2360545
+1900,79,Yonkers,NY,47931,,"Yonkers city, NY",3684000
+1900,80,Norfolk,VA,46624,,"Norfolk city, VA",5157000
+1900,81,Waterbury,CT,45859,,"Waterbury city, CT",0980000
+1900,82,Holyoke,MA,45712,,"Holyoke city, MA",2530840
+1900,83,Fort Wayne,IN,45115,,"Fort Wayne city, IN",1825000
+1900,84,Youngstown,OH,44885,,"Youngstown city, OH",3988000
+1900,85,Houston,TX,44633,,"Houston city, TX",4835000
+1900,86,Covington,KY,42938,,"Covington city, KY",2117848
+1900,87,Akron,OH,42728,,"Akron city, OH",3901000
+1900,88,Dallas,TX,42638,,"Dallas city, TX",4819000
+1900,89,Saginaw,MI,42345,,"Saginaw city, MI",2670520
+1900,90,Lancaster,PA,41459,,"Lancaster city, PA",4241216
+1900,91,Lincoln,NE,40169,,"Lincoln city, NE",3128000
+1900,92,Brockton,MA,40063,,"Brockton city, MA",2509000
+1900,93,Binghamton,NY,39647,,"Binghamton city, NY",3606607
+1900,94,Augusta,GA,39441,,"Augusta city, GA",1304204
+1900,95,Pawtucket,RI,39231,,"Pawtucket city, RI",4454640
+1900,96,Altoona,PA,38973,,"Altoona city, PA",4202184
+1900,97,Wheeling,WV,38878,,"Wheeling city, WV",5486452
+1900,98,Mobile,AL,38469,,"Mobile city, AL",0150000
+1900,99,Birmingham,AL,38415,,"Birmingham city, AL",0107000
+1900,100,Little Rock,AR,38307,,"Little Rock city, AR",0541000
+1910,1,New York,NY,4766883,286.8,"New York city, NY",3651000
+1910,2,Chicago,IL,2185283,185.1,"Chicago city, IL",1714000
+1910,3,Philadelphia,PA,1549008,130.2,"Philadelphia city, PA",4260000
+1910,4,St. Louis,MO,687029,61.4,"St. Louis city, MO",2965000
+1910,5,Boston,MA,670585,41.1,"Boston city, MA",2507000
+1910,6,Cleveland,OH,560663,45.6,"Cleveland city, OH",3916000
+1910,7,Baltimore,MD,558485,30.1,"Baltimore city, MD",2404000
+1910,8,Pittsburgh,PA,533905,41.4,"Pittsburgh city, PA",4261000
+1910,9,Detroit,MI,465766,40.8,"Detroit city, MI",2622000
+1910,10,Buffalo,NY,423715,38.7,"Buffalo city, NY",3611000
+1910,11,San Francisco,CA,416912,46.5,"San Francisco city, CA",0667000
+1910,12,Milwaukee,WI,373857,22.8,"Milwaukee city, WI",5553000
+1910,13,Cincinnati,OH,363591,49.8,"Cincinnati city, OH",3915000
+1910,14,Newark,NJ,347469,23.2,"Newark city, NJ",3451000
+1910,15,New Orleans,LA,339075,196.0,"New Orleans city, LA",2255000
+1910,16,Washington,DC,331069,60.0,"Washington city, DC",1150000
+1910,17,Los Angeles,CA,319198,99.2,"Los Angeles city, CA",0644000
+1910,18,Minneapolis,MN,301408,50.1,"Minneapolis city, MN",2743000
+1910,19,Jersey City,NJ,267779,13.0,"Jersey City city, NJ",3436000
+1910,20,Kansas City,MO,248381,58.5,"Kansas City city, MO",2938000
+1910,21,Seattle,WA,237194,55.9,"Seattle city, WA",5363000
+1910,22,Indianapolis,IN,233650,33.0,"Indianapolis city, IN",1836003
+1910,23,Providence,RI,224326,17.7,"Providence city, RI",4459000
+1910,24,Louisville,KY,223928,20.7,"Louisville city, KY",2148006
+1910,25,Rochester,NY,218149,20.1,"Rochester city, NY",3663000
+1910,26,St. Paul,MN,214744,52.2,"St. Paul city, MN",2758000
+1910,27,Denver,CO,213381,57.9,"Denver city, CO",0820000
+1910,28,Portland,OR,207214,48.4,"Portland city, OR",4159000
+1910,29,Columbus,OH,181511,20.3,"Columbus city, OH",3918000
+1910,30,Toledo,OH,168497,25.0,"Toledo city, OH",3977000
+1910,31,Atlanta,GA,154839,25.7,"Atlanta city, GA",1304000
+1910,32,Oakland,CA,150174,45.7,"Oakland city, CA",0653000
+1910,33,Worcester,MA,145986,37.0,"Worcester city, MA",2582000
+1910,34,Syracuse,NY,137249,17.3,"Syracuse city, NY",3673000
+1910,35,New Haven,CT,133605,17.9,"New Haven city, CT",0952000
+1910,36,Birmingham,AL,132685,48.3,"Birmingham city, AL",0107000
+1910,37,Memphis,TN,131105,18.4,"Memphis city, TN",4748000
+1910,38,Scranton,PA,129867,19.3,"Scranton city, PA",4269000
+1910,39,Richmond,VA,127628,10.0,"Richmond city, VA",5167000
+1910,40,Paterson,NJ,125600,8.1,"Paterson city, NJ",3457000
+1910,41,Omaha,NE,124096,24.1,"Omaha city, NE",3137000
+1910,42,Fall River,MA,119295,33.9,"Fall River city, MA",2523000
+1910,43,Dayton,OH,116577,15.7,"Dayton city, OH",3921000
+1910,44,Grand Rapids,MI,112571,16.8,"Grand Rapids city, MI",2634000
+1910,45,Nashville,TN,110364,17.1,"Nashville city, TN",4752006
+1910,46,Lowell,MA,106294,13.0,"Lowell city, MA",2537000
+1910,47,Cambridge,MA,104839,6.3,"Cambridge city, MA",2511000
+1910,48,Spokane,WA,104402,36.8,"Spokane city, WA",5367000
+1910,49,Bridgeport,CT,102054,12.4,"Bridgeport city, CT",0908000
+1910,50,Albany,NY,100253,10.8,"Albany city, NY",3601000
+1910,51,Hartford,CT,98915,17.1,"Hartford city, CT",0937000
+1910,52,Trenton,NJ,96815,7.0,"Trenton city, NJ",3474000
+1910,53,New Bedford,MA,96652,19.0,"New Bedford city, MA",2545000
+1910,54,San Antonio,TX,96614,35.8,"San Antonio city, TX",4865000
+1910,55,Reading,PA,96071,6.2,"Reading city, PA",4263624
+1910,56,Camden,NJ,94538,7.0,"Camden city, NJ",3410000
+1910,57,Salt Lake City,UT,92777,47.5,"Salt Lake City city, UT",4967000
+1910,58,Dallas,TX,92104,16.2,"Dallas city, TX",4819000
+1910,59,Lynn,MA,89336,10.8,"Lynn city, MA",2537490
+1910,60,Springfield,MA,88926,37.3,"Springfield city, MA",2567000
+1910,61,Wilmington,DE,87411,6.3,"Wilmington city, DE",1077580
+1910,62,Des Moines,IA,86368,54.0,"Des Moines city, IA",1921000
+1910,63,Lawrence,MA,85892,6.5,"Lawrence city, MA",2534550
+1910,64,Tacoma,WA,83743,39.3,"Tacoma city, WA",5370000
+1910,65,Kansas City,KS,82331,14.2,"Kansas City city, KS",2036000
+1910,66,Yonkers,NY,79803,19.8,"Yonkers city, NY",3684000
+1910,67,Youngstown,OH,79066,10.3,"Youngstown city, PA",3988000
+1910,68,Houston,TX,78800,17.4,"Houston city, TX",4835000
+1910,69,Duluth,MN,78466,58.9,"Duluth city, MN",2717000
+1910,70,St. Joseph,MO,77403,13.3,"St. Joseph city, MO",2964550
+1910,71,Somerville,MA,77236,4.1,"Somerville city, MA",2562535
+1910,72,Troy,NY,76813,9.6,"Troy city, NY",3675484
+1910,73,Utica,NY,74419,9.2,"Utica city, NY",3676540
+1910,74,Elizabeth,NJ,73409,9.7,"Elizabeth city, NJ",3421000
+1910,75,Fort Worth,TX,73312,17.5,"Fort Worth city, TX",4827000
+1910,76,Waterbury,CT,73141,28.1,"Waterbury city, CT",0980000
+1910,77,Schenectady,NY,72826,7.8,"Schenectady city, NY",3665508
+1910,78,Hoboken,NJ,70324,1.3,"Hoboken city, NJ",3432250
+1910,79,Manchester,NH,70063,32.9,"Manchester city, NH",3345140
+1910,80,Evansville,IN,69647,7.0,"Evansville city, IN",1822000
+1910,81,Akron,OH,69067,11.5,"Akron city, OH",3901000
+1910,82,Norfolk,VA,67452,5.6,"Norfolk city, VA",5157000
+1910,83,Wilkes-Barre,PA,67105,5.1,"Wilkes-Barre city, PA",4285152
+1910,84,Peoria,IL,66950,9.8,"Peoria city, IL",1759000
+1910,85,Erie,PA,66525,7.5,"Erie city, PA",4224000
+1910,86,Savannah,GA,65064,6.3,"Savannah city, GA",1369000
+1910,87,Oklahoma City,OK,64205,17.5,"Oklahoma City city, OK",4055000
+1910,88,Harrisburg,PA,64186,5.3,"Harrisburg city, PA",4232800
+1910,89,Fort Wayne,IN,63933,9.4,"Fort Wayne city, IN",1825000
+1910,90,Charleston,SC,58833,3.8,"Charleston city, SC",4513330
+1910,91,Portland,ME,58571,21.5,"Portland city, ME",2360545
+1910,92,East St. Louis,IL,58547,12.2,"East St. Louis city, IL",1722255
+1910,93,Terre Haute,IN,58157,7.9,"Terre Haute city, IN",1875428
+1910,94,Holyoke,MA,57730,21.0,"Holyoke city, MA",2530840
+1910,95,Jacksonville,FL,57699,9.3,"Jacksonville city, FL",1235000
+1910,96,Brockton,MA,56878,21.6,"Brockton city, MA",2509000
+1910,97,Bayonne,NJ,55545,4.0,"Bayonne city, NJ",3403580
+1910,98,Johnstown,PA,55482,4.3,"Johnstown city, PA",4238288
+1910,99,Passaic,NJ,54773,3.2,"Passaic city, NJ",3456550
+1910,100,South Bend,IN,53684,8.1,"South Bend city, IN",1871000
+1920,1,New York,NY,5620048,299.0,"New York city, NY",3651000
+1920,2,Chicago,IL,2701705,192.8,"Chicago city, IL",1714000
+1920,3,Philadelphia,PA,1823779,128.0,"Philadelphia city, PA",4260000
+1920,4,Detroit,MI,993078,77.9,"Detroit city, MI",2622000
+1920,5,Cleveland,OH,796841,56.4,"Cleveland city, OH",3916000
+1920,6,St. Louis,MO,772897,61.0,"St. Louis city, MO",2965000
+1920,7,Boston,MA,748060,43.5,"Boston city, MA",2507000
+1920,8,Baltimore,MD,733826,79.0,"Baltimore city, MD",2404000
+1920,9,Pittsburgh,PA,588343,39.9,"Pittsburgh city, PA",4261000
+1920,10,Los Angeles,CA,576673,365.7,"Los Angeles city, CA",0644000
+1920,11,Buffalo,NY,506775,38.9,"Buffalo city, NY",3611000
+1920,12,San Francisco,CA,506676,42.0,"San Francisco city, CA",0667000
+1920,13,Milwaukee,WI,457147,25.3,"Milwaukee city, WI",5553000
+1920,14,Washington,DC,437571,60.0,"Washington city, DC",1150000
+1920,15,Newark,NJ,414524,23.3,"Newark city, NJ",3451000
+1920,16,Cincinnati,OH,401247,71.1,"Cincinnati city, OH",3915000
+1920,17,New Orleans,LA,387219,178.0,"New Orleans city, LA",2255000
+1920,18,Minneapolis,MN,380582,49.7,"Minneapolis city, MN",2743000
+1920,19,Kansas City,MO,324410,58.4,"Kansas City city, MO",2938000
+1920,20,Seattle,WA,315312,58.6,"Seattle city, WA",5363000
+1920,21,Indianapolis,IN,314194,43.6,"Indianapolis city, IN",1836003
+1920,22,Jersey City,NJ,298103,13.0,"Jersey City city, NJ",3436000
+1920,23,Rochester,NY,295750,29.5,"Rochester city, NY",3663000
+1920,24,Portland,OR,258288,63.2,"Portland city, OR",4159000
+1920,25,Denver,CO,256491,57.9,"Denver city, CO",0820000
+1920,26,Toledo,OH,243164,28.1,"Toledo city, OH",3977000
+1920,27,Providence,RI,237595,17.8,"Providence city, RI",4459000
+1920,28,Columbus,OH,237031,22.6,"Columbus city, OH",3918000
+1920,29,Louisville,KY,234891,22.4,"Louisville city, KY",2148006
+1920,30,St. Paul,MN,234698,52.2,"St. Paul city, MN",2758000
+1920,31,Oakland,CA,216261,45.7,"Oakland city, CA",0653000
+1920,32,Akron,OH,208435,22.7,"Akron city, OH",3901000
+1920,33,Atlanta,GA,200616,26.2,"Atlanta city, GA",1304000
+1920,34,Omaha,NE,191601,36.9,"Omaha city, NE",3137000
+1920,35,Worcester,MA,179754,37.1,"Worcester city, MA",2582000
+1920,36,Birmingham,AL,178806,49.0,"Birmingham city, AL",0107000
+1920,37,Syracuse,NY,171717,18.4,"Syracuse city, NY",3673000
+1920,38,Richmond,VA,171667,24.0,"Richmond city, VA",5167000
+1920,39,New Haven,CT,162537,17.9,"New Haven city, CT",0952000
+1920,40,Memphis,TN,162351,23.4,"Memphis city, TN",4748000
+1920,41,San Antonio,TX,161379,35.7,"San Antonio city, TX",4865000
+1920,42,Dallas,TX,158976,22.8,"Dallas city, TX",4819000
+1920,43,Dayton,OH,152559,15.8,"Dayton city, OH",3921000
+1920,44,Bridgeport,CT,143555,14.6,"Bridgeport city, CT",0908000
+1920,45,Houston,TX,138276,36.5,"Houston city, TX",4835000
+1920,46,Hartford,CT,138036,15.9,"Hartford city, CT",0937000
+1920,47,Scranton,PA,137783,19.3,"Scranton city, PA",4269000
+1920,48,Grand Rapids,MI,137634,17.5,"Grand Rapids city, MI",2634000
+1920,49,Paterson,NJ,135875,8.1,"Paterson city, NJ",3457000
+1920,50,Youngstown,OH,132358,24.8,"Youngstown city, OH",3988000
+1920,51,Springfield,MA,129614,32.0,"Springfield city, MA",2567000
+1920,52,Des Moines,IA,126468,52.5,"Des Moines city, IA",1921000
+1920,53,New Bedford,MA,121217,19.1,"New Bedford city, MA",2545000
+1920,54,Fall River,MA,120485,33.9,"Fall River city, MA",2523000
+1920,55,Trenton,NJ,119289,7.0,"Trenton city, NJ",3474000
+1920,56,Nashville,TN,118342,18.0,"Nashville city, TN",4752006
+1920,57,Salt Lake City,UT,118110,51.1,"Salt Lake City city, UT",4967000
+1920,58,Camden,NJ,116309,7.7,"Camden city, NJ",3410000
+1920,59,Norfolk,VA,115777,7.5,"Norfolk city, VA",5157000
+1920,60,Albany,NY,113344,18.6,"Albany city, NY",3601000
+1920,61,Lowell,MA,112759,13.0,"Lowell city, MA",2537000
+1920,62,Wilmington,DE,110168,7.0,"Wilmington city, DE",1077580
+1920,63,Cambridge,MA,109694,6.3,"Cambridge city, MA",2511000
+1920,64,Reading,PA,107784,9.5,"Reading city, PA",4263624
+1920,65,Fort Worth,TX,106482,16.5,"Fort Worth city, TX",4827000
+1920,66,Spokane,WA,104437,38.8,"Spokane city, WA",5367000
+1920,67,Kansas City,KS,101177,15.8,"Kansas City city, KS",2036000
+1920,68,Yonkers,NY,100176,20.1,"Yonkers city, NY",3684000
+1920,69,Lynn,MA,99148,10.5,"Lynn city, LA",2537490
+1920,70,Duluth,MN,98917,62.4,"Duluth city, MN",2717000
+1920,71,Tacoma,WA,96965,39.3,"Tacoma city, WA",5370000
+1920,72,Elizabeth,NJ,95783,9.7,"Elizabeth city, NJ",3421000
+1920,73,Lawrence,MA,94270,6.7,"Lawrence city, MA",2534550
+1920,74,Utica,NY,94156,16.3,"Utica city, NY",3676540
+1920,75,Erie,PA,93372,19.5,"Erie city, PA",4224000
+1920,76,Somerville,MA,93091,3.9,"Somerville city, MA",2562535
+1920,77,Waterbury,CT,91715,28.1,"Waterbury city, CT",0980000
+1920,78,Flint,MI,91599,28.3,"Flint city, MI",2629000
+1920,79,Jacksonville,FL,91558,15.4,"Jacksonville city, FL",1235000
+1920,80,Oklahoma City,OK,91295,17.0,"Oklahoma City city, OK",4055000
+1920,81,Schenectady,NY,88723,7.8,"Schenectady city, NY",3665508
+1920,82,Canton,OH,87091,12.3,"Canton city, OH",3912000
+1920,83,Fort Wayne,IN,86549,15.6,"Fort Wayne city, IN",1825000
+1920,84,Evansville,IN,85264,8.7,"Evansville city, IN",1822000
+1920,85,Savannah,GA,83252,7.0,"Savannah city, GA",1369000
+1920,86,Manchester,NH,78384,32.1,"Manchester city, NH",3345140
+1920,87,St. Joseph,MO,77939,13.3,"St. Joseph city, MO",2964550
+1920,88,Knoxville,TN,77818,26.7,"Knoxville city, TN",4740000
+1920,89,El Paso,TX,77560,12.1,"El Paso city, TX",4824000
+1920,90,Bayonne,NJ,76754,4.0,"Bayonne city, NJ",3403580
+1920,91,Peoria,IL,76121,9.4,"Peoria city, IL",1759000
+1920,92,Harrisburg,PA,75917,5.9,"Harrisburg city, PA",4232800
+1920,93,San Diego,CA,74683,78.8,"San Diego city, CA",0666000
+1920,94,Wilkes-Barre,PA,73833,5.2,"Wilkes-Barre city, PA",4285152
+1920,95,Allentown,PA,73502,9.8,"Allentown city, PA",4202000
+1920,96,Wichita,KS,72217,19.6,"Wichita city, KS",2079000
+1920,97,Tulsa,OK,72075,7.8,"Tulsa city, OK",4075000
+1920,98,Troy,NY,71996,10.4,"Troy city, NY",3675484
+1920,99,Sioux City,IA,71227,43.8,"Sioux City city, IA",1973335
+1920,100,South Bend,IN,70983,15.4,"South Bend city, IN",1871000
+1930,1,New York,NY,6930446,299.0,"New York city, NY",3651000
+1930,2,Chicago,IL,3376438,201.9,"Chicago city, IL",1714000
+1930,3,Philadelphia,PA,1950961,128.0,"Philadelphia city, PA",4260000
+1930,4,Detroit,MI,1568662,137.9,"Detroit city, MI",2622000
+1930,5,Los Angeles,CA,1238048,440.3,"Los Angeles city, CA",0644000
+1930,6,Cleveland,OH,900429,70.8,"Cleveland city, OH",3916000
+1930,7,St. Louis,MO,821960,61.0,"St. Louis city, MO",2965000
+1930,8,Baltimore,MD,804874,78.7,"Baltimore city, MD",2404000
+1930,9,Boston,MA,781188,43.9,"Boston city, MA",2507000
+1930,10,Pittsburgh,PA,669817,51.3,"Pittsburgh city, PA",4261000
+1930,11,San Francisco,CA,634394,42.0,"San Francisco city, CA",0667000
+1930,12,Milwaukee,WI,578249,41.1,"Milwaukee city, WI",5553000
+1930,13,Buffalo,NY,573076,38.9,"Buffalo city, NY",3611000
+1930,14,Washington,DC,486869,62.0,"Washington city, DC",1150000
+1930,15,Minneapolis,MN,464356,55.4,"Minneapolis city, MN",2743000
+1930,16,New Orleans,LA,458762,196.0,"New Orleans city, LA",2255000
+1930,17,Cincinnati,OH,451160,71.4,"Cincinnati city, OH",3915000
+1930,18,Newark,NJ,442337,23.6,"Newark city, NJ",3451000
+1930,19,Kansas City,MO,399746,58.6,"Kansas City city, MO",2938000
+1930,20,Seattle,WA,365583,68.5,"Seattle city, WA",5363000
+1930,21,Indianapolis,IN,364161,54.2,"Indianapolis city, IN",1836003
+1930,22,Rochester,NY,328132,34.2,"Rochester city, NY",3663000
+1930,23,Jersey City,NJ,316715,13.0,"Jersey City city, NJ",3436000
+1930,24,Louisville,KY,307745,36.0,"Louisville city, KY",2148006
+1930,25,Portland,OR,301815,63.5,"Portland city, OR",4159000
+1930,26,Houston,TX,292352,71.8,"Houston city, TX",4835000
+1930,27,Toledo,OH,290718,33.0,"Toledo city, OH",3977000
+1930,28,Columbus,OH,290564,38.5,"Columbus city, OH",3918000
+1930,29,Denver,CO,287861,58.0,"Denver city, CO",0820000
+1930,30,Oakland,CA,284063,53.2,"Oakland city, CA",0653000
+1930,31,St. Paul,MN,271606,52.2,"St. Paul city, MN",2758000
+1930,32,Atlanta,GA,270366,34.8,"Atlanta city, GA",1304000
+1930,33,Dallas,TX,260475,41.8,"Dallas city, TX",4819000
+1930,34,Birmingham,AL,259678,50.3,"Birmingham city, AL",0107000
+1930,35,Akron,OH,255040,37.6,"Akron city, OH",3901000
+1930,36,Memphis,TN,253143,45.7,"Memphis city, TN",4748000
+1930,37,Providence,RI,252981,17.8,"Providence city, RI",4459000
+1930,38,San Antonio,TX,231542,35.7,"San Antonio city, TX",4865000
+1930,39,Omaha,NE,214006,39.1,"Omaha city, NE",3137000
+1930,40,Syracuse,NY,209326,25.3,"Syracuse city, NY",3673000
+1930,41,Dayton,OH,200982,18.1,"Dayton city, OH",3921000
+1930,42,Worcester,MA,195311,37.2,"Worcester city, MA",2582000
+1930,43,Oklahoma City,OK,185389,30.4,"Oklahoma City city, OK",4055000
+1930,44,Richmond,VA,182929,24.0,"Richmond city, VA",5167000
+1930,45,Youngstown,OH,170002,33.8,"Youngstown city, OH",3988000
+1930,46,Grand Rapids,MI,168592,23.0,"Grand Rapids city, MI",2634000
+1930,47,Hartford,CT,164072,15.9,"Hartford city, CT",0937000
+1930,48,Fort Worth,TX,163447,46.4,"Fort Worth city, TX",4827000
+1930,49,New Haven,CT,162655,17.9,"New Haven city, CT",0952000
+1930,50,Flint,MI,156492,29.7,"Flint city, MI",2629000
+1930,51,Nashville,TN,153866,26.0,"Nashville city, TN",4752006
+1930,52,Springfield,MA,149900,31.7,"Springfield city, MA",2567000
+1930,53,San Diego,CA,147995,93.6,"San Diego city, CA",0666000
+1930,54,Bridgeport,CT,146716,14.6,"Bridgeport city, CT",0908000
+1930,55,Scranton,PA,143433,19.3,"Scranton city, PA",4269000
+1930,56,Des Moines,IA,142559,54.0,"Des Moines city, IA",1921000
+1930,57,Long Beach,CA,142032,28.5,"Long Beach city, CA",0643000
+1930,58,Tulsa,OK,141258,21.6,"Tulsa city, OK",4075000
+1930,59,Salt Lake City,UT,140267,52.0,"Salt Lake City city, UT",4967000
+1930,60,Paterson,NJ,138513,8.1,"Patterson city, NJ",3457000
+1930,61,Yonkers,NY,134646,20.1,"Yonkers city, NY",3684000
+1930,62,Norfolk,VA,129710,28.0,"Norfolk city, VA",5157000
+1930,63,Jacksonville,FL,129549,26.4,"Jacksonville city, FL",1235000
+1930,64,Albany,NY,127412,18.9,"Albany city, NY",3601000
+1930,65,Trenton,NJ,123356,7.2,"Trenton city, NJ",3474000
+1930,66,Kansas City,KS,121857,20.5,"Kansas City city, KS",2036000
+1930,67,Chattanooga,TN,119798,16.2,"Chattanooga city, TN",4714000
+1930,68,Camden,NJ,118700,8.7,"Camden city, NJ",3410000
+1930,69,Erie,PA,115967,19.3,"Erie city, PA",4224000
+1930,70,Spokane,WA,115514,40.4,"Spokane city, WA",5367000
+1930,71,Fall River,MA,115274,32.9,"Fall River city, MA",2523000
+1930,72,Fort Wayne,IN,114946,17.2,"Fort Wayne city, IN",1825000
+1930,73,Elizabeth,NJ,114589,9.7,"Elizabeth city, NJ",3421000
+1930,74,Cambridge,MA,113643,6.2,"Cambridge city, MA",2511000
+1930,75,New Bedford,MA,112597,19.0,"New Bedford city, MA",2545000
+1930,76,Reading,PA,111171,9.5,"Reading city, PA",4263624
+1930,77,Wichita,KS,111110,20.7,"Wichita city, KS",2079000
+1930,78,Miami,FL,110637,43.0,"Miami city, FL",1245000
+1930,79,Tacoma,WA,106817,46.4,"Tacoma city, WA",5370000
+1930,80,Wilmington,DE,106597,7.2,"Wilmington city, DE",1077580
+1930,81,Knoxville,TN,105802,26.4,"Knoxville city, TN",4740000
+1930,82,Peoria,IL,104969,12.3,"Peoria city, IL",1759000
+1930,83,Canton,OH,104906,13.6,"Canton city, OH",3912000
+1930,84,South Bend,IN,104193,16.9,"South Bend, IN",1871000
+1930,85,Somerville,MA,103908,3.9,"Somerville city, MA",2562535
+1930,86,El Paso,TX,102421,13.5,"El Paso city, TX",4824000
+1930,87,Lynn,MA,102320,10.5,"Lynn city, MA",2537490
+1930,88,Evansville,IN,102249,8.7,"Evansville city, IN",1822000
+1930,89,Utica,NY,101740,21.2,"Utica city, NY",3676540
+1930,90,Duluth,MN,101463,62.3,"Duluth city, MN",2717000
+1930,91,Tampa,FL,101161,19.0,"Tampa city, FL",1271000
+1930,92,Gary,IN,100426,40.3,"Gary city, IN",1827000
+1930,93,Lowell,MA,100234,13.4,"Lowell city, MA",2537000
+1930,94,Waterbury,CT,99902,28.1,"Waterbury city, CT",0980000
+1930,95,Schenectady,NY,95692,10.4,"Schenectady city, NY",3665508
+1930,96,Sacramento,CA,93750,13.7,"Sacramento city, CA",0664000
+1930,97,Allentown,PA,92563,11.4,"Allentown city, PA",4202000
+1930,98,Bayonne,NJ,88979,4.4,"Bayonne city, NJ",3403580
+1930,99,Wilkes-Barre,PA,86626,7.0,"Wilkes-Barre city, PA",4285152
+1930,100,Rockford,IL,85864,11.7,"Rockford city, IL",1765000
+1940,1,New York,NY,7454995,299.0,"New York city, NY",3651000
+1940,2,Chicago,IL,3396808,206.7,"Chicago city, IL",1714000
+1940,3,Philadelphia,PA,1931334,127.2,"Philadelphia city, PA",4260000
+1940,4,Detroit,MI,1623452,137.9,"Detroit city, MI",2622000
+1940,5,Los Angeles,CA,1504277,448.3,"Los Angeles city, CA",0644000
+1940,6,Cleveland,OH,878336,73.1,"Cleveland city, OH",3916000
+1940,7,Baltimore,MD,859100,78.7,"Baltimore city, MD",2404000
+1940,8,St. Louis,MO,816048,61.0,"St. Louis city, MO",2965000
+1940,9,Boston,MA,770816,46.1,"Boston city, MA",2507000
+1940,10,Pittsburgh,PA,671659,52.1,"Pittsburgh city, PA",4261000
+1940,11,Washington,DC,663091,61.4,"Washington city, DC",1150000
+1940,12,San Francisco,CA,634536,44.6,"San Francisco city, CA",0667000
+1940,13,Milwaukee,WI,587472,43.4,"Milwaukee city, WI",5553000
+1940,14,Buffalo,NY,575901,39.4,"Buffalo city, NY",3611000
+1940,15,New Orleans,LA,494537,199.4,"New Orleans city, LA",2255000
+1940,16,Minneapolis,MN,492370,53.8,"Minneapolis city, MN",2743000
+1940,17,Cincinnati,OH,455610,72.4,"Cincinnati city, OH",3915000
+1940,18,Newark,NJ,429760,23.6,"Newark city, NJ",3451000
+1940,19,Kansas City,MO,399178,58.6,"Kansas City city, MO",2938000
+1940,20,Indianapolis,IN,386972,53.6,"Indianapolis city, IN",1836003
+1940,21,Houston,TX,384514,72.8,"Houston city, TX",4835000
+1940,22,Seattle,WA,368302,68.5,"Seattle city, WA",5363000
+1940,23,Rochester,NY,324975,34.8,"Rochester city, NY",3663000
+1940,24,Denver,CO,322412,57.9,"Denver city, CO",0820000
+1940,25,Louisville,KY,319077,37.9,"Louisville city, KY",2148006
+1940,26,Columbus,OH,306087,39.0,"Columbus city, OH",3918000
+1940,27,Portland,OR,305394,63.5,"Portland city, OR",4159000
+1940,28,Atlanta,GA,302288,34.7,"Atlanta city, GA",1304000
+1940,29,Oakland,CA,302163,52.8,"Oakland city, CA",0653000
+1940,30,Jersey City,NJ,301173,14.3,"Jersey City city, NJ",3436000
+1940,31,Dallas,TX,294734,40.6,"Dallas city, TX",4819000
+1940,32,Memphis,TN,292942,45.6,"Memphis city, TN",4748000
+1940,33,St. Paul,MN,287736,52.2,"St. Paul city, MN",2758000
+1940,34,Toledo,OH,282349,37.1,"Toledo city, OH",3977000
+1940,35,Birmingham,AL,267583,50.2,"Birmingham city, AL",0107000
+1940,36,San Antonio,TX,253854,35.7,"San Antonio city, TX",4865000
+1940,37,Providence,RI,253504,17.9,"Providence city, RI",4459000
+1940,38,Akron,OH,244791,53.7,"Akron city, OH",3901000
+1940,39,Omaha,NE,223844,38.9,"Omaha city, NE",3137000
+1940,40,Dayton,OH,210718,23.7,"Dayton city, OH",3921000
+1940,41,Syracuse,NY,205967,25.3,"Syracuse city, NY",3673000
+1940,42,Oklahoma City,OK,204424,49.8,"Oklahoma City city, OK",4055000
+1940,43,San Diego,CA,203341,95.3,"San Diego city, CA",0666000
+1940,44,Worcester,MA,193694,37.1,"Worcester city, MA",2582000
+1940,45,Richmond,VA,193042,21.4,"Richmond city, VA",5167000
+1940,46,Fort Worth,TX,177662,49.8,"Fort Worth city, TX",4827000
+1940,47,Jacksonville,FL,173065,30.2,"Jacksonville city, FL",1235000
+1940,48,Miami,FL,172172,30.3,"Miami city, FL",1245000
+1940,49,Youngstown,OH,167720,32.8,"Youngstown city, OH",3988000
+1940,50,Nashville,TN,167402,22.0,"Nashville city, TN",4752006
+1940,51,Hartford,CT,166267,17.4,"Hartford city, CT",0937000
+1940,52,Grand Rapids,MI,164292,23.0,"Grand Rapids city, MI",2634000
+1940,53,Long Beach,CA,164271,31.0,"Long Beach city, CA",0643000
+1940,54,New Haven,CT,160605,17.9,"New Haven city, CT",0952000
+1940,55,Des Moines,IA,159819,53.8,"Des Moines city, IA",1921000
+1940,56,Flint,MI,151543,29.3,"Flint city, MI",2629000
+1940,57,Salt Lake City,UT,149934,52.5,"Salt Lake City city, UT",4967000
+1940,58,Springfield,MA,149554,31.7,"Springfield city, MA",2567000
+1940,59,Bridgeport,CT,147121,14.6,"Bridgeport city, CT",0908000
+1940,60,Norfolk,VA,144332,28.2,"Norfolk city, VA",5157000
+1940,61,Yonkers,NY,142598,17.2,"Yonkers city, NY",3684000
+1940,62,Tulsa,OK,142157,21.4,"Tulsa city, OK",4075000
+1940,63,Scranton,PA,140404,19.4,"Scranton city, PA",4269000
+1940,64,Paterson,NJ,139656,8.1,"Paterson city, NJ",3457000
+1940,65,Albany,NY,130577,19.0,"Albany city, NY",3601000
+1940,66,Chattanooga,TN,128163,27.4,"Chattanooga city, TN",4714000
+1940,67,Trenton,NJ,124697,7.2,"Trenton city, NJ",3474000
+1940,68,Spokane,WA,122001,41.5,"Spokane city, WA",5367000
+1940,69,Kansas City,KS,121458,19.2,"Kansas City city, KS",2036000
+1940,70,Fort Wayne,IN,118410,17.1,"Fort Wayne city, IN",1825000
+1940,71,Camden,NJ,117536,8.7,"Camden city, NJ",3410000
+1940,72,Erie,PA,116955,16.2,"Erie city, PA",4224000
+1940,73,Fall River,MA,115428,33.9,"Fall River city, MA",2523000
+1940,74,Wichita,KS,114966,21.1,"Wichita city, KS",2079000
+1940,75,Wilmington,DE,112504,9.8,"Wilmington city, DE",1077580
+1940,76,Gary,IN,111719,40.3,"Gary city, IN",1827000
+1940,77,Knoxville,TN,111580,25.4,"Knoxville city, TN",4740000
+1940,78,Cambridge,MA,110879,6.3,"Cambridge city, MA",2511000
+1940,79,Reading,PA,110568,8.8,"Reading city, PA",4263624
+1940,80,New Bedford,MA,110341,19.1,"New Bedford city, MA",2545000
+1940,81,Elizabeth,NJ,109912,11.7,"Elizabeth city, NJ",3421000
+1940,82,Tacoma,WA,109408,46.5,"Tacoma city, WA",5370000
+1940,83,Canton,OH,108401,13.9,"Canton city, OH",3912000
+1940,84,Tampa,FL,108391,19.0,"Tampa city, FL",1271000
+1940,85,Sacramento,CA,105958,13.7,"Sacramento city, CA",0664000
+1940,86,Peoria,IL,105087,12.4,"Peoria city, IL",1759000
+1940,87,Somerville,MA,102177,4.1,"Somerville city, MA",2562535
+1940,88,Lowell,MA,101389,12.9,"Lowell city, MA",2537000
+1940,89,South Bend,IN,101268,19.7,"South Bend city, IN",1871000
+1940,90,Duluth,MN,101065,62.3,"Duluth city, MN",2717000
+1940,91,Charlotte,NC,100899,19.3,"Charlotte city, NC",3712000
+1940,92,Utica,NY,100518,15.8,"Utica city, NY",3676540
+1940,93,Waterbury,CT,99314,27.6,"Waterbury city, CT",0980000
+1940,94,Shreveport,LA,98167,18.7,"Shreveport city, LA",2270000
+1940,95,Lynn,MA,98123,10.4,"Lynn city, MA",2537490
+1940,96,Evansville,IN,97062,9.7,"Evansville city, IN",1822000
+1940,97,Allentown,PA,96904,15.7,"Allentown city, PA",4202000
+1940,98,El Paso,TX,96810,13.6,"El Paso city, TX",4824000
+1940,99,Savannah,GA,95996,11.1,"Savannah city, GA",1369000
+1940,100,Little Rock,AR,88039,17.9,"Little Rock city, AR",0541000
+1950,1,New York,NY,7891957,315.1,"New York city, NY",3651000
+1950,2,Chicago,IL,3620962,207.5,"Chicago city, IL",1714000
+1950,3,Philadelphia,PA,2071605,127.2,"Philadelphia city, PA",4260000
+1950,4,Los Angeles,CA,1970358,450.9,"Los Angeles city, CA",0644000
+1950,5,Detroit,MI,1849568,139.6,"Detroit city, MI",2622000
+1950,6,Baltimore,MD,949708,78.7,"Baltimore city, MD",2404000
+1950,7,Cleveland,OH,914808,75.0,"Cleveland city, OH",3916000
+1950,8,St. Louis,MO,856796,61.0,"St. Louis city, MO",2965000
+1950,9,Washington,DC,802178,61.4,"Washington city, DC",1150000
+1950,10,Boston,MA,801444,47.8,"Boston city, MA",2507000
+1950,11,San Francisco,CA,775357,44.6,"San Francisco city, CA",0667000
+1950,12,Pittsburgh,PA,676806,54.2,"Pittsburgh city, PA",4261000
+1950,13,Milwaukee,WI,637392,50.0,"Milwaukee city, WI",5553000
+1950,14,Houston,TX,596163,160.0,"Houston city, TX",4835000
+1950,15,Buffalo,NY,580132,39.4,"Buffalo city, NY",3611000
+1950,16,New Orleans,LA,570445,199.4,"New Orleans city, LA",2255000
+1950,17,Minneapolis,MN,521718,53.8,"Minneapolis city, MN",2743000
+1950,18,Cincinnati,OH,503998,75.1,"Cincinnati city, OH",3915000
+1950,19,Seattle,WA,467591,70.8,"Seattle city, WA",5363000
+1950,20,Kansas City,MO,456622,80.6,"Kansas City city, MO",2938000
+1950,21,Newark,NJ,438776,23.6,"Newark city, NJ",3451000
+1950,22,Dallas,TX,434462,112.0,"Dallas city, TX",4819000
+1950,23,Indianapolis,IN,427173,55.2,"Indianapolis city, IN",1836003
+1950,24,Denver,CO,415786,66.8,"Denver city, CO",0820000
+1950,25,San Antonio,TX,408442,69.5,"San Antonio city, TX",4865000
+1950,26,Memphis,TN,396000,104.2,"Memphis city, TN",4748000
+1950,27,Oakland,CA,384575,53.0,"Oakland city, CA",0653000
+1950,28,Columbus,OH,375901,39.4,"Columbus city, OH",3918000
+1950,29,Portland,OR,373628,64.1,"Portland city, OR",4159000
+1950,30,Louisville,KY,369129,39.9,"Louisville city, KY",2148006
+1950,31,San Diego,CA,334387,99.4,"San Diego city, CA",0666000
+1950,32,Rochester,NY,332488,36.0,"Rochester city, NY",3663000
+1950,33,Atlanta,GA,331314,36.9,"Atlanta city, GA",1304000
+1950,34,Birmingham,AL,326037,65.3,"Birmingham city, AL",0107000
+1950,35,St. Paul,MN,311349,52.2,"St. Paul city, MN",2758000
+1950,36,Toledo,OH,303616,38.3,"Toledo city, OH",3977000
+1950,37,Jersey City,NJ,299017,13.0,"Jersey City city, NJ",3436000
+1950,38,Fort Worth,TX,278778,93.7,"Fort Worth city, TX",4827000
+1950,39,Akron,OH,274605,53.7,"Akron city, OH",3901000
+1950,40,Omaha,NE,251117,40.7,"Omaha city, NE",3137000
+1950,41,Long Beach,CA,250767,34.7,"Long Beach city, CA",0643000
+1950,42,Miami,FL,249276,34.2,"Miami city, FL",1245000
+1950,43,Providence,RI,248674,17.9,"Providence city, RI",4459000
+1950,44,Dayton,OH,243872,25.0,"Dayton city, OH",3921000
+1950,45,Oklahoma City,OK,243504,50.8,"Oklahoma City city, OK",4055000
+1950,46,Richmond,VA,230310,37.1,"Richmond city, VA",5167000
+1950,47,Syracuse,NY,220583,25.3,"Syracuse city, NY",3673000
+1950,48,Norfolk,VA,213513,28.2,"Norfolk city, VA",5157000
+1950,49,Jacksonville,FL,204517,30.2,"Jacksonville city, FL",1235000
+1950,50,Worcester,MA,203486,37.0,"Worcester city, MA",2582000
+1950,51,Tulsa,OK,182740,26.7,"Tulsa city, OK",4075000
+1950,52,Salt Lake City,UT,182121,53.9,"Salt Lake City city, UT",4967000
+1950,53,Des Moines,IA,177965,54.9,"Des Moines city, IA",1921000
+1950,54,Hartford,CT,177397,17.4,"Hartford city, CT",0937000
+1950,55,Grand Rapids,MI,176515,23.4,"Grand Rapids city, MI",2634000
+1950,56,Nashville,TN,174307,22.0,"Nashville city, TN",4752006
+1950,57,Youngstown,OH,168330,32.8,"Youngstown city, OH",3988000
+1950,58,Wichita,KS,168279,25.7,"Wichita city, KS",2079000
+1950,59,New Haven,CT,164443,17.9,"New Haven city, CT",0952000
+1950,60,Flint,MI,163143,29.3,"Flint city, MI",2629000
+1950,61,Springfield,MA,162399,31.7,"Springfield city, MA",2567000
+1950,62,Spokane,WA,161721,41.5,"Spokane city, WA",5367000
+1950,63,Bridgeport,CT,158709,14.6,"Bridgeport city, CT",0908000
+1950,64,Yonkers,NY,152798,17.2,"Yonkers city, NY",3684000
+1950,65,Tacoma,WA,143673,47.9,"Tacoma city, WA",5370000
+1950,66,Paterson,NJ,139336,8.1,"Paterson city, NJ",3457000
+1950,67,Sacramento,CA,137572,16.9,"Sacramento city, CA",0664000
+1950,68,Arlington,VA,135449,24.0,"Arlington CDP, VA",5103000
+1950,69,Albany,NY,134995,19.0,"Albany city, NY",3601000
+1950,70,Charlotte,NC,134042,30.0,"Charlotte city, NC",3712000
+1950,71,Gary,IN,133911,41.6,"Gary city, IN",1827000
+1950,72,Fort Wayne,IN,133607,18.8,"Fort Wayne city, IN",1825000
+1950,73,Austin,TX,132459,32.1,"Austin city, TX",4805000
+1950,74,Chattanooga,TN,131041,28.0,"Chattanooga city, TN",4714000
+1950,75,Erie,PA,130803,18.8,"Erie city, PA",4224000
+1950,76,El Paso,TX,130485,25.6,"El Paso city, TX",4824000
+1950,77,Kansas City,KS,129553,18.7,"Kansas City city, KS",2036000
+1950,78,Mobile,AL,129009,25.4,"Mobile city, AL",0150000
+1950,79,Evansville,IN,128636,18.0,"Evansville city, IN",1822000
+1950,80,Trenton,NJ,128009,7.2,"Trenton city, NJ",3474000
+1950,81,Shreveport,LA,127206,24.0,"Shreveport city, LA",2270000
+1950,82,Baton Rouge,LA,125629,30.2,"Baton Rouge city, LA",2205000
+1950,83,Scranton,PA,125536,24.9,"Scranton city, PA",4269000
+1950,84,Knoxville,TN,124769,25.4,"Knoxville city, TN",4740000
+1950,85,Tampa,FL,124681,19.0,"Tampa city, FL",1271000
+1950,86,Camden,NJ,124555,8.6,"Camden city, NJ",3410000
+1950,87,Cambridge,MA,120740,6.2,"Cambridge city, MA",2511000
+1950,88,Savannah,GA,119638,14.6,"Savannah city, GA",1369000
+1950,89,Canton,OH,116912,14.1,"Canton city, OH",3912000
+1950,90,South Bend,IN,115911,20.2,"South Bend city, IN",1871000
+1950,91,Berkeley,CA,113805,9.5,"Berkeley city, CA",0606000
+1950,92,Elizabeth,NJ,112817,11.7,"Elizabeth city, NJ",3421000
+1950,93,Fall River,MA,111963,33.9,"Fall River city, MA",2523000
+1950,94,Peoria,IL,111856,12.9,"Peoria city, IL",1759000
+1950,95,Wilmington,DE,110356,9.8,"Wilmington city, DE",1077580
+1950,96,Reading,PA,109320,8.8,"Reading city, PA",4263624
+1950,97,New Bedford,MA,109189,19.1,"New Bedford city, MA",2545000
+1950,98,Corpus Christi,TX,108287,21.5,"Corpus Christi city, TX",4817000
+1950,99,Phoenix,AZ,106818,17.1,"Phoenix city, AZ",0455000
+1950,100,Allentown,PA,106756,15.9,"Allentown city, PA",4202000
+1960,1,New York,NY,7781984,315.1,"New York city, NY",3651000
+1960,2,Chicago,IL,3550404,224.2,"Chicago city, IL",1714000
+1960,3,Los Angeles,CA,2479015,454.8,"Los Angeles city, CA",0644000
+1960,4,Philadelphia,PA,2002512,127.2,"Philadelphia city, PA",4260000
+1960,5,Detroit,MI,1670144,139.6,"Detroit city, MI",2622000
+1960,6,Baltimore,MD,939024,79.0,"Baltimore city, MD",2404000
+1960,7,Houston,TX,938219,328.1,"Houston city, TX",4835000
+1960,8,Cleveland,OH,876050,81.2,"Cleveland city, OH",3916000
+1960,9,Washington,DC,763956,61.4,"Washington city, DC",1150000
+1960,10,St. Louis,MO,750026,61.0,"St. Louis city, MO",2965000
+1960,11,Milwaukee,WI,741324,91.1,"Milwaukee city, WI",5553000
+1960,12,San Francisco,CA,740316,47.6,"San Francisco city, CA",0667000
+1960,13,Boston,MA,697197,47.8,"Boston city, MA",2507000
+1960,14,Dallas,TX,679684,279.9,"Dallas city, TX",4819000
+1960,15,New Orleans,LA,627525,198.8,"New Orleans city, LA",2255000
+1960,16,Pittsburgh,PA,604332,54.1,"Pittsburgh city, PA",4261000
+1960,17,San Antonio,TX,587718,160.5,"San Antonio city, TX",4865000
+1960,18,San Diego,CA,573224,192.4,"San Diego city, CA",0666000
+1960,19,Seattle,WA,557087,88.5,"Seattle city, WA",5363000
+1960,20,Buffalo,NY,532759,39.4,"Buffalo city, NY",3611000
+1960,21,Cincinnati,OH,502550,77.3,"Cincinnati city, OH",3915000
+1960,22,Memphis,TN,497524,128.2,"Memphis city, TN",4748000
+1960,23,Denver,CO,493887,71.0,"Denver city, CO",0820000
+1960,24,Atlanta,GA,487455,128.2,"Atlanta city, GA",1304000
+1960,25,Minneapolis,MN,482872,56.5,"Minneapolis city, MN",2743000
+1960,26,Indianapolis,IN,476258,71.2,"Indianapolis city, IN",1836003
+1960,27,Kansas City,MO,475539,129.8,"Kansas City city, MO",2938000
+1960,28,Columbus,OH,471316,89.0,"Columbus city, OH",3918000
+1960,29,Phoenix,AZ,439170,187.4,"Phoenix city, AZ",0455000
+1960,30,Newark,NJ,405220,23.6,"Newark city, NJ",3451000
+1960,31,Louisville,KY,390639,57.1,"Louisville city, KY",2148006
+1960,32,Portland,OR,372676,67.2,"Portland city, OR",4159000
+1960,33,Oakland,CA,367548,53.0,"Oakland city, CA",0653000
+1960,34,Fort Worth,TX,356268,140.5,"Fort Worth city, TX",4827000
+1960,35,Long Beach,CA,344168,45.9,"Long Beach city, CA",0643000
+1960,36,Birmingham,AL,340887,74.5,"Birmingham city, AL",0107000
+1960,37,Oklahoma City,OK,324253,321.5,"Oklahoma City city, OK",4055000
+1960,38,Rochester,NY,318611,36.4,"Rochester city, NY",3663000
+1960,39,Toledo,OH,318003,48.2,"Toledo city, OH",3977000
+1960,40,St. Paul,MN,313411,52.2,"St. Paul city, MN",2758000
+1960,41,Norfolk,VA,305872,50.0,"Norfolk city, VA",5157000
+1960,42,Omaha,NE,301598,51.2,"Omaha city, NE",3137000
+1960,43,Honolulu,HI,294194,83.9,"Honolulu CDP, HI",1571550
+1960,44,Miami,FL,291688,34.2,"Miami city, FL",1245000
+1960,45,Akron,OH,290351,53.9,"Akron city, OH",3901000
+1960,46,El Paso,TX,276687,114.6,"El Paso city, TX",4824000
+1960,47,Jersey City,NJ,276101,13.0,"Jersey City city, NJ",3436000
+1960,48,Tampa,FL,274970,85.0,"Tampa city, FL",1271000
+1960,49,Dayton,OH,262332,33.6,"Dayton city, OH",3921000
+1960,50,Tulsa,OK,261685,47.8,"Tulsa city, OK",4075000
+1960,51,Wichita,KS,254698,51.9,"Wichita city, KS",2079000
+1960,52,Richmond,VA,219958,37.0,"Richmond city, VA",5167000
+1960,53,Syracuse,NY,216038,25.0,"Syracuse city, NY",3673000
+1960,54,Tucson,AZ,212892,70.9,"Tucson city, AZ",0477000
+1960,55,Des Moines,IA,208982,64.5,"Des Moines city, IA",1921000
+1960,56,Providence,RI,207498,17.9,"Providence city, RI",4459000
+1960,57,San Jose,CA,204196,54.5,"San Jose city, CA",0668000
+1960,58,Mobile,AL,202779,152.9,"Mobile city, AL",0150000
+1960,59,Charlotte,NC,201564,64.8,"Charlotte city, NC",3712000
+1960,60,Albuquerque,NM,201189,56.2,"Albuquerque city, NM",3502000
+1960,61,Jacksonville,FL,201030,30.2,"Jacksonville city, FL",1235000
+1960,62,Flint,MI,196940,29.9,"Flint city, MI",2629000
+1960,63,Sacramento,CA,191667,45.1,"Sacramento city, CA",0664000
+1960,64,Yonkers,NY,190634,18.3,"Yonkers city, NY",3684000
+1960,65,Salt Lake City,UT,189454,56.1,"Salt Lake City city, UT",4967000
+1960,66,Worcester,MA,186587,37.0,"Worcester city, MA",2582000
+1960,67,Austin,TX,186545,49.4,"Austin city, TX",4805000
+1960,68,Spokane,WA,181608,43.0,"Spokane city, WA",5367000
+1960,69,St. Petersburg,FL,181298,54.0,"St. Petersburg city, FL",1263000
+1960,70,Gary,IN,178320,41.6,"Gary city, IN",1827000
+1960,71,Grand Rapids,MI,177313,24.4,"Grand Rapids city, MI",2634000
+1960,72,Springfield,MA,174463,33.1,"Springfield city, MA",2567000
+1960,73,Nashville,TN,170874,29.0,"Nashville city, TN",4752006
+1960,74,Corpus Christi,TX,167690,37.8,"Corpus Christi city, TX",4817000
+1960,75,Youngstown,OH,166689,33.2,"Youngstown city, OH",3988000
+1960,76,Shreveport,LA,164372,36.0,"Shreveport city, LA",2270000
+1960,77,Arlington,VA,163401,24.0,"Arlington CDP, VA",5103000
+1960,78,Hartford,CT,162178,17.4,"Hartford city, CT",0937000
+1960,79,Fort Wayne,IN,161776,36.8,"Fort Wayne city, IN",1825000
+1960,80,Bridgeport,CT,156748,17.9,"Bridgeport city, CT",0908000
+1960,81,Baton Rouge,LA,152419,31.0,"Baton Rouge city, LA",2205000
+1960,82,New Haven,CT,152048,17.9,"New Haven city, CT",0952000
+1960,83,Savannah,GA,149245,41.5,"Savannah city, GA",1369000
+1960,84,Tacoma,WA,147979,47.5,"Tacoma city, WA",5370000
+1960,85,Jackson,MS,144422,46.5,"Jackson city, MS",2836000
+1960,86,Paterson,NJ,143663,8.4,"Paterson city, NJ",3457000
+1960,87,Evansville,IN,141543,32.0,"Evansville city, IN",1822000
+1960,88,Erie,PA,138440,18.8,"Erie city, PA",4224000
+1960,89,Amarillo,TX,137969,54.8,"Amarillo city, TX",4803000
+1960,90,Montgomery,AL,134393,31.8,"Montgomery city, AL",0151000
+1960,91,Fresno,CA,133929,28.6,"Fresno city, CA",0627000
+1960,92,South Bend,IN,132445,23.8,"South Bend city, IN",1871000
+1960,93,Chattanooga,TN,130009,36.7,"Chattanooga city, TN",4714000
+1960,94,Albany,NY,129726,19.0,"Albany city, NY",3601000
+1960,95,Lubbock,TX,128691,75.0,"Lubbock city, TX",4845000
+1960,96,Lincoln,NE,128521,25.4,"Lincoln city, NE",3128000
+1960,97,Madison,WI,126706,35.7,"Madison city, WI",5548000
+1960,97,Rockford,IL,126706,26.0,"Rockford city, IL",1765000
+1960,99,Kansas City,KS,121901,40.6,"Kansas City city, KS",2036000
+1960,100,Greensboro,NC,119574,48.6,"Greensboro city, NC",3728000
+1970,1,New York,NY,7894862,299.7,"New York city, NY",3651000
+1970,2,Chicago,IL,3366957,222.6,"Chicago city, IL",1714000
+1970,3,Los Angeles,CA,2816061,463.7,"Los Angeles city, CA",0644000
+1970,4,Philadelphia,PA,1948609,128.5,"Philadelphia city, PA",4260000
+1970,5,Detroit,MI,1511482,138.0,"Detroit city, MI",2622000
+1970,6,Houston,TX,1232802,433.9,"Houston city, TX",4835000
+1970,7,Baltimore,MD,905759,78.3,"Baltimore city, MD",2404000
+1970,8,Dallas,TX,844401,265.6,"Dallas city, TX",4819000
+1970,9,Washington,DC,756510,61.4,"Washington city, DC",1150000
+1970,10,Cleveland,OH,750903,75.9,"Cleveland city, OH",3916000
+1970,11,Indianapolis,IN,744624,379.4,"Indianapolis city, IN",1836003
+1970,12,Milwaukee,WI,717099,95.0,"Milwaukee city, WI",5553000
+1970,13,San Francisco,CA,715674,45.4,"San Francisco city, CA",0667000
+1970,14,San Diego,CA,696769,316.9,"San Diego city, CA",0666000
+1970,15,San Antonio,TX,654153,184.0,"San Antonio city, TX",4865000
+1970,16,Boston,MA,641071,46.0,"Boston city, MA",2507000
+1970,17,Memphis,TN,623530,217.4,"Memphis city, TN",4748000
+1970,18,St. Louis,MO,622236,61.2,"St. Louis city, MO",2965000
+1970,19,New Orleans,LA,593471,197.1,"New Orleans city, LA",2255000
+1970,20,Phoenix,AZ,581562,247.9,"Phoenix city, AZ",0455000
+1970,21,Columbus,OH,539677,134.6,"Columbus city, OH",3918000
+1970,22,Seattle,WA,530831,83.6,"Seattle city, WA",5363000
+1970,23,Jacksonville,FL,528865,766.0,"Jacksonville city, FL",1235000
+1970,24,Pittsburgh,PA,520117,55.2,"Pittsburgh city, PA",4261000
+1970,25,Denver,CO,514678,95.2,"Denver city, CO",0820000
+1970,26,Kansas City,MO,507087,316.3,"Kansas City city, MO",2938000
+1970,27,Atlanta,GA,496973,131.5,"Atlanta city, GA",1304000
+1970,28,Buffalo,NY,462768,41.3,"Buffalo city, NY",3611000
+1970,29,Cincinnati,OH,452524,78.1,"Cincinnati city, OH",3915000
+1970,30,Nashville,TN,448003,507.8,"Nashville-Davidson, TN",4752006
+1970,31,San Jose,CA,445779,136.2,"San Jose city, CA",0668000
+1970,32,Minneapolis,MN,434400,55.1,"Minneapolis city, MN",2743000
+1970,33,Fort Worth,TX,393476,205.0,"Fort Worth city, TX",4827000
+1970,34,Toledo,OH,383818,81.2,"Toledo city, OH",3977000
+1970,35,Portland,OR,382619,89.1,"Portland city, OR",4159000
+1970,36,Newark,NJ,382417,23.5,"Newark city, NJ",3451000
+1970,37,Oklahoma City,OK,366481,635.7,"Oklahoma City city, OK",4055000
+1970,38,Oakland,CA,361561,53.4,"Oakland city, CA",0653000
+1970,39,Louisville,KY,361472,60.0,"Louisville city, KY",2148006
+1970,40,Long Beach,CA,358633,48.7,"Long Beach city, CA",0643000
+1970,41,Omaha,NE,347328,76.6,"Omaha city, NE",3137000
+1970,42,Miami,FL,334859,34.3,"Miami city, FL",1245000
+1970,43,Tulsa,OK,331638,171.9,"Tulsa city, OK",4075000
+1970,44,Honolulu,HI,324871,83.9,"Honolulu CDP, HI",1571550
+1970,45,El Paso,TX,322261,118.3,"El Paso city, TX",4824000
+1970,46,St. Paul,MN,309980,52.2,"St. Paul city, MN",2758000
+1970,47,Norfolk,VA,307951,52.6,"Norfolk city, VA",5157000
+1970,48,Birmingham,AL,300910,79.5,"Birmingham city, AL",0107000
+1970,49,Rochester,NY,296233,36.7,"Rochester city, NY",3663000
+1970,50,Tampa,FL,277767,84.5,"Tampa city, FL",1271000
+1970,51,Wichita,KS,276554,86.5,"Wichita city, KS",2079000
+1970,52,Akron,OH,275425,54.2,"Akron city, OH",3901000
+1970,53,Tucson,AZ,262933,80.0,"Tucson city, AZ",0477000
+1970,54,Jersey City,NJ,260545,15.1,"Jersey City city, NJ",3436000
+1970,55,Sacramento,CA,254413,93.8,"Sacramento city, CA",0664000
+1970,56,Austin,TX,251808,72.1,"Austin city, TX",4805000
+1970,57,Richmond,VA,249621,60.3,"Richmond city, VA",5167000
+1970,58,Albuquerque,NM,243751,82.2,"Albuquerque city, NM",3502000
+1970,59,Dayton,OH,243601,38.3,"Dayton city, OH",3921000
+1970,60,Charlotte,NC,241178,76.0,"Charlotte city, NC",3712000
+1970,61,St. Petersburg,FL,216232,55.4,"St. Petersburg city, FL",1263000
+1970,62,Corpus Christi,TX,204525,100.6,"Corpus Christi city, TX",4817000
+1970,63,Yonkers,NY,204297,17.7,"Yonkers city, NY",3684000
+1970,64,Des Moines,IA,200587,63.2,"Des Moines city, IA",1921000
+1970,65,Grand Rapids,MI,197649,44.9,"Grand Rapids city, MI",2634000
+1970,66,Syracuse,NY,197208,25.8,"Syracuse city, NY",3673000
+1970,67,Flint,MI,193317,32.8,"Flint city, MI",2629000
+1970,68,Mobile,AL,190026,116.6,"Mobile city, AL",0150000
+1970,69,Shreveport,LA,182064,56.9,"Shreveport city, LA",2270000
+1970,70,Warren,MI,179260,34.2,"Warren city, MI",2684000
+1970,71,Providence,RI,179213,18.1,"Providence city, RI",4459000
+1970,72,Fort Wayne,IN,177671,51.5,"Fort Wayne city, IN",1825000
+1970,73,Worcester,MA,176572,37.4,"Worcester city, MA",2582000
+1970,74,Salt Lake City,UT,175885,59.3,"Salt Lake City city, UT",4967000
+1970,75,Gary,IN,175415,42.0,"Gary city, IN",1827000
+1970,76,Knoxville,TN,174587,77.0,"Knoxville city, TN",4740000
+1970,77,Arlington,VA,174284,25.9,"Arlington CDP, VA",5103000
+1970,78,Madison,WI,173258,48.5,"Madison city, WI",5548000
+1970,79,Virginia Beach,VA,172106,220.0,"Virginia Beach city, VA",5182000
+1970,80,Spokane,WA,170516,50.8,"Spokane city, WA",5367000
+1970,81,Kansas City,KS,168213,56.8,"Kansas City city, KS",2036000
+1970,82,Anaheim,CA,166701,33.3,"Anaheim city, CA",0602000
+1970,83,Fresno,CA,165972,41.8,"Fresno city, CA",0627000
+1970,84,Baton Rouge,LA,165963,40.4,"Baton Rouge city, LA",2205000
+1970,85,Springfield,MA,163905,31.7,"Springfield city, MA",2567000
+1970,86,Hartford,CT,158017,17.4,"Hartford city, CT",0937000
+1970,87,Santa Ana,CA,156601,27.0,"Santa Ana city, CA",0669000
+1970,88,Bridgeport,CT,156542,16.1,"Bridgeport city, CT",0908000
+1970,89,Tacoma,WA,154581,47.7,"Tacoma city, WA",5370000
+1970,90,Columbus,GA,154168,69.5,"Columbus city, GA",1319000
+1970,91,Jackson,MS,153968,50.2,"Jackson city, MS",2836000
+1970,92,Lincoln,NE,149518,49.3,"Lincoln city, NE",3128000
+1970,93,Lubbock,TX,149101,75.7,"Lubbock city, TX",4845000
+1970,94,Rockford,IL,147370,34.2,"Rockford city, IL",1765000
+1970,95,Paterson,NJ,144824,8.4,"Paterson city, NJ",3457000
+1970,96,Greensboro,NC,144076,54.4,"Greensboro city, NC",3728000
+1970,97,Riverside,CA,140089,71.5,"Riverside city, CA",0662000
+1970,98,Youngstown,OH,139788,33.6,"Youngstown city, OH",3988000
+1970,99,Fort Lauderdale,FL,139590,29.6,"Fort Lauderdale city, FL",1224000
+1970,100,Evansville,IN,138764,36.0,"Evansville city, IN",1822000
+1980,1,New York,NY,7071639,301.5,"New York city, NY",3651000
+1980,2,Chicago,IL,3005072,228.1,"Chicago city, IL",1714000
+1980,3,Los Angeles,CA,2966850,464.7,"Los Angeles city, CA",0644000
+1980,4,Philadelphia,PA,1688210,136.0,"Philadelphia city, PA",4260000
+1980,5,Houston,TX,1595138,556.4,"Houston city, TX",4835000
+1980,6,Detroit,MI,1203339,135.6,"Detroit city, MI",2622000
+1980,7,Dallas,TX,904078,333.0,"Dallas city, TX",4819000
+1980,8,San Diego,CA,875538,320.0,"San Diego city, CA",0666000
+1980,9,Phoenix,AZ,789704,324.0,"Phoenix city, AZ",0455000
+1980,10,Baltimore,MD,786775,80.3,"Baltimore city, MD",2404000
+1980,11,San Antonio,TX,785880,262.7,"San Antonio city, TX",4865000
+1980,12,Indianapolis,IN,700807,352.0,"Indianapolis city, IN",1836003
+1980,13,San Francisco,CA,678974,46.4,"San Francisco city, CA",0667000
+1980,14,Memphis,TN,646356,264.1,"Memphis city, TN",4748000
+1980,15,Washington,DC,638333,62.7,"Washington city, DC",1150000
+1980,16,Milwaukee,WI,636212,95.8,"Milwaukee city, WI",5553000
+1980,17,San Jose,CA,629442,158.0,"San Jose city, CA",0668000
+1980,18,Cleveland,OH,573822,79.0,"Cleveland city, OH",3916000
+1980,19,Columbus,OH,564871,180.9,"Columbus city, OH",3918000
+1980,20,Boston,MA,562994,47.2,"Boston city, MA",2507000
+1980,21,New Orleans,LA,557515,199.4,"New Orleans city, LA",2255000
+1980,22,Jacksonville,FL,540920,759.7,"Jacksonville city, FL",1235000
+1980,23,Seattle,WA,493846,83.6,"Seattle city, WA",5363000
+1980,24,Denver,CO,492365,110.6,"Denver city, CO",0820000
+1980,25,Nashville,TN,455651,479.5,"Nashville-Davidson, TN",4752006
+1980,26,St. Louis,MO,453085,61.4,"St. Louis city, MO",2965000
+1980,27,Kansas City,MO,448159,316.3,"Kansas City city, MO",2938000
+1980,28,El Paso,TX,425259,239.2,"El Paso city, TX",4824000
+1980,29,Atlanta,GA,425022,131.0,"Atlanta city, GA",1304000
+1980,30,Pittsburgh,PA,423938,55.4,"Pittsburgh city, PA",4261000
+1980,31,Oklahoma City,OK,403213,603.6,"Oklahoma City city, OK",4055000
+1980,32,Cincinnati,OH,385457,78.1,"Cincinnati city, OH",3915000
+1980,33,Fort Worth,TX,385164,240.2,"Fort Worth city, TX",4827000
+1980,34,Minneapolis,MN,370951,55.1,"Minneapolis city, MN",2743000
+1980,35,Portland,OR,366383,103.3,"Portland city, OR",4159000
+1980,36,Honolulu,HI,365048,87.0,"Honolulu CDP, HI",1571550
+1980,37,Long Beach,CA,361334,49.8,"Long Beach city, CA",0643000
+1980,38,Tulsa,OK,360919,185.6,"Tulsa city, OK",4075000
+1980,39,Buffalo,NY,357870,41.8,"Buffalo city, NY",3611000
+1980,40,Toledo,OH,354635,84.2,"Toledo city, OH",3977000
+1980,41,Miami,FL,346865,34.3,"Miami city, FL",1245000
+1980,42,Austin,TX,345496,116.0,"Austin city, TX",4805000
+1980,43,Oakland,CA,339337,53.9,"Oakland city, CA",0653000
+1980,44,Albuquerque,NM,331767,95.3,"Albuquerque city, NM",3502000
+1980,45,Tucson,AZ,330537,98.8,"Tucson city, AZ",0477000
+1980,46,Newark,NJ,329248,24.1,"Newark city, NJ",3451000
+1980,47,Charlotte,NC,314447,139.7,"Charlotte city, NC",3712000
+1980,48,Omaha,NE,314255,90.9,"Omaha city, NE",3137000
+1980,49,Louisville,KY,298451,60.0,"Louisville city, KY",2148006
+1980,50,Birmingham,AL,284413,98.5,"Birmingham city, AL",0107000
+1980,51,Wichita,KS,279272,101.4,"Wichita city, KS",2079000
+1980,52,Sacramento,CA,275741,96.1,"Sacramento city, CA",0664000
+1980,53,Tampa,FL,271523,84.4,"Tampa city, FL",1271000
+1980,54,St. Paul,MN,270230,52.4,"St. Paul city, MN",2758000
+1980,55,Norfolk,VA,266979,53.0,"Norfolk city, VA",5157000
+1980,56,Virginia Beach,VA,262199,255.9,"Virginia Beach city, VA",5182000
+1980,57,Rochester,NY,241741,34.2,"Rochester city, NY",3663000
+1980,58,St. Petersburg,FL,238647,55.5,"St. Petersburg city, FL",1263000
+1980,59,Akron,OH,237177,57.5,"Akron city, OH",3901000
+1980,60,Corpus Christi,TX,231999,104.0,"Corpus Christi city, TX",4817000
+1980,61,Jersey City,NJ,223532,13.2,"Jersey City city, NJ",3436000
+1980,62,Baton Rouge,LA,219419,61.6,"Baton Rouge city, LA",2205000
+1980,63,Anaheim,CA,219311,41.7,"Anaheim city, CA",0602000
+1980,64,Richmond,VA,219214,60.1,"Richmond city, VA",5167000
+1980,65,Fresno,CA,218202,65.6,"Fresno city, CA",0627000
+1980,66,Colorado Springs,CO,215150,103.4,"Colorado Springs city, CO",0816000
+1980,67,Shreveport,LA,205820,80.9,"Shreveport city, LA",2270000
+1980,68,Lexington,KY,204165,284.7,"Lexington-Fayette, KY",2146027
+1980,69,Santa Ana,CA,203713,27.4,"Santa Ana city, CA",0669000
+1980,70,Dayton,OH,203371,48.4,"Dayton city, OH",3921000
+1980,71,Jackson,MS,202895,106.2,"Jackson city, MS",2836000
+1980,72,Mobile,AL,200452,123.0,"Mobile city, AL",0150000
+1980,73,Yonkers,NY,195351,18.3,"Yonkers city, NY",3684000
+1980,74,Des Moines,IA,191003,66.1,"Des Moines city, IA",1921000
+1980,75,Grand Rapids,MI,181843,43.4,"Grand Rapids city, MI",2634000
+1980,76,Montgomery,AL,177857,128.3,"Montgomery city, AL",0151000
+1980,77,Knoxville,TN,175030,77.1,"Knoxville city, TN",4740000
+1980,78,Anchorage,AK,174431,1732.0,"Anchorage city, AK",0203000
+1980,79,Lubbock,TX,173979,90.6,"Lubbock city, TX",4845000
+1980,80,Fort Wayne,IN,172196,52.6,"Fort Wayne city, IN",1825000
+1980,81,Lincoln,NE,171932,60.0,"Lincoln city, NE",3128000
+1980,82,Spokane,WA,171300,51.7,"Spokane city, WA",5367000
+1980,83,Riverside,CA,170876,71.8,"Riverside city, CA",0662000
+1980,84,Madison,WI,170616,53.9,"Madison city, WI",5548000
+1980,85,Huntington Beach,CA,170505,27.2,"Huntington Beach city, CA",0636000
+1980,86,Syracuse,NY,170105,23.8,"Syracuse city, NY",3673000
+1980,87,Chattanooga,TN,169565,123.8,"Chattanooga city, TN",4714000
+1980,88,Columbus,GA,169441,217.5,"Columbus city, GA",1319000
+1980,89,Las Vegas,NV,164674,55.0,"Las Vegas city, NV",3240000
+1980,90,Metairie,LA,164160,23.2,"Metairie CDP, LA",2250115
+1980,91,Salt Lake City,UT,163033,75.2,"Salt Lake City city, UT",4967000
+1980,92,Worcester,MA,161799,37.4,"Worcester city, MA",2582000
+1980,93,Warren,MI,161134,34.4,"Warren city, MI",2684000
+1980,94,Kansas City,KS,161087,107.4,"Kansas City city, KS",2036000
+1980,95,Arlington,TX,160113,79.1,"Arlington city, TX",4804000
+1980,96,Flint,MI,159611,32.4,"Flint city, MI",2629000
+1980,97,Aurora,CO,158588,59.8,"Aurora city, CO",0804000
+1980,98,Tacoma,WA,158501,47.7,"Tacoma city, WA",5370000
+1980,99,Little Rock,AR,158461,79.4,"Little Rock city, AR",0541000
+1980,100,Providence,RI,156804,18.9,"Providence city, RI",4459000
+1990,1,New York,NY,7322564,308.9,"New York city, NY",3651000
+1990,2,Los Angeles,CA,3485398,469.3,"Los Angeles city, CA",0644000
+1990,3,Chicago,IL,2783726,227.2,"Chicago city, IL",1714000
+1990,4,Houston,TX,1630553,539.9,"Houston city, TX",4835000
+1990,5,Philadelphia,PA,1585577,135.1,"Philadelphia city, PA",4260000
+1990,6,San Diego,CA,1110549,324.0,"San Diego city, CA",0666000
+1990,7,Detroit,MI,1027974,138.7,"Detroit city, MI",2622000
+1990,8,Dallas,TX,1006877,342.4,"Dallas city, TX",4819000
+1990,9,Phoenix,AZ,983403,419.9,"Phoenix city, AZ",0455000
+1990,10,San Antonio,TX,935933,333.0,"San Antonio city, TX",4865000
+1990,11,San Jose,CA,782248,171.3,"San Jose city, CA",0668000
+1990,12,Baltimore,MD,736014,80.8,"Baltimore city, MD",2404000
+1990,13,Indianapolis,IN,731327,361.7,"Indianapolis city, IN",1836003
+1990,14,San Francisco,CA,723959,46.7,"San Francisco city, CA",0667000
+1990,15,Jacksonville,FL,635230,758.7,"Jacksonville city, FL",1235000
+1990,16,Columbus,OH,632910,190.9,"Columbus city, OH",3918000
+1990,17,Milwaukee,WI,628088,96.1,"Milwaukee city, WI",5553000
+1990,18,Memphis,TN,610337,256.0,"Memphis city, TN",4748000
+1990,19,Washington,DC,606900,61.4,"Washington city, DC",1150000
+1990,20,Boston,MA,574283,48.4,"Boston city, MA",2507000
+1990,21,Seattle,WA,516259,83.9,"Seattle city, WA",5363000
+1990,22,El Paso,TX,515342,245.4,"El Paso city, TX",4824000
+1990,23,Cleveland,OH,505616,77.0,"Cleveland city, OH",3916000
+1990,24,New Orleans,LA,496938,180.6,"New Orleans city, LA",2255000
+1990,25,Nashville,TN,488374,473.3,"Nashville-Davidson, TN",4752006
+1990,26,Denver,CO,467610,153.3,"Denver city, CO",0820000
+1990,27,Austin,TX,465622,217.8,"Austin city, TX",4805000
+1990,28,Fort Worth,TX,447619,281.1,"Fort Worth city, TX",4827000
+1990,29,Oklahoma City,OK,444719,608.2,"Oklahoma City city, OK",4055000
+1990,30,Portland,OR,437319,124.7,"Portland city, OR",4159000
+1990,31,Kansas City,MO,435146,311.5,"Kansas City city, MO",2938000
+1990,32,Long Beach,CA,429433,50.0,"Long Beach city, CA",0643000
+1990,33,Tucson,AZ,405390,156.3,"Tucson city, AZ",0477000
+1990,34,St. Louis,MO,396685,61.9,"St. Louis city, MO",2965000
+1990,35,Charlotte,NC,395934,174.3,"Charlotte city, NC",3712000
+1990,36,Atlanta,GA,394017,131.8,"Atlanta city, GA",1304000
+1990,37,Virginia Beach,VA,393069,248.3,"Virginia Beach city, VA",5182000
+1990,38,Albuquerque,NM,384736,132.2,"Albuquerque city, NM",3502000
+1990,39,Oakland,CA,372242,56.1,"Oakland city, CA",0653000
+1990,40,Pittsburgh,PA,369879,55.6,"Pittsburgh city, PA",4261000
+1990,41,Sacramento,CA,369365,96.3,"Sacramento city, CA",0664000
+1990,42,Minneapolis,MN,368383,54.9,"Minneapolis city, MN",2743000
+1990,43,Tulsa,OK,367302,183.5,"Tulsa city, OK",4075000
+1990,44,Honolulu,HI,365272,82.8,"Honolulu CDP, HI",1571550
+1990,45,Cincinnati,OH,364040,77.2,"Cincinnati city, OH",3915000
+1990,46,Miami,FL,358548,35.6,"Miami city, FL",1245000
+1990,47,Fresno,CA,354202,99.1,"Fresno city, CA",0627000
+1990,48,Omaha,NE,335795,100.6,"Omaha city, NE",3137000
+1990,49,Toledo,OH,332943,80.6,"Toledo city, OH",3977000
+1990,50,Buffalo,NY,328123,40.6,"Buffalo city, NY",3611000
+1990,51,Wichita,KS,304011,115.1,"Wichita city, KS",2079000
+1990,52,Santa Ana,CA,293742,27.1,"Santa Ana city, CA",0669000
+1990,53,Mesa,AZ,288091,108.6,"Mesa city, AZ",0446000
+1990,54,Colorado Springs,CO,281140,183.2,"Colorado Springs city, CO",0816000
+1990,55,Tampa,FL,280015,108.7,"Tampa city, FL",1271000
+1990,56,Newark,NJ,275221,23.8,"Newark city, NJ",3451000
+1990,57,St. Paul,MN,272235,52.8,"St. Paul city, MN",2758000
+1990,58,Louisville,KY,269063,62.1,"Louisville city, KY",2148006
+1990,59,Anaheim,CA,266406,44.3,"Anaheim city, CA",0602000
+1990,60,Birmingham,AL,265968,148.5,"Birmingham city, AL",0107000
+1990,61,Arlington,TX,261721,93.0,"Arlington city, TX",4804000
+1990,62,Norfolk,VA,261229,53.8,"Norfolk city, VA",5157000
+1990,63,Las Vegas,NV,258295,83.3,"Las Vegas city, NV",3240000
+1990,64,Corpus Christi,TX,257453,135.0,"Corpus Christi city, TX",4817000
+1990,65,St. Petersburg,FL,238629,59.2,"St. Petersburg city, FL",1263000
+1990,66,Rochester,NY,231636,35.8,"Rochester city, NY",3663000
+1990,67,Jersey City,NJ,228537,14.9,"Jersey City city, NJ",3436000
+1990,68,Riverside,CA,226505,77.7,"Riverside city, CA",0662000
+1990,69,Anchorage,AK,226338,1697.6,"Anchorage city, AK",0203000
+1990,70,Lexington,KY,225366,284.5,"Lexington-Fayette, KY",2146027
+1990,71,Akron,OH,223019,62.2,"Akron city, OH",3901000
+1990,72,Aurora,CO,222103,132.5,"Aurora city, CO",0804000
+1990,73,Baton Rouge,LA,219531,73.9,"Baton Rouge city, LA",2205000
+1990,74,Stockton,CA,210943,52.6,"Stockton city, CA",0675000
+1990,75,Raleigh,NC,207951,88.1,"Raleigh city, NC",3755000
+1990,76,Richmond,VA,203056,60.1,"Richmond city, VA",5167000
+1990,77,Shreveport,LA,198525,98.6,"Shreveport city, LA",2270000
+1990,78,Jackson,MS,196637,109.0,"Jackson city, MS",2836000
+1990,79,Mobile,AL,196278,118.0,"Mobile city, AL",0150000
+1990,80,Des Moines,IA,193187,75.3,"Des Moines city, IA",1921000
+1990,81,Lincoln,NE,191972,63.3,"Lincoln city, NE",3128000
+1990,82,Madison,WI,191262,57.8,"Madison city, WI",5548000
+1990,83,Grand Rapids,MI,189126,44.3,"Grand Rapids city, MI",2634000
+1990,84,Yonkers,NY,188082,18.1,"Yonkers city, NY",3684000
+1990,85,Hialeah,FL,188004,19.2,"Hialeah city, FL",1230000
+1990,86,Montgomery,AL,187106,135.0,"Montgomery city, AL",0151000
+1990,87,Lubbock,TX,186206,104.1,"Lubbock city, TX",4845000
+1990,88,Greensboro,NC,183521,79.8,"Greensboro city, NC",3728000
+1990,89,Dayton,OH,182044,55.0,"Dayton city, OH",3921000
+1990,90,Huntington Beach,CA,181519,26.4,"Huntington Beach city, CA",0636000
+1990,91,Garland,TX,180650,57.3,"Garland city, TX",4829000
+1990,92,Glendale,CA,180038,30.6,"Glendale city, CA",0630000
+1990,93,Columbus,GA,178681,216.1,"Columbus city, GA",1319000
+1990,94,Spokane,WA,177196,55.9,"Spokane city, WA",5367000
+1990,95,Tacoma,WA,176664,48.0,"Tacoma city, WA",5370000
+1990,96,Little Rock,AR,175795,102.9,"Little Rock city, AR",0541000
+1990,97,Bakersfield,CA,174820,91.8,"Bakersfield city, CA",0603526
+1990,98,Fremont,CA,173339,77.0,"Fremont city, CA",0626000
+1990,99,Fort Wayne,IN,173072,62.7,"Fort Wayne city, IN",1825000
+1990,100,Arlington,VA,170936,25.9,"Arlington CDP, VA",5103000
+2000,1,New York,NY,8008278,302.6,"New York city, NY",3651000
+2000,2,Los Angeles,CA,3694820,467.6,"Los Angeles city, CA",0644000
+2000,3,Chicago,IL,2896016,227.5,"Chicago city, IL",1714000
+2000,4,Houston,TX,1953631,575.8,"Houston city, TX",4835000
+2000,5,Philadelphia,PA,1517550,134.1,"Philadelphia city, PA",4260000
+2000,6,Phoenix,AZ,1321045,473.6,"Phoenix city, AZ",0455000
+2000,7,San Diego,CA,1223400,325.0,"San Diego city, CA",0666000
+2000,8,Dallas,TX,1188580,340.4,"Dallas city, TX",4819000
+2000,9,San Antonio,TX,1144646,406.6,"San Antonio city, TX",4865000
+2000,10,Detroit,MI,951270,138.7,"Detroit city, MI",2622000
+2000,11,San Jose,CA,894943,174.8,"San Jose city, CA",0668000
+2000,12,Indianapolis,IN,781870,361.5,"Indianapolis city (balance), IN",1836003
+2000,13,San Francisco,CA,776733,46.9,"San Francisco city, CA",0667000
+2000,14,Jacksonville,FL,735617,746.9,"Jacksonville city, FL",1235000
+2000,15,Columbus,OH,711470,206.6,"Columbus city, OH",3918000
+2000,16,Austin,TX,656562,252.6,"Austin city, TX",4805000
+2000,17,Baltimore,MD,651154,80.9,"Baltimore city, MD",2404000
+2000,18,Memphis,TN,650100,286.2,"Memphis city, TN",4748000
+2000,19,Milwaukee,WI,596974,96.1,"Milwaukee city, WI",5553000
+2000,20,Boston,MA,589141,48.4,"Boston city, MA",2507000
+2000,21,Washington,DC,572059,61.1,"Washington city, DC",1150000
+2000,22,El Paso,TX,563662,249.6,"El Paso city, TX",4824000
+2000,23,Seattle,WA,563374,83.9,"Seattle city, WA",5363000
+2000,24,Denver,CO,554636,153.0,"Denver city, CO",0820000
+2000,25,Nashville,TN,545524,475.1,"Nashville-Davidson (balance), TN",4752006
+2000,26,Charlotte,NC,540828,241.3,"Charlotte city, NC",3712000
+2000,27,Fort Worth,TX,534694,291.7,"Fort Worth city, TX",4827000
+2000,28,Portland,OR,529121,133.6,"Portland city, OR",4159000
+2000,29,Oklahoma City,OK,506132,606.3,"Oklahoma City city, OK",4055000
+2000,30,Tucson,AZ,486699,194.7,"Tucson city, AZ",0477000
+2000,31,New Orleans,LA,484674,169.3,"New Orleans city, LA",2255000
+2000,32,Las Vegas,NV,478434,113.6,"Las Vegas city, NV",3240000
+2000,33,Cleveland,OH,478403,77.6,"Cleveland city, OH",3916000
+2000,34,Long Beach,CA,461522,49.9,"Long Beach city, CA",0643000
+2000,35,Albuquerque,NM,448607,180.0,"Albuquerque city, NM",3502000
+2000,36,Kansas City,MO,441545,314.1,"Kansas City city, MO",2938000
+2000,37,Fresno,CA,427652,104.4,"Fresno city, CA",0627000
+2000,38,Virginia Beach,VA,425257,249.0,"Virginia Beach city, VA",5182000
+2000,39,Atlanta,GA,416474,131.5,"Atlanta city, GA",1304000
+2000,40,Sacramento,CA,407018,96.9,"Sacramento city, CA",0664000
+2000,41,Oakland,CA,399484,55.8,"Oakland city, CA",0653000
+2000,42,Mesa,AZ,396375,124.8,"Mesa city, AZ",0446000
+2000,43,Tulsa,OK,393049,182.7,"Tulsa city, OK",4075000
+2000,44,Omaha,NE,390007,115.2,"Omaha city, NE",3137000
+2000,45,Minneapolis,MN,382618,54.8,"Minneapolis city, MN",2743000
+2000,46,Honolulu,HI,371657,85.8,"Honolulu CDP, HI",1517000
+2000,47,Miami,FL,362470,35.9,"Miami city, FL",1245000
+2000,48,Colorado Springs,CO,360890,185.6,"Colorado Springs city, CO",0816000
+2000,49,St. Louis,MO,348189,61.9,"St. Louis city, MO",2965000
+2000,50,Wichita,KS,344284,135.2,"Wichita city, KS",2079000
+2000,51,Santa Ana,CA,337977,27.3,"Santa Ana city, CA",0669000
+2000,52,Pittsburgh,PA,334563,55.3,"Pittsburgh city, PA",4261000
+2000,53,Arlington,TX,332969,95.1,"Arlington city, TX",4804000
+2000,54,Cincinnati,OH,331285,77.9,"Cincinnati city, OH",3915000
+2000,55,Anaheim,CA,328014,49.5,"Anaheim city, CA",0602000
+2000,56,Toledo,OH,313619,80.6,"Toledo city, OH",3977000
+2000,57,Tampa,FL,303447,108.9,"Tampa city, FL",1271000
+2000,58,Buffalo,NY,292648,40.4,"Buffalo city, NY",3611000
+2000,59,St. Paul,MN,287151,52.0,"St. Paul city, MN",2758000
+2000,60,Corpus Christi,TX,277454,156.1,"Corpus Christi city, TX",4817000
+2000,61,Aurora,CO,276393,142.3,"Aurora city, CO",0804000
+2000,62,Raleigh,NC,276093,115.2,"Raleigh city, NC",3755000
+2000,63,Newark,NJ,273546,24.2,"Newark city, NJ",3451000
+2000,64,Lexington,KY,260512,283.6,"Lexington-Fayette, KY",2146027
+2000,65,Anchorage,AK,260283,1704.7,"Anchorage municipality, AK",0203000
+2000,66,Louisville,KY,256231,61.5,"Louisville city, KY",2148000
+2000,67,Riverside,CA,255166,78.2,"Riverside city, CA",0662000
+2000,68,St. Petersburg,FL,248232,59.0,"St. Petersburg city, FL",1263000
+2000,69,Bakersfield,CA,247057,113.2,"Bakersfield city, CA",0603526
+2000,70,Stockton,CA,243771,53.2,"Stockton city, CA",0675000
+2000,71,Birmingham,AL,242820,149.4,"Birmingham city, AL",0107000
+2000,72,Jersey City,NJ,240055,14.8,"Jersey City city, NJ",3436000
+2000,73,Norfolk,VA,234403,54.1,"Norfolk city, VA",5157000
+2000,74,Baton Rouge,LA,227818,76.8,"Baton Rouge city, LA",2205000
+2000,75,Hialeah,FL,226419,19.1,"Hialeah city, FL",1230000
+2000,76,Lincoln,NE,225581,74.4,"Lincoln city, NE",3128000
+2000,77,Greensboro,NC,223891,104.4,"Greensboro city, NC",3728000
+2000,78,Plano,TX,222030,71.7,"Plano city, TX",4858016
+2000,79,Rochester,NY,219773,35.8,"Rochester city, NY",3663000
+2000,80,Glendale,AZ,218812,55.6,"Glendale city, AZ",0427820
+2000,81,Akron,OH,217074,62.0,"Akron city, OH",3901000
+2000,82,Garland,TX,215768,57.1,"Garland city, TX",4829000
+2000,83,Madison,WI,208054,68.2,"Madison city, WI",5548000
+2000,84,Fort Wayne,IN,205727,79.1,"Fort Wayne city, IN",1825000
+2000,85,Fremont,CA,203413,77.5,"Fremont city, CA",0626000
+2000,86,Scottsdale,AZ,202705,183.4,"Scottsdale city, AZ",0465000
+2000,87,Montgomery,AL,201568,153.8,"Montgomery city, AL",0151000
+2000,88,Shreveport,LA,200145,102.5,"Shreveport city, LA",2270000
+2000,89,Lubbock,TX,199564,113.9,"Lubbock city, TX",4845000
+2000,90,Chesapeake,VA,199184,340.8,"Chesapeake city, VA",5116000
+2000,91,Mobile,AL,198915,117.3,"Mobile city, AL",0150000
+2000,92,Des Moines,IA,198682,75.6,"Des Moines city, IA",1921000
+2000,93,Grand Rapids,MI,197800,44.3,"Grand Rapids city, MI",2634000
+2000,94,Richmond,VA,197790,59.8,"Richmond city, VA",5167000
+2000,95,Yonkers,NY,196086,18.0,"Yonkers city, NY",3684000
+2000,96,Spokane,WA,195629,58.0,"Spokane city, WA",5367000
+2000,97,Augusta,GA,195182,302.4,"Augusta-Richmond County (balance), GA",1304204
+2000,98,Glendale,CA,194973,30.5,"Glendale city, CA",0630000
+2000,99,Tacoma,WA,193556,49.9,"Tacoma city, WA",5370000
+2000,100,Irving,TX,191615,66.8,"Irving city, TX",4837000
+2010,1,New York,NY,8175133,300.5,"New York city, NY",3651000
+2010,2,Los Angeles,CA,3792621,469.5,"Los Angeles city, CA",0644000
+2010,3,Chicago,IL,2695598,227.3,"Chicago city, IL",1714000
+2010,4,Houston,TX,2099451,599.9,"Houston city, TX",4835000
+2010,5,Philadelphia,PA,1526006,134.4,"Philadelphia city, PA",4260000
+2010,6,Phoenix,AZ,1445632,516.8,"Phoenix city, AZ",0455000
+2010,7,San Antonio,TX,1327407,461.4,"San Antonio city, TX",4865000
+2010,8,San Diego,CA,1307402,325.9,"San Diego city, CA",0666000
+2010,9,Dallas,TX,1197816,341.6,"Dallas city, TX",4819000
+2010,10,San Jose,CA,945942,177.1,"San Jose city, CA",0668000
+2010,11,Jacksonville,FL,821784,747.5,"Jacksonville city, FL",1235000
+2010,12,Indianapolis,IN,820445,361.7,"Indianapolis city (balance), IN",1836003
+2010,13,San Francisco,CA,805235,46.9,"San Francisco city, CA",0667000
+2010,14,Austin,TX,790390,297.9,"Austin city, TX",4805000
+2010,15,Columbus,OH,787033,217.5,"Columbus city, OH",3918000
+2010,16,Fort Worth,TX,741206,339.9,"Fort Worth city, TX",4827000
+2010,17,Charlotte,NC,731424,297.6,"Charlotte city, NC",3712000
+2010,18,Detroit,MI,713777,138.7,"Detroit city, MI",2622000
+2010,19,El Paso,TX,649121,255.5,"El Paso city, TX",4824000
+2010,20,Memphis,TN,646889,314.7,"Memphis city, TN",4748000
+2010,21,Baltimore,MD,620961,80.9,"Baltimore city, MD",2404000
+2010,22,Boston,MA,617594,48.3,"Boston city, MA",2507000
+2010,23,Seattle,WA,608660,83.8,"Seattle city, WA",5363000
+2010,24,Washington,DC,601723,61.1,"Washington city, DC",1150000
+2010,25,Nashville,TN,601222,474.8,"Nashville-Davidson metropolitan government (balance), TN",4752006
+2010,26,Denver,CO,600158,153.2,"Denver city, CO",0820000
+2010,27,Louisville,KY,597337,325.6,"Louisville/Jefferson County metro government (balance), KY",2148006
+2010,28,Milwaukee,WI,594833,96.2,"Milwaukee city, WI",5553000
+2010,29,Portland,OR,583776,133.5,"Portland city, OR",4159000
+2010,30,Las Vegas,NV,583756,135.7,"Las Vegas city, NV",3240000
+2010,31,Oklahoma City,OK,579999,606.5,"Oklahoma City city, OK",4055000
+2010,32,Albuquerque,NM,545852,187.9,"Albuquerque city, NM",3502000
+2010,33,Tucson,AZ,520116,226.5,"Tucson city, AZ",0477000
+2010,34,Fresno,CA,494665,111.1,"Fresno city, CA",0627000
+2010,35,Sacramento,CA,466488,97.9,"Sacramento city, CA",0664000
+2010,36,Long Beach,CA,462257,50.6,"Long Beach city, CA",0643000
+2010,37,Kansas City,MO,459787,314.7,"Kansas City city, MO",2938000
+2010,38,Mesa,AZ,439041,136.6,"Mesa city, AZ",0446000
+2010,39,Virginia Beach,VA,437994,244.7,"Virginia Beach city, VA",5182000
+2010,40,Atlanta,GA,420003,133.0,"Atlanta city, GA",1304000
+2010,41,Colorado Springs,CO,416427,194.0,"Colorado Springs city, CO",0816000
+2010,42,Omaha,NE,408958,127.1,"Omaha city, NE",3137000
+2010,43,Raleigh,NC,403892,143.0,"Raleigh city, NC",3755000
+2010,44,Miami,FL,399457,36.0,"Miami city, FL",1245000
+2010,45,Cleveland,OH,396815,77.7,"Cleveland city, OH",3916000
+2010,46,Tulsa,OK,391906,196.5,"Tulsa city, OK",4075000
+2010,47,Oakland,CA,390724,55.8,"Oakland city, CA",0653000
+2010,48,Minneapolis,MN,382578,54.0,"Minneapolis city, MN",2743000
+2010,49,Wichita,KS,382368,159.3,"Wichita city, KS",2079000
+2010,50,Arlington,TX,365438,95.8,"Arlington city, TX",4804000
+2010,51,Bakersfield,CA,347483,142.2,"Bakersfield city, CA",0603526
+2010,52,New Orleans,LA,343829,169.5,"New Orleans city, LA",2255000
+2010,53,Honolulu,HI,337256,60.5,"Urban Honolulu CDP, HI",1571550
+2010,54,Anaheim,CA,336265,50.2,"Anaheim city, CA",0602000
+2010,55,Tampa,FL,335709,113.6,"Tampa city, FL",1271000
+2010,56,Aurora,CO,325078,154.1,"Aurora city, CO",0804000
+2010,57,Santa Ana,CA,324528,27.5,"Santa Ana city, CA",0669000
+2010,58,St. Louis,MO,319294,61.7,"St. Louis city, MO",2965000
+2010,59,Pittsburgh,PA,305704,55.4,"Pittsburgh city, PA",4261000
+2010,60,Corpus Christi,TX,305215,161.7,"Corpus Christi city, TX",4817000
+2010,61,Riverside,CA,303871,81.2,"Riverside city, CA",0662000
+2010,62,Cincinnati,OH,296943,77.9,"Cincinnati city, OH",3915000
+2010,63,Lexington,KY,295803,283.6,"Lexington-Fayette urban county, KY",2146027
+2010,64,Anchorage,AK,291826,1706.7,"Anchorage municipality, AK",0203000
+2010,65,Stockton,CA,291707,61.7,"Stockton city, CA",0675000
+2010,66,Toledo,OH,287208,80.7,"Toledo city, OH",3977000
+2010,67,St. Paul,MN,285068,52.0,"St. Paul city, MN",2758000
+2010,68,Newark,NJ,277140,24.1,"Newark city, NJ",3451000
+2010,69,Greensboro,NC,269666,126.6,"Greensboro city, NC",3728000
+2010,70,Buffalo,NY,261310,40.4,"Buffalo city, NY",3611000
+2010,71,Plano,TX,259841,71.6,"Plano city, TX",4858016
+2010,72,Lincoln,NE,258379,89.1,"Lincoln city, NE",3128000
+2010,73,Henderson,NV,257729,107.0,"Henderson city, NV",3231900
+2010,74,Fort Wayne,IN,253691,110.6,"Fort Wayne city, IN",1825000
+2010,75,Jersey City,NJ,247597,14.7,"Jersey City city, NJ",3436000
+2010,76,St. Petersburg,FL,244769,61.7,"St. Petersburg city, FL",1263000
+2010,77,Chula Vista,CA,243916,49.6,"Chula Vista city, CA",0613392
+2010,78,Norfolk,VA,242803,53.3,"Norfolk city, VA",5157000
+2010,79,Orlando,FL,238300,102.5,"Orlando city, FL",1253000
+2010,80,Chandler,AZ,236123,64.5,"Chandler city, AZ",0412000
+2010,81,Laredo,TX,236091,88.9,"Laredo city, TX",4841464
+2010,82,Madison,WI,233209,76.7,"Madison city, WI",5548000
+2010,83,Winston-Salem,NC,229617,132.5,"Winston-Salem city, NC",3775000
+2010,84,Lubbock,TX,229573,122.3,"Lubbock city, TX",4845000
+2010,85,Baton Rouge,LA,229493,76.8,"Baton Rouge city, LA",2205000
+2010,86,Durham,NC,228330,106.7,"Durham city, NC",3719000
+2010,87,Garland,TX,226876,57.2,"Garland city, TX",4829000
+2010,88,Glendale,AZ,226721,59.7,"Glendale city, AZ",0427820
+2010,89,Reno,NV,225221,103.1,"Reno city, NV",3260600
+2010,90,Hialeah,FL,224669,21.6,"Hialeah city, FL",1230000
+2010,91,Paradise,NV,223167,46.7,"Paradise CDP, NV",3254600
+2010,92,Chesapeake,VA,222209,338.4,"Chesapeake city, VA",5116000
+2010,93,Scottsdale,AZ,217385,183.9,"Scottsdale city, AZ",0465000
+2010,94,North Las Vegas,NV,216961,101.3,"North Las Vegas city, NV",3251800
+2010,95,Irving,TX,216290,66.9,"Irving city, TX",4837000
+2010,96,Fremont,CA,214089,77.6,"Fremont city, CA",0626000
+2010,97,Irvine,CA,212375,66.1,"Irvine city, CA",0636770
+2010,98,Birmingham,AL,212237,146.4,"Birmingham city, AL",0107000
+2010,99,Rochester,NY,210565,35.8,"Rochester city, NY",3663000
+2010,100,San Bernardino,CA,209924,59.2,"San Bernardino city, CA",0665000
+2020,1,New York,NY,8804190,300.5,"New York city, NY",3651000
+2020,2,Los Angeles,CA,3898747,469.5,"Los Angeles city, CA",0644000
+2020,3,Chicago,IL,2746388,227.7,"Chicago city, IL",1714000
+2020,4,Houston,TX,2304580,640.4,"Houston city, TX",4835000
+2020,5,Phoenix,AZ,1608139,518.0,"Phoenix city, AZ",0455000
+2020,6,Philadelphia,PA,1603797,134.4,"Philadelphia city, PA",4260000
+2020,7,San Antonio,TX,1434625,498.8,"San Antonio city, TX",4865000
+2020,8,San Diego,CA,1386932,325.9,"San Diego city, CA",0666000
+2020,9,Dallas,TX,1304379,339.6,"Dallas city, TX",4819000
+2020,10,San Jose,CA,1013240,178.3,"San Jose city, CA",0668000
+2020,11,Austin,TX,961855,319.9,"Austin city, TX",4805000
+2020,12,Jacksonville,FL,949611,747.3,"Jacksonville city, FL",1235000
+2020,13,Fort Worth,TX,918915,347.3,"Fort Worth city, TX",4827000
+2020,14,Columbus,OH,905748,220.0,"Columbus city, OH",3918000
+2020,15,Indianapolis,IN,887642,361.6,"Indianapolis city (balance), IN",1836003
+2020,16,Charlotte,NC,874579,308.3,"Charlotte city, NC",3712000
+2020,17,San Francisco,CA,873965,46.9,"San Francisco city, CA",0667000
+2020,18,Seattle,WA,737015,83.8,"Seattle city, WA",5363000
+2020,19,Denver,CO,715522,153.1,"Denver city, CO",0820000
+2020,20,Washington,DC,689545,61.1,"Washington city, DC",1150000
+2020,21,Nashville,TN,689447,475.8,"Nashville-Davidson metropolitan government (balance), TN",4752006
+2020,22,Oklahoma City,OK,681054,606.2,"Oklahoma City city, OK",4055000
+2020,23,El Paso,TX,678815,258.4,"El Paso city, TX",4824000
+2020,24,Boston,MA,675647,48.3,"Boston city, MA",2507000
+2020,25,Portland,OR,652503,133.4,"Portland city, OR",4159000
+2020,26,Las Vegas,NV,641903,141.8,"Las Vegas city, NV",3240000
+2020,27,Detroit,MI,639111,138.7,"Detroit city, MI",2622000
+2020,28,Memphis,TN,633104,297.0,"Memphis city, TN",4748000
+2020,29,Louisville,KY,633045,324.9,"Louisville/Jefferson County metro government (balance), KY",2148006
+2020,30,Baltimore,MD,585708,80.9,"Baltimore city, MD",2404000
+2020,31,Milwaukee,WI,577222,96.2,"Milwaukee city, WI",5553000
+2020,32,Albuquerque,NM,564559,187.3,"Albuquerque city, NM",3502000
+2020,33,Tucson,AZ,542629,241.0,"Tucson city, AZ",0477000
+2020,34,Fresno,CA,542107,115.2,"Fresno city, CA",0627000
+2020,35,Sacramento,CA,524943,98.6,"Sacramento city, CA",0664000
+2020,36,Kansas City,MO,508090,314.7,"Kansas City city, MO",2938000
+2020,37,Mesa,AZ,504258,138.7,"Mesa city, AZ",0446000
+2020,38,Atlanta,GA,498715,135.3,"Atlanta city, GA",1304000
+2020,39,Omaha,NE,486051,141.6,"Omaha city, NE",3137000
+2020,40,Colorado Springs,CO,478961,195.4,"Colorado Springs city, CO",0816000
+2020,41,Raleigh,NC,467665,147.1,"Raleigh city, NC",3755000
+2020,42,Long Beach,CA,466742,50.7,"Long Beach city, CA",0643000
+2020,43,Virginia Beach,VA,459470,244.7,"Virginia Beach city, VA",5182000
+2020,44,Miami,FL,442241,36.0,"Miami city, FL",1245000
+2020,45,Oakland,CA,440646,55.9,"Oakland city, CA",0653000
+2020,46,Minneapolis,MN,429954,54.0,"Minneapolis city, MN",2743000
+2020,47,Tulsa,OK,413066,197.5,"Tulsa city, OK",4075000
+2020,48,Bakersfield,CA,403455,149.8,"Bakersfield city, CA",0603526
+2020,49,Wichita,KS,397532,162.0,"Wichita city, KS",2079000
+2020,50,Arlington,TX,394266,95.9,"Arlington city, TX",4804000
+2020,51,Aurora,CO,386261,160.1,"Aurora city, CO",0804000
+2020,52,Tampa,FL,384959,114.0,"Tampa city, FL",1271000
+2020,53,New Orleans,LA,383997,169.5,"New Orleans city, LA",2255000
+2020,54,Cleveland,OH,372624,77.7,"Cleveland city, OH",3916000
+2020,55,Honolulu,HI,350964,60.5,"Urban Honolulu CDP, HI",1571550
+2020,56,Anaheim,CA,346824,50.3,"Anaheim city, CA",0602000
+2020,57,Lexington,KY,322570,283.6,"Lexington-Fayette urban county, KY",2146027
+2020,58,Stockton,CA,320804,62.2,"Stockton city, CA",0675000
+2020,59,Corpus Christi,TX,317863,162.2,"Corpus Christi city, TX",4817000
+2020,60,Henderson,NV,317610,106.2,"Henderson city, NV",3231900
+2020,61,Riverside,CA,314998,81.2,"Riverside city, CA",0662000
+2020,62,Newark,NJ,311549,24.1,"Newark city, NJ",3451000
+2020,63,St. Paul,MN,311527,52.0,"St. Paul city, MN",2758000
+2020,64,Santa Ana,CA,310227,27.3,"Santa Ana city, CA",0669000
+2020,65,Cincinnati,OH,309317,77.8,"Cincinnati city, OH",3915000
+2020,66,Irvine,CA,307670,65.6,"Irvine city, CA",0636770
+2020,67,Orlando,FL,307573,110.6,"Orlando city, FL",1253000
+2020,68,Pittsburgh,PA,302971,55.4,"Pittsburgh city, PA",4261000
+2020,69,St. Louis,MO,301578,61.7,"St. Louis city, MO",2965000
+2020,70,Greensboro,NC,299035,129.6,"Greensboro city, NC",3728000
+2020,71,Jersey City,NJ,292449,14.7,"Jersey City city, NJ",3436000
+2020,72,Anchorage,AK,291247,1706.8,"Anchorage municipality, AK",0203000
+2020,73,Lincoln,NE,291082,97.7,"Lincoln city, NE",3128000
+2020,74,Plano,TX,285494,71.7,"Plano city, TX",4858016
+2020,75,Durham,NC,283506,112.8,"Durham city, NC",3719000
+2020,76,Buffalo,NY,278349,40.4,"Buffalo city, NY",3611000
+2020,77,Chandler,AZ,275987,65.3,"Chandler city, AZ",0412000
+2020,78,Chula Vista,CA,275487,49.6,"Chula Vista city, CA",0613392
+2020,79,Toledo,OH,270871,80.5,"Toledo city, OH",3977000
+2020,80,Madison,WI,269840,79.6,"Madison city, WI",5548000
+2020,81,Gilbert,AZ,267918,68.6,"Gilbert town, AZ",0427400
+2020,82,Reno,NV,264165,108.8,"Reno city, NV",3260600
+2020,83,Fort Wayne,IN,263886,110.7,"Fort Wayne city, IN",1825000
+2020,84,North Las Vegas,NV,262527,101.3,"North Las Vegas city, NV",3251800
+2020,85,St. Petersburg,FL,258308,61.8,"St. Petersburg city, FL",1263000
+2020,86,Lubbock,TX,257141,134.6,"Lubbock city, TX",4845000
+2020,87,Irving,TX,256684,67.0,"Irving city, TX",4837000
+2020,88,Laredo,TX,255205,106.5,"Laredo city, TX",4841464
+2020,89,Winston-Salem,NC,249545,132.7,"Winston-Salem city, NC",3775000
+2020,90,Chesapeake,VA,249422,338.5,"Chesapeake city, VA",5116000
+2020,91,Glendale,AZ,248325,61.6,"Glendale city, AZ",0427820
+2020,92,Garland,TX,246018,57.1,"Garland city, TX",4829000
+2020,93,Scottsdale,AZ,241361,184.0,"Scottsdale city, AZ",0465000
+2020,94,Arlington,VA,238643,26.0,"Arlington CDP, VA",5103000
+2020,95,Norfolk,VA,238005,53.3,"Norfolk city, VA",5157000
+2020,96,Boise,ID,235684,84.0,"Boise City city, ID",1608830
+2020,97,Fremont,CA,230504,78.3,"Fremont city, CA",0626000
+2020,98,Spokane,WA,228989,68.8,"Spokane city, WA",5367000
+2020,99,Santa Clarita,CA,228673,70.8,"Santa Clarita city, CA",0669088
+2020,100,Baton Rouge,LA,227470,86.3,"Baton Rouge city, LA",2205000

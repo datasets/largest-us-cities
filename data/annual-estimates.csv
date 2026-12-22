@@ -1,0 +1,1603 @@
+year,city,state,population,rank,name_as_published,fips
+2020,New York,NY,8751188,1,New York city,3651000
+2020,Los Angeles,CA,3896473,2,Los Angeles city,0644000
+2020,Chicago,IL,2741640,3,Chicago city,1714000
+2020,Houston,TX,2298295,4,Houston city,4835000
+2020,Phoenix,AZ,1612458,5,Phoenix city,0455000
+2020,Philadelphia,PA,1600737,6,Philadelphia city,4260000
+2020,San Antonio,TX,1438310,7,San Antonio city,4865000
+2020,San Diego,CA,1382566,8,San Diego city,0666000
+2020,Dallas,TX,1303503,9,Dallas city,4819000
+2020,San Jose,CA,1009573,10,San Jose city,0668000
+2020,Austin,TX,962163,11,Austin city,4805000
+2020,Jacksonville,FL,951880,12,Jacksonville city,1235000
+2020,Fort Worth,TX,923653,13,Fort Worth city,4827000
+2020,Columbus,OH,906675,14,Columbus city,3918000
+2020,Indianapolis,IN,887223,15,Indianapolis city (balance),1836003
+2020,San Francisco,CA,875139,16,San Francisco city,0667000
+2020,Charlotte,NC,874907,17,Charlotte city,3712000
+2020,Seattle,WA,740675,18,Seattle city,5363000
+2020,Denver,CO,717680,19,Denver city,0820000
+2020,Nashville,TN,689780,20,Nashville-Davidson metropolitan government (balance),4752006
+2020,Oklahoma City,OK,682938,21,Oklahoma City city,4055000
+2020,El Paso,TX,679296,22,El Paso city,4824000
+2020,Washington,DC,670958,23,Washington city,1150000
+2020,Boston,MA,669665,24,Boston city,2507000
+2020,Portland,OR,653049,25,Portland city,4159000
+2020,Las Vegas,NV,647676,26,Las Vegas city,3240000
+2020,Detroit,MI,638419,27,Detroit city,2622000
+2020,Louisville,KY,631872,28,Louisville/Jefferson County metro government (balance),2148006
+2020,Memphis,TN,628282,29,Memphis city,4748000
+2020,Baltimore,MD,583295,30,Baltimore city,2404000
+2020,Milwaukee,WI,577151,31,Milwaukee city,5553000
+2020,Albuquerque,NM,564752,32,Albuquerque city,3502000
+2020,Fresno,CA,542675,33,Fresno city,0627000
+2020,Tucson,AZ,542621,34,Tucson city,0477000
+2020,Sacramento,CA,525615,35,Sacramento city,0664000
+2020,Kansas City,MO,508128,36,Kansas City city,2938000
+2020,Mesa,AZ,505990,37,Mesa city,0446000
+2020,Atlanta,GA,500086,38,Atlanta city,1304000
+2020,Omaha,NE,492766,39,Omaha city,3137000
+2020,Colorado Springs,CO,481230,40,Colorado Springs city,0816000
+2020,Raleigh,NC,466310,41,Raleigh city,3755000
+2020,Long Beach,CA,465566,42,Long Beach city,0643000
+2020,Virginia Beach,VA,459626,43,Virginia Beach city,5182000
+2020,Miami,FL,442895,44,Miami city,1245000
+2020,Oakland,CA,441157,45,Oakland city,0653000
+2020,Minneapolis,MN,430772,46,Minneapolis city,2743000
+2020,Tulsa,OK,413617,47,Tulsa city,4075000
+2020,Bakersfield,CA,405185,48,Bakersfield city,0603526
+2020,Wichita,KS,398072,49,Wichita city,2079000
+2020,Arlington,TX,394361,50,Arlington city,4804000
+2020,Tampa,FL,388655,51,Tampa city,1271000
+2020,Aurora,CO,386688,52,Aurora city,0804000
+2020,New Orleans,LA,383361,53,New Orleans city,2255000
+2020,Cleveland,OH,371909,54,Cleveland city,3916000
+2020,Honolulu,HI,348449,55,Urban Honolulu CDP,1571550
+2020,Anaheim,CA,346645,56,Anaheim city,0602000
+2020,Lexington,KY,322620,57,Lexington-Fayette urban county,2146027
+2020,Stockton,CA,320890,58,Stockton city,0675000
+2020,Henderson,NV,318489,59,Henderson city,3231900
+2020,Corpus Christi,TX,318278,60,Corpus Christi city,4817000
+2020,Riverside,CA,315470,61,Riverside city,0662000
+2020,Santa Ana,CA,311236,62,Santa Ana city,0669000
+2020,St. Paul,MN,311156,63,St. Paul city,2758000
+2020,Newark,NJ,310567,64,Newark city,3451000
+2020,Cincinnati,OH,309670,65,Cincinnati city,3915000
+2020,Irvine,CA,308368,66,Irvine city,0636770
+2020,Orlando,FL,308190,67,Orlando city,1253000
+2020,Pittsburgh,PA,302859,68,Pittsburgh city,4261000
+2020,St. Louis,MO,300302,69,St. Louis city,2965000
+2020,Greensboro,NC,295849,70,Greensboro city,3728000
+2020,Jersey City,NJ,291955,71,Jersey City city,3436000
+2020,Lincoln,NE,291852,72,Lincoln city,3128000
+2020,Anchorage,AK,290877,73,Anchorage municipality,0203000
+2020,Plano,TX,286414,74,Plano city,4858016
+2020,Durham,NC,281709,75,Durham city,3719000
+2020,Buffalo,NY,277750,76,Buffalo city,3611000
+2020,Chandler,AZ,277410,77,Chandler city,0412000
+2020,Chula Vista,CA,275809,78,Chula Vista city,0613392
+2020,Madison,WI,274851,79,Madison city,5548000
+2020,Toledo,OH,270280,80,Toledo city,3977000
+2020,Gilbert,AZ,269419,81,Gilbert town,0427400
+2020,Reno,NV,265001,82,Reno city,3260600
+2020,Fort Wayne,IN,264377,83,Fort Wayne city,1825000
+2020,North Las Vegas,NV,261164,84,North Las Vegas city,3251800
+2020,St. Petersburg,FL,259305,85,St. Petersburg city,1263000
+2020,Lubbock,TX,258080,86,Lubbock city,4845000
+2020,Irving,TX,256886,87,Irving city,4837000
+2020,Laredo,TX,255471,88,Laredo city,4841464
+2020,Chesapeake,VA,249655,89,Chesapeake city,5116000
+2020,Winston-Salem,NC,249208,90,Winston-Salem city,3775000
+2020,Glendale,AZ,248901,91,Glendale city,0427820
+2020,Garland,TX,246367,92,Garland city,4829000
+2020,Scottsdale,AZ,241855,93,Scottsdale city,0465000
+2020,Arlington,VA,238825,,Arlington County,5103000
+2020,Norfolk,VA,237859,94,Norfolk city,5157000
+2020,Boise,ID,236033,95,Boise City city,1608830
+2020,Santa Clarita,CA,232406,96,Santa Clarita city,0669088
+2020,Fremont,CA,230446,97,Fremont city,0626000
+2020,Spokane,WA,229175,98,Spokane city,5367000
+2020,Richmond,VA,226927,99,Richmond city,5167000
+2020,Baton Rouge,LA,226065,100,Baton Rouge city,2205000
+2020,Hialeah,FL,222417,101,Hialeah city,1230000
+2020,San Bernardino,CA,222080,102,San Bernardino city,0665000
+2020,Tacoma,WA,220182,103,Tacoma city,5370000
+2020,Huntsville,AL,216292,105,Huntsville city,0137000
+2020,Des Moines,IA,213682,106,Des Moines city,1921000
+2020,Yonkers,NY,211002,107,Yonkers city,3684000
+2020,Fayetteville,NC,210827,108,Fayetteville city,3722920
+2020,Rochester,NY,210781,109,Rochester city,3663000
+2020,Columbus,GA,207016,112,Columbus city,1319000
+2020,Port St. Lucie,FL,206788,113,Port St. Lucie city,1258715
+2020,Mobile,AL,206485,114,Mobile city,0150000
+2020,Frisco,TX,202749,115,Frisco city,4827684
+2020,Little Rock,AR,202616,116,Little Rock city,0541000
+2020,Worcester,MA,202448,117,Worcester city,2582000
+2020,Augusta,GA,202053,118,Augusta-Richmond County consolidated government (balance),1304204
+2020,Salt Lake City,UT,200719,120,Salt Lake City city,4967000
+2020,Amarillo,TX,200549,121,Amarillo city,4803000
+2020,Birmingham,AL,200226,122,Birmingham city,0107000
+2020,Montgomery,AL,200038,123,Montgomery city,0151000
+2020,Grand Rapids,MI,198689,124,Grand Rapids city,2634000
+2020,Huntington Beach,CA,198480,125,Huntington Beach city,0636000
+2020,McKinney,TX,197507,128,McKinney city,4845744
+2020,Glendale,CA,195933,130,Glendale city,0630000
+2020,Cape Coral,FL,195442,131,Cape Coral city,1210275
+2020,Knoxville,TN,191201,135,Knoxville city,4740000
+2020,Providence,RI,190713,136,Providence city,4459000
+2020,Akron,OH,190184,137,Akron city,3901000
+2020,Shreveport,LA,186809,138,Shreveport city,2270000
+2020,Fort Lauderdale,FL,182726,142,Fort Lauderdale city,1224000
+2020,Chattanooga,TN,182255,143,Chattanooga city,4714000
+2020,Paterson,NJ,159276,162,Paterson city,3457000
+2020,Alexandria,VA,159147,163,Alexandria city,5101000
+2020,Kansas City,KS,156306,166,Kansas City city,2036000
+2020,Springfield,MA,155182,169,Springfield city,2567000
+2020,Jackson,MS,153025,172,Jackson city,2836000
+2020,Charleston,SC,151225,176,Charleston city,4513330
+2020,Rockford,IL,148789,182,Rockford city,1765000
+2020,Syracuse,NY,148106,184,Syracuse city,3673000
+2020,Bridgeport,CT,147672,185,Bridgeport city,0908000
+2020,Savannah,GA,147517,186,Savannah city,1369000
+2020,Warren,MI,139203,200,Warren city,2684000
+2020,Dayton,OH,137407,202,Dayton city,3921000
+2020,Elizabeth,NJ,136609,204,Elizabeth city,3421000
+2020,Columbia,SC,135860,205,Columbia city,4516000
+2020,New Haven,CT,129319,214,New Haven city,0952000
+2020,Topeka,KS,126427,220,Topeka city,2071000
+2020,Allentown,PA,125714,226,Allentown city,4202000
+2020,Berkeley,CA,124142,230,Berkeley city,0606000
+2020,Hartford,CT,120479,238,Hartford city,0937000
+2020,Evansville,IN,117377,244,Evansville city,1822000
+2020,Cambridge,MA,116202,249,Cambridge city,2511000
+2020,Wilmington,NC,115947,251,Wilmington city,3774440
+2020,Lowell,MA,115783,252,Lowell city,2537000
+2020,Manchester,NH,115507,254,Manchester city,3345140
+2020,Springfield,IL,114431,264,Springfield city,1772000
+2020,Waterbury,CT,113875,267,Waterbury city,0980000
+2020,Peoria,IL,112895,269,Peoria city,1759000
+2020,Brockton,MA,105481,302,Brockton city,2509000
+2020,South Bend,IN,103341,310,South Bend city,1871000
+2020,Davenport,IA,101651,315,Davenport city,1919000
+2020,Lynn,MA,101071,319,Lynn city,2537490
+2020,New Bedford,MA,100909,321,New Bedford city,2545000
+2020,Albany,NY,98865,331,Albany city,3601000
+2020,Portsmouth,VA,97991,335,Portsmouth city,5164000
+2020,Reading,PA,94960,346,Reading city,4263624
+2020,Erie,PA,94861,349,Erie city,4224000
+2020,Fall River,MA,93906,355,Fall River city,2523000
+2020,Nashua,NH,91195,371,Nashua city,3350260
+2020,Trenton,NJ,90549,377,Trenton city,3474000
+2020,Lawrence,MA,88903,388,Lawrence city,2534550
+2020,Duluth,MN,86878,402,Duluth city,2717000
+2020,Sioux City,IA,85893,409,Sioux City city,1973335
+2020,Warwick,RI,82860,424,Warwick city,4474300
+2020,Flint,MI,81097,435,Flint city,2629000
+2020,Somerville,MA,80777,439,Somerville city,2562535
+2020,Lynchburg,VA,78995,454,Lynchburg city,5147672
+2020,Frederick,MD,78396,461,Frederick city,2430325
+2020,Scranton,PA,76169,481,Scranton city,4269000
+2020,Pawtucket,RI,75514,487,Pawtucket city,4454640
+2020,St. Joseph,MO,72134,511,St. Joseph city,2964550
+2020,Camden,NJ,71744,517,Camden city,3410000
+2020,Bayonne,NJ,71604,518,Bayonne city,3403580
+2020,Wilmington,DE,70889,526,Wilmington city,1077580
+2020,Canton,OH,70575,530,Canton city,3912000
+2020,Passaic,NJ,70313,533,Passaic city,3456550
+2020,Gary,IN,68976,549,Gary city,1827000
+2020,Portland,ME,68487,554,Portland city,2360545
+2020,Haverhill,MA,67637,563,Haverhill city,2529405
+2020,Schenectady,NY,66931,569,Schenectady city,3665508
+2020,Utica,NY,65154,590,Utica city,3676540
+2020,Plymouth,MA,61017,,Plymouth town,2502354310
+2020,Hoboken,NJ,59920,649,Hoboken city,3432250
+2020,Youngstown,OH,59894,650,Youngstown city,3988000
+2020,Dubuque,IA,59641,654,Dubuque city,1922395
+2020,Taunton,MA,59417,661,Taunton city,2569170
+2020,Springfield,OH,58581,674,Springfield city,3974118
+2020,Terre Haute,IN,58395,677,Terre Haute city,1875428
+2020,Lancaster,PA,57875,683,Lancaster city,4241216
+2020,Chicopee,MA,55456,714,Chicopee city,2513660
+2020,New Brunswick,NJ,55291,718,New Brunswick city,3451210
+2020,Galveston,TX,53657,745,Galveston city,4828068
+2020,Troy,NY,51176,777,Troy city,3675484
+2020,Harrisburg,PA,50071,795,Harrisburg city,4232800
+2020,Barnstable,MA,48863,817,Barnstable Town city,2503690
+2020,Binghamton,NY,47740,835,Binghamton city,3606607
+2020,Middletown,CT,46955,850,Middletown city,0947290
+2020,York,PA,44789,886,York city,4287048
+2020,Wilkes-Barre,PA,44266,903,Wilkes-Barre city,4285152
+2020,Saginaw,MI,44110,904,Saginaw city,2670520
+2020,Concord,NH,44047,906,Concord city,3314200
+2020,Altoona,PA,43874,909,Altoona city,4202184
+2020,Salem,MA,43675,915,Salem city,2559105
+2020,Hagerstown,MD,43538,917,Hagerstown city,2436075
+2020,Beverly,MA,42567,937,Beverly city,2505595
+2020,Covington,KY,40948,968,Covington city,2117848
+2020,Annapolis,MD,40789,972,Annapolis city,2401600
+2020,Chelsea,MA,40543,981,Chelsea city,2513205
+2020,Norwich,CT,40035,996,Norwich city,0956200
+2020,Quincy,IL,39564,1006,Quincy city,1762367
+2020,Holyoke,MA,38142,1046,Holyoke city,2530840
+2020,New Albany,IN,37787,1062,New Albany city,1852326
+2020,Leavenworth,KS,37324,1071,Leavenworth city,2039000
+2020,Andover,MA,36554,,Andover town,2500901465
+2020,Cumberland,RI,36377,,Cumberland town,4400720080
+2020,North Providence,RI,34119,,North Providence town,4400751760
+2020,Petersburg,VA,33398,1190,Petersburg city,5161832
+2020,Dover,NH,32790,1209,Dover city,3318820
+2020,Bay City,MI,32618,1213,Bay City city,2606020
+2020,Bangor,ME,31726,1246,Bangor city,2302795
+2020,Poughkeepsie,NY,31571,1252,Poughkeepsie city,3659641
+2020,New Bern,NC,31343,1265,New Bern city,3746340
+2020,Gloucester,MA,29746,1317,Gloucester city,2526150
+2020,Newburgh,NY,28768,1359,Newburgh city,3650034
+2020,Easton,PA,28066,1392,Easton city,4221648
+2020,Danvers,MA,28054,,Danvers town,2500916250
+2020,Fredericksburg,VA,27997,1395,Fredericksburg city,5129744
+2020,Williamsport,PA,27719,1410,Williamsport city,4285312
+2020,Wheeling,WV,26934,1448,Wheeling city,5486452
+2020,Auburn,NY,26867,1451,Auburn city,3603078
+2020,New London,CT,26793,1457,New London city,0952280
+2020,Elmira,NY,26298,1483,Elmira city,3624229
+2020,Newport,RI,25103,1560,Newport city,4449960
+2020,Zanesville,OH,24789,1578,Zanesville city,3988084
+2020,Middleborough,MA,24263,,Middleborough town,2502340850
+2020,Burlington,IA,23965,1625,Burlington city,1909550
+2020,Chillicothe,OH,22041,1736,Chillicothe city,3914184
+2020,Portsmouth,NH,21990,1739,Portsmouth city,3362900
+2020,Lockport,NY,20827,1813,Lockport city,3643082
+2020,Marblehead,MA,20397,,Marblehead town,2500938400
+2020,Carlisle,PA,20161,1862,Carlisle borough,4211272
+2020,Augusta,ME,18932,1958,Augusta city,2302100
+2020,East St. Louis,IL,18431,2003,East St. Louis city,1722255
+2020,Johnstown,PA,18368,2011,Johnstown city,4238288
+2020,Newburyport,MA,18297,2022,Newburyport city,2545245
+2020,Steubenville,OH,18134,2038,Steubenville city,3974608
+2020,Cohoes,NY,18121,2039,Cohoes city,3616749
+2020,Oswego,NY,16910,2153,Oswego city,3655574
+2020,Natchez,MS,14442,2409,Natchez city,2850440
+2020,Nantucket,MA,14240,,Nantucket town,2501943790
+2020,Newport,KY,14148,2452,Newport city,2155884
+2020,Pottsville,PA,13132,2588,Pottsville city,4262432
+2020,Madison,IN,12327,2726,Madison city,1845990
+2020,Watervliet,NY,10358,3064,Watervliet city,3678674
+2020,Bath,ME,8772,3425,Bath city,2303355
+2020,Gardiner,ME,5978,4346,Gardiner city,2327085
+2020,Hudson,NY,5924,4377,Hudson city,3635969
+2021,New York,NY,8447958,1,New York city,3651000
+2021,Los Angeles,CA,3831478,2,Los Angeles city,0644000
+2021,Chicago,IL,2705934,3,Chicago city,1714000
+2021,Houston,TX,2291811,4,Houston city,4835000
+2021,Phoenix,AZ,1624582,5,Phoenix city,0455000
+2021,Philadelphia,PA,1590224,6,Philadelphia city,4260000
+2021,San Antonio,TX,1453435,7,San Antonio city,4865000
+2021,San Diego,CA,1371244,8,San Diego city,0666000
+2021,Dallas,TX,1290763,9,Dallas city,4819000
+2021,San Jose,CA,981769,10,San Jose city,0668000
+2021,Austin,TX,966501,11,Austin city,4805000
+2021,Jacksonville,FL,957718,12,Jacksonville city,1235000
+2021,Fort Worth,TX,938082,13,Fort Worth city,4827000
+2021,Columbus,OH,902800,14,Columbus city,3918000
+2021,Charlotte,NC,882504,15,Charlotte city,3712000
+2021,Indianapolis,IN,882165,16,Indianapolis city (balance),1836003
+2021,San Francisco,CA,816169,17,San Francisco city,0667000
+2021,Seattle,WA,733750,18,Seattle city,5363000
+2021,Denver,CO,712156,19,Denver city,0820000
+2021,Oklahoma City,OK,688604,20,Oklahoma City city,4055000
+2021,El Paso,TX,678522,21,El Paso city,4824000
+2021,Nashville,TN,676133,22,Nashville-Davidson metropolitan government (balance),4752006
+2021,Washington,DC,669637,23,Washington city,1150000
+2021,Boston,MA,659884,24,Boston city,2507000
+2021,Las Vegas,NV,651865,25,Las Vegas city,3240000
+2021,Portland,OR,642866,26,Portland city,4159000
+2021,Detroit,MI,635046,27,Detroit city,2622000
+2021,Louisville,KY,627582,28,Louisville/Jefferson County metro government (balance),2148006
+2021,Memphis,TN,622541,29,Memphis city,4748000
+2021,Baltimore,MD,576503,30,Baltimore city,2404000
+2021,Milwaukee,WI,566535,31,Milwaukee city,5553000
+2021,Albuquerque,NM,563387,32,Albuquerque city,3502000
+2021,Fresno,CA,544016,33,Fresno city,0627000
+2021,Tucson,AZ,541311,34,Tucson city,0477000
+2021,Sacramento,CA,525571,35,Sacramento city,0664000
+2021,Mesa,AZ,509281,36,Mesa city,0446000
+2021,Kansas City,MO,509175,37,Kansas City city,2938000
+2021,Atlanta,GA,493261,38,Atlanta city,1304000
+2021,Omaha,NE,488812,39,Omaha city,3137000
+2021,Colorado Springs,CO,484135,40,Colorado Springs city,0816000
+2021,Raleigh,NC,471981,41,Raleigh city,3755000
+2021,Virginia Beach,VA,458644,42,Virginia Beach city,5182000
+2021,Long Beach,CA,455224,43,Long Beach city,0643000
+2021,Miami,FL,442275,44,Miami city,1245000
+2021,Oakland,CA,437373,45,Oakland city,0653000
+2021,Minneapolis,MN,424963,46,Minneapolis city,2743000
+2021,Tulsa,OK,412983,47,Tulsa city,4075000
+2021,Bakersfield,CA,409522,48,Bakersfield city,0603526
+2021,Wichita,KS,396834,49,Wichita city,2079000
+2021,Tampa,FL,393838,50,Tampa city,1271000
+2021,Arlington,TX,393551,51,Arlington city,4804000
+2021,Aurora,CO,390508,52,Aurora city,0804000
+2021,New Orleans,LA,377506,53,New Orleans city,2255000
+2021,Cleveland,OH,365394,54,Cleveland city,3916000
+2021,Honolulu,HI,346662,55,Urban Honolulu CDP,1571550
+2021,Anaheim,CA,344858,56,Anaheim city,0602000
+2021,Henderson,NV,321960,57,Henderson city,3231900
+2021,Stockton,CA,321542,58,Stockton city,0675000
+2021,Lexington,KY,320450,59,Lexington-Fayette urban county,2146027
+2021,Corpus Christi,TX,318180,60,Corpus Christi city,4817000
+2021,Riverside,CA,313966,61,Riverside city,0662000
+2021,Santa Ana,CA,311060,62,Santa Ana city,0669000
+2021,Orlando,FL,310354,63,Orlando city,1253000
+2021,Cincinnati,OH,308610,64,Cincinnati city,3915000
+2021,St. Paul,MN,307633,65,St. Paul city,2758000
+2021,Newark,NJ,307435,66,Newark city,3451000
+2021,Pittsburgh,PA,305343,67,Pittsburgh city,4261000
+2021,Irvine,CA,303444,68,Irvine city,0636770
+2021,Greensboro,NC,297879,69,Greensboro city,3728000
+2021,St. Louis,MO,293553,70,St. Louis city,2965000
+2021,Lincoln,NE,291790,71,Lincoln city,3128000
+2021,Anchorage,AK,288923,72,Anchorage municipality,0203000
+2021,Plano,TX,288912,73,Plano city,4858016
+2021,Durham,NC,286599,74,Durham city,3719000
+2021,Jersey City,NJ,285162,75,Jersey City city,3436000
+2021,Chandler,AZ,279591,76,Chandler city,0412000
+2021,Buffalo,NY,277593,77,Buffalo city,3611000
+2021,Chula Vista,CA,275748,78,Chula Vista city,0613392
+2021,Gilbert,AZ,274374,79,Gilbert town,0427400
+2021,Madison,WI,271089,80,Madison city,5548000
+2021,North Las Vegas,NV,271070,81,North Las Vegas city,3251800
+2021,Reno,NV,270124,82,Reno city,3260600
+2021,Toledo,OH,268747,83,Toledo city,3977000
+2021,Fort Wayne,IN,266262,84,Fort Wayne city,1825000
+2021,Lubbock,TX,261274,85,Lubbock city,4845000
+2021,St. Petersburg,FL,259823,86,St. Petersburg city,1263000
+2021,Laredo,TX,255675,87,Laredo city,4841464
+2021,Irving,TX,254513,88,Irving city,4837000
+2021,Chesapeake,VA,251846,89,Chesapeake city,5116000
+2021,Winston-Salem,NC,250449,90,Winston-Salem city,3775000
+2021,Glendale,AZ,249790,91,Glendale city,0427820
+2021,Garland,TX,244368,92,Garland city,4829000
+2021,Scottsdale,AZ,242639,93,Scottsdale city,0465000
+2021,Boise,ID,238202,94,Boise City city,1608830
+2021,Norfolk,VA,235091,95,Norfolk city,5157000
+2021,Arlington,VA,233485,,Arlington County,5103000
+2021,Spokane,WA,230488,96,Spokane city,5367000
+2021,Santa Clarita,CA,229818,97,Santa Clarita city,0669088
+2021,Fremont,CA,227976,98,Fremont city,0626000
+2021,Richmond,VA,227229,99,Richmond city,5167000
+2021,Baton Rouge,LA,224013,100,Baton Rouge city,2205000
+2021,Hialeah,FL,220961,101,Hialeah city,1230000
+2021,San Bernardino,CA,220520,102,San Bernardino city,0665000
+2021,Tacoma,WA,220357,103,Tacoma city,5370000
+2021,Huntsville,AL,218727,104,Huntsville city,0137000
+2021,Port St. Lucie,FL,217881,106,Port St. Lucie city,1258715
+2021,Des Moines,IA,212434,107,Des Moines city,1921000
+2021,Fayetteville,NC,212223,109,Fayetteville city,3722920
+2021,Frisco,TX,211127,110,Frisco city,4827684
+2021,Rochester,NY,210255,112,Rochester city,3663000
+2021,Yonkers,NY,210137,113,Yonkers city,3684000
+2021,Worcester,MA,205694,114,Worcester city,2582000
+2021,Columbus,GA,205164,115,Columbus city,1319000
+2021,Mobile,AL,204803,116,Mobile city,0150000
+2021,Cape Coral,FL,204080,117,Cape Coral city,1210275
+2021,McKinney,TX,203569,118,McKinney city,4845744
+2021,Little Rock,AR,202253,119,Little Rock city,0541000
+2021,Salt Lake City,UT,201169,121,Salt Lake City city,4967000
+2021,Augusta,GA,201040,122,Augusta-Richmond County consolidated government (balance),1304204
+2021,Amarillo,TX,200863,123,Amarillo city,4803000
+2021,Montgomery,AL,198395,126,Montgomery city,0151000
+2021,Grand Rapids,MI,197753,127,Grand Rapids city,2634000
+2021,Birmingham,AL,197660,128,Birmingham city,0107000
+2021,Huntington Beach,CA,196505,131,Huntington Beach city,0636000
+2021,Knoxville,TN,192154,134,Knoxville city,4740000
+2021,Glendale,CA,192000,135,Glendale city,0630000
+2021,Providence,RI,190134,136,Providence city,4459000
+2021,Akron,OH,188696,137,Akron city,3901000
+2021,Shreveport,LA,183328,141,Shreveport city,2270000
+2021,Fort Lauderdale,FL,181946,142,Fort Lauderdale city,1224000
+2021,Chattanooga,TN,181896,143,Chattanooga city,4714000
+2021,Paterson,NJ,158074,163,Paterson city,3457000
+2021,Alexandria,VA,155116,168,Alexandria city,5101000
+2021,Springfield,MA,154922,169,Springfield city,2567000
+2021,Kansas City,KS,154842,170,Kansas City city,2036000
+2021,Charleston,SC,152328,174,Charleston city,4513330
+2021,Jackson,MS,149528,178,Jackson city,2836000
+2021,Bridgeport,CT,148162,182,Bridgeport city,0908000
+2021,Rockford,IL,147911,183,Rockford city,1765000
+2021,Savannah,GA,146726,187,Savannah city,1369000
+2021,Syracuse,NY,145645,188,Syracuse city,3673000
+2021,Warren,MI,138355,199,Warren city,2684000
+2021,Dayton,OH,136785,204,Dayton city,3921000
+2021,Columbia,SC,136059,205,Columbia city,4516000
+2021,Elizabeth,NJ,135424,207,Elizabeth city,3421000
+2021,New Haven,CT,134118,209,New Haven city,0952000
+2021,Topeka,KS,126179,222,Topeka city,2071000
+2021,Allentown,PA,125777,227,Allentown city,4202000
+2021,Hartford,CT,120803,238,Hartford city,0937000
+2021,Wilmington,NC,118026,242,Wilmington city,3774440
+2021,Lowell,MA,117874,244,Lowell city,2537000
+2021,Evansville,IN,116556,250,Evansville city,1822000
+2021,Berkeley,CA,115433,255,Berkeley city,0606000
+2021,Manchester,NH,115127,256,Manchester city,3345140
+2021,Springfield,IL,114592,261,Springfield city,1772000
+2021,Waterbury,CT,114573,262,Waterbury city,0980000
+2021,Cambridge,MA,112971,266,Cambridge city,2511000
+2021,Peoria,IL,112077,271,Peoria city,1759000
+2021,Brockton,MA,105407,302,Brockton city,2509000
+2021,South Bend,IN,103159,309,South Bend city,1871000
+2021,Davenport,IA,101071,322,Davenport city,1919000
+2021,Lynn,MA,100919,324,Lynn city,2537490
+2021,New Bedford,MA,100859,325,New Bedford city,2545000
+2021,Albany,NY,100602,326,Albany city,3601000
+2021,Portsmouth,VA,97833,341,Portsmouth city,5164000
+2021,Reading,PA,94913,352,Reading city,4263624
+2021,Erie,PA,94267,354,Erie city,4224000
+2021,Fall River,MA,93827,356,Fall River city,2523000
+2021,Nashua,NH,91305,375,Nashua city,3350260
+2021,Trenton,NJ,90021,383,Trenton city,3474000
+2021,Lawrence,MA,88437,389,Lawrence city,2534550
+2021,Duluth,MN,86722,402,Duluth city,2717000
+2021,Sioux City,IA,85906,412,Sioux City city,1973335
+2021,Warwick,RI,83052,424,Warwick city,4474300
+2021,Somerville,MA,80824,439,Somerville city,2562535
+2021,Flint,MI,80589,441,Flint city,2629000
+2021,Frederick,MD,80015,447,Frederick city,2430325
+2021,Lynchburg,VA,79177,456,Lynchburg city,5147672
+2021,Scranton,PA,76171,481,Scranton city,4269000
+2021,Pawtucket,RI,75359,492,Pawtucket city,4454640
+2021,Camden,NJ,71545,518,Camden city,3410000
+2021,St. Joseph,MO,71388,520,St. Joseph city,2964550
+2021,Wilmington,DE,70833,529,Wilmington city,1077580
+2021,Canton,OH,70141,539,Canton city,3912000
+2021,Passaic,NJ,69732,546,Passaic city,3456550
+2021,Bayonne,NJ,69569,547,Bayonne city,3403580
+2021,Schenectady,NY,68605,552,Schenectady city,3665508
+2021,Gary,IN,68493,553,Gary city,1827000
+2021,Portland,ME,68413,554,Portland city,2360545
+2021,Haverhill,MA,67376,562,Haverhill city,2529405
+2021,Utica,NY,64577,595,Utica city,3676540
+2021,Plymouth,MA,61913,,Plymouth town,2502354310
+2021,Taunton,MA,59676,647,Taunton city,2569170
+2021,Dubuque,IA,59275,660,Dubuque city,1922395
+2021,Youngstown,OH,59172,661,Youngstown city,3988000
+2021,Terre Haute,IN,58321,673,Terre Haute city,1875428
+2021,Springfield,OH,58286,674,Springfield city,3974118
+2021,Hoboken,NJ,58280,675,Hoboken city,3432250
+2021,Lancaster,PA,57588,689,Lancaster city,4241216
+2021,New Brunswick,NJ,56274,707,New Brunswick city,3451210
+2021,Chicopee,MA,55247,726,Chicopee city,2513660
+2021,Galveston,TX,53453,751,Galveston city,4828068
+2021,Troy,NY,51009,784,Troy city,3675484
+2021,Harrisburg,PA,50217,799,Harrisburg city,4232800
+2021,Barnstable,MA,49605,808,Barnstable Town city,2503690
+2021,Middletown,CT,48062,835,Middletown city,0947290
+2021,Binghamton,NY,47409,845,Binghamton city,3606607
+2021,York,PA,44845,889,York city,4287048
+2021,Salem,MA,44605,894,Salem city,2559105
+2021,Wilkes-Barre,PA,44333,902,Wilkes-Barre city,4285152
+2021,Concord,NH,44186,906,Concord city,3314200
+2021,Saginaw,MI,43885,910,Saginaw city,2670520
+2021,Hagerstown,MD,43639,918,Hagerstown city,2436075
+2021,Altoona,PA,43515,921,Altoona city,4202184
+2021,Beverly,MA,42385,945,Beverly city,2505595
+2021,Covington,KY,40788,976,Covington city,2117848
+2021,Annapolis,MD,40726,977,Annapolis city,2401600
+2021,Norwich,CT,40065,993,Norwich city,0956200
+2021,Chelsea,MA,39594,1011,Chelsea city,2513205
+2021,Quincy,IL,39310,1021,Quincy city,1762367
+2021,Holyoke,MA,37708,1059,Holyoke city,2530840
+2021,New Albany,IN,37531,1066,New Albany city,1852326
+2021,Leavenworth,KS,37200,1075,Leavenworth city,2039000
+2021,Andover,MA,36547,,Andover town,2500901465
+2021,Cumberland,RI,36412,,Cumberland town,4400720080
+2021,North Providence,RI,34053,,North Providence town,4400751760
+2021,Petersburg,VA,33444,1191,Petersburg city,5161832
+2021,Dover,NH,33292,1195,Dover city,3318820
+2021,Bay City,MI,32463,1222,Bay City city,2606020
+2021,Poughkeepsie,NY,32043,1239,Poughkeepsie city,3659641
+2021,New Bern,NC,31833,1250,New Bern city,3746340
+2021,Bangor,ME,31489,1268,Bangor city,2302795
+2021,Easton,PA,30166,1310,Easton city,4221648
+2021,Gloucester,MA,29985,1316,Gloucester city,2526150
+2021,Newburgh,NY,28819,1362,Newburgh city,3650034
+2021,Fredericksburg,VA,28449,1376,Fredericksburg city,5129744
+2021,Danvers,MA,27894,,Danvers town,2500916250
+2021,Williamsport,PA,27489,1419,Williamsport city,4285312
+2021,New London,CT,27337,1430,New London city,0952280
+2021,Wheeling,WV,26618,1474,Wheeling city,5486452
+2021,Auburn,NY,26471,1481,Auburn city,3603078
+2021,Elmira,NY,26419,1484,Elmira city,3624229
+2021,Newport,RI,25065,1564,Newport city,4449960
+2021,Zanesville,OH,24767,1578,Zanesville city,3988084
+2021,Middleborough,MA,24449,,Middleborough town,2502340850
+2021,Burlington,IA,23768,1647,Burlington city,1909550
+2021,Portsmouth,NH,22354,1720,Portsmouth city,3362900
+2021,Carlisle,PA,22115,1737,Carlisle borough,4211272
+2021,Chillicothe,OH,22045,1743,Chillicothe city,3914184
+2021,Lockport,NY,20734,1828,Lockport city,3643082
+2021,Marblehead,MA,20317,,Marblehead town,2500938400
+2021,Augusta,ME,19054,1957,Augusta city,2302100
+2021,Steubenville,OH,18310,2025,Steubenville city,3974608
+2021,Newburyport,MA,18294,2028,Newburyport city,2545245
+2021,Johnstown,PA,18230,2035,Johnstown city,4238288
+2021,East St. Louis,IL,18228,2037,East St. Louis city,1722255
+2021,Cohoes,NY,18027,2056,Cohoes city,3616749
+2021,Oswego,NY,17103,2141,Oswego city,3655574
+2021,Nantucket,MA,14518,,Nantucket town,2501943790
+2021,Natchez,MS,14101,2470,Natchez city,2850440
+2021,Newport,KY,14085,2474,Newport city,2155884
+2021,Pottsville,PA,13149,2595,Pottsville city,4262432
+2021,Madison,IN,12118,2762,Madison city,1845990
+2021,Watervliet,NY,10302,3094,Watervliet city,3678674
+2021,Bath,ME,8820,3418,Bath city,2303355
+2021,Gardiner,ME,6057,4325,Gardiner city,2327085
+2021,Hudson,NY,5947,4376,Hudson city,3635969
+2022,New York,NY,8362665,1,New York city,3651000
+2022,Los Angeles,CA,3833523,2,Los Angeles city,0644000
+2022,Chicago,IL,2680609,3,Chicago city,1714000
+2022,Houston,TX,2316816,4,Houston city,4835000
+2022,Phoenix,AZ,1640910,5,Phoenix city,0455000
+2022,Philadelphia,PA,1572341,6,Philadelphia city,4260000
+2022,San Antonio,TX,1476463,7,San Antonio city,4865000
+2022,San Diego,CA,1383847,8,San Diego city,0666000
+2022,Dallas,TX,1303744,9,Dallas city,4819000
+2022,Austin,TX,978358,10,Austin city,4805000
+2022,Jacksonville,FL,977221,11,Jacksonville city,1235000
+2022,San Jose,CA,976520,12,San Jose city,0668000
+2022,Fort Worth,TX,959354,13,Fort Worth city,4827000
+2022,Columbus,OH,910713,14,Columbus city,3918000
+2022,Charlotte,NC,898017,15,Charlotte city,3712000
+2022,Indianapolis,IN,885016,16,Indianapolis city (balance),1836003
+2022,San Francisco,CA,813266,17,San Francisco city,0667000
+2022,Seattle,WA,749545,18,Seattle city,5363000
+2022,Denver,CO,716800,19,Denver city,0820000
+2022,Oklahoma City,OK,696523,20,Oklahoma City city,4055000
+2022,Nashville,TN,686747,21,Nashville-Davidson metropolitan government (balance),4752006
+2022,El Paso,TX,678968,22,El Paso city,4824000
+2022,Washington,DC,674501,23,Washington city,1150000
+2022,Boston,MA,661014,24,Boston city,2507000
+2022,Las Vegas,NV,657003,25,Las Vegas city,3240000
+2022,Portland,OR,636125,26,Portland city,4159000
+2022,Detroit,MI,634219,27,Detroit city,2622000
+2022,Louisville,KY,628624,28,Louisville/Jefferson County metro government (balance),2148006
+2022,Memphis,TN,618901,29,Memphis city,4748000
+2022,Baltimore,MD,570475,30,Baltimore city,2404000
+2022,Milwaukee,WI,564296,31,Milwaukee city,5553000
+2022,Albuquerque,NM,560954,32,Albuquerque city,3502000
+2022,Tucson,AZ,546838,33,Tucson city,0477000
+2022,Fresno,CA,546253,34,Fresno city,0627000
+2022,Sacramento,CA,526691,35,Sacramento city,0664000
+2022,Mesa,AZ,512041,36,Mesa city,0446000
+2022,Kansas City,MO,509218,37,Kansas City city,2938000
+2022,Atlanta,GA,500528,38,Atlanta city,1304000
+2022,Colorado Springs,CO,487141,39,Colorado Springs city,0816000
+2022,Omaha,NE,486791,40,Omaha city,3137000
+2022,Raleigh,NC,475226,41,Raleigh city,3755000
+2022,Miami,FL,460762,42,Miami city,1245000
+2022,Virginia Beach,VA,454721,43,Virginia Beach city,5182000
+2022,Long Beach,CA,454175,44,Long Beach city,0643000
+2022,Oakland,CA,436240,45,Oakland city,0653000
+2022,Minneapolis,MN,425897,46,Minneapolis city,2743000
+2022,Tulsa,OK,413113,47,Tulsa city,4075000
+2022,Bakersfield,CA,412848,48,Bakersfield city,0603526
+2022,Tampa,FL,402378,49,Tampa city,1271000
+2022,Wichita,KS,396171,50,Wichita city,2079000
+2022,Arlington,TX,395593,51,Arlington city,4804000
+2022,Aurora,CO,394724,52,Aurora city,0804000
+2022,New Orleans,LA,371038,53,New Orleans city,2255000
+2022,Cleveland,OH,363012,54,Cleveland city,3916000
+2022,Honolulu,HI,343398,55,Urban Honolulu CDP,1571550
+2022,Anaheim,CA,343292,56,Anaheim city,0602000
+2022,Henderson,NV,330666,57,Henderson city,3231900
+2022,Lexington,KY,321332,58,Lexington-Fayette urban county,2146027
+2022,Stockton,CA,320945,59,Stockton city,0675000
+2022,Riverside,CA,320328,60,Riverside city,0662000
+2022,Orlando,FL,319687,61,Orlando city,1253000
+2022,Corpus Christi,TX,316457,62,Corpus Christi city,4817000
+2022,Irvine,CA,312627,63,Irvine city,0636770
+2022,Santa Ana,CA,311482,64,Santa Ana city,0669000
+2022,Cincinnati,OH,310113,65,Cincinnati city,3915000
+2022,Newark,NJ,306513,66,Newark city,3451000
+2022,St. Paul,MN,304970,67,St. Paul city,2758000
+2022,Pittsburgh,PA,303012,68,Pittsburgh city,4261000
+2022,Greensboro,NC,300706,69,Greensboro city,3728000
+2022,Lincoln,NE,293202,70,Lincoln city,3128000
+2022,Jersey City,NJ,292008,71,Jersey City city,3436000
+2022,Plano,TX,291123,72,Plano city,4858016
+2022,Durham,NC,290678,73,Durham city,3719000
+2022,Anchorage,AK,286992,74,Anchorage municipality,0203000
+2022,St. Louis,MO,286509,75,St. Louis city,2965000
+2022,Gilbert,AZ,281356,76,Gilbert town,0427400
+2022,Chandler,AZ,280356,77,Chandler city,0412000
+2022,North Las Vegas,NV,280192,78,North Las Vegas city,3251800
+2022,Madison,WI,277322,79,Madison city,5548000
+2022,Buffalo,NY,276251,80,Buffalo city,3611000
+2022,Chula Vista,CA,275262,81,Chula Vista city,0613392
+2022,Reno,NV,273277,82,Reno city,3260600
+2022,Fort Wayne,IN,268123,83,Fort Wayne city,1825000
+2022,Toledo,OH,266387,84,Toledo city,3977000
+2022,Lubbock,TX,264296,85,Lubbock city,4845000
+2022,St. Petersburg,FL,262655,86,St. Petersburg city,1263000
+2022,Laredo,TX,256856,87,Laredo city,4841464
+2022,Irving,TX,255305,88,Irving city,4837000
+2022,Chesapeake,VA,252431,89,Chesapeake city,5116000
+2022,Glendale,AZ,251740,90,Glendale city,0427820
+2022,Winston-Salem,NC,251395,91,Winston-Salem city,3775000
+2022,Garland,TX,246780,92,Garland city,4829000
+2022,Scottsdale,AZ,242499,93,Scottsdale city,0465000
+2022,Boise,ID,237416,94,Boise City city,1608830
+2022,Arlington,VA,233476,,Arlington County,5103000
+2022,Norfolk,VA,232960,95,Norfolk city,5157000
+2022,Port St. Lucie,FL,232878,96,Port St. Lucie city,1258715
+2022,Spokane,WA,230603,97,Spokane city,5367000
+2022,Santa Clarita,CA,229852,98,Santa Clarita city,0669088
+2022,Richmond,VA,228936,99,Richmond city,5167000
+2022,Fremont,CA,226975,100,Fremont city,0626000
+2022,Hialeah,FL,225281,101,Hialeah city,1230000
+2022,Huntsville,AL,222237,102,Huntsville city,0137000
+2022,Baton Rouge,LA,222044,103,Baton Rouge city,2205000
+2022,Tacoma,WA,221263,104,Tacoma city,5370000
+2022,San Bernardino,CA,221029,105,San Bernardino city,0665000
+2022,Frisco,TX,220399,106,Frisco city,4827684
+2022,Cape Coral,FL,218364,108,Cape Coral city,1210275
+2022,Fayetteville,NC,211271,111,Fayetteville city,3722920
+2022,Des Moines,IA,210530,112,Des Moines city,1921000
+2022,Yonkers,NY,208926,113,Yonkers city,3684000
+2022,Salt Lake City,UT,208818,114,Salt Lake City city,4967000
+2022,McKinney,TX,208584,115,McKinney city,4845744
+2022,Rochester,NY,208102,116,Rochester city,3663000
+2022,Worcester,MA,206772,117,Worcester city,2582000
+2022,Little Rock,AR,203671,118,Little Rock city,0541000
+2022,Mobile,AL,202772,119,Mobile city,0150000
+2022,Columbus,GA,202697,120,Columbus city,1319000
+2022,Augusta,GA,202291,121,Augusta-Richmond County consolidated government (balance),1304204
+2022,Amarillo,TX,201380,125,Amarillo city,4803000
+2022,Grand Rapids,MI,197579,128,Grand Rapids city,2634000
+2022,Montgomery,AL,197141,130,Montgomery city,0151000
+2022,Birmingham,AL,196972,131,Birmingham city,0107000
+2022,Knoxville,TN,196198,132,Knoxville city,4740000
+2022,Huntington Beach,CA,194654,134,Huntington Beach city,0636000
+2022,Providence,RI,190527,135,Providence city,4459000
+2022,Glendale,CA,189697,136,Glendale city,0630000
+2022,Akron,OH,188702,139,Akron city,3901000
+2022,Chattanooga,TN,184962,140,Chattanooga city,4714000
+2022,Fort Lauderdale,FL,184908,141,Fort Lauderdale city,1224000
+2022,Shreveport,LA,180334,145,Shreveport city,2270000
+2022,Paterson,NJ,157410,164,Paterson city,3457000
+2022,Alexandria,VA,154880,169,Alexandria city,5101000
+2022,Charleston,SC,154665,170,Charleston city,4513330
+2022,Springfield,MA,154307,172,Springfield city,2567000
+2022,Kansas City,KS,153678,174,Kansas City city,2036000
+2022,Bridgeport,CT,148906,181,Bridgeport city,0908000
+2022,Savannah,GA,148452,183,Savannah city,1369000
+2022,Rockford,IL,146816,185,Rockford city,1765000
+2022,Syracuse,NY,146196,187,Syracuse city,3673000
+2022,Jackson,MS,145870,188,Jackson city,2836000
+2022,Columbia,SC,139381,197,Columbia city,4516000
+2022,Warren,MI,137178,203,Warren city,2684000
+2022,Elizabeth,NJ,136121,206,Elizabeth city,3421000
+2022,Dayton,OH,135977,207,Dayton city,3921000
+2022,New Haven,CT,134622,211,New Haven city,0952000
+2022,Topeka,KS,125481,226,Topeka city,2071000
+2022,Allentown,PA,125211,227,Allentown city,4202000
+2022,Wilmington,NC,121400,238,Wilmington city,3774440
+2022,Hartford,CT,120823,241,Hartford city,0937000
+2022,Cambridge,MA,119861,245,Cambridge city,2511000
+2022,Berkeley,CA,119217,247,Berkeley city,0606000
+2022,Lowell,MA,118356,249,Lowell city,2537000
+2022,Evansville,IN,115679,254,Evansville city,1822000
+2022,Manchester,NH,115440,257,Manchester city,3345140
+2022,Waterbury,CT,114716,260,Waterbury city,0980000
+2022,Springfield,IL,113156,267,Springfield city,1772000
+2022,Peoria,IL,110814,280,Peoria city,1759000
+2022,Brockton,MA,105123,305,Brockton city,2509000
+2022,South Bend,IN,103228,314,South Bend city,1871000
+2022,Lynn,MA,101218,325,Lynn city,2537490
+2022,New Bedford,MA,100830,326,New Bedford city,2545000
+2022,Albany,NY,100484,330,Albany city,3601000
+2022,Davenport,IA,100412,331,Davenport city,1919000
+2022,Portsmouth,VA,97076,345,Portsmouth city,5164000
+2022,Reading,PA,94926,355,Reading city,4263624
+2022,Fall River,MA,93857,361,Fall River city,2523000
+2022,Erie,PA,93660,364,Erie city,4224000
+2022,Nashua,NH,91089,378,Nashua city,3350260
+2022,Trenton,NJ,89758,384,Trenton city,3474000
+2022,Lawrence,MA,88324,390,Lawrence city,2534550
+2022,Duluth,MN,87740,396,Duluth city,2717000
+2022,Sioux City,IA,85599,413,Sioux City city,1973335
+2022,Warwick,RI,83050,427,Warwick city,4474300
+2022,Somerville,MA,82641,434,Somerville city,2562535
+2022,Frederick,MD,82601,435,Frederick city,2430325
+2022,Flint,MI,79854,452,Flint city,2629000
+2022,Lynchburg,VA,79278,458,Lynchburg city,5147672
+2022,Scranton,PA,75835,489,Scranton city,4269000
+2022,Pawtucket,RI,75575,495,Pawtucket city,4454640
+2022,Wilmington,DE,71844,523,Wilmington city,1077580
+2022,Camden,NJ,70960,531,Camden city,3410000
+2022,St. Joseph,MO,70738,536,St. Joseph city,2964550
+2022,Bayonne,NJ,70071,543,Bayonne city,3403580
+2022,Passaic,NJ,69563,547,Passaic city,3456550
+2022,Canton,OH,69561,548,Canton city,3912000
+2022,Schenectady,NY,68640,555,Schenectady city,3665508
+2022,Portland,ME,68500,556,Portland city,2360545
+2022,Gary,IN,68006,560,Gary city,1827000
+2022,Haverhill,MA,67439,567,Haverhill city,2529405
+2022,Plymouth,MA,64432,,Plymouth town,2502354310
+2022,Utica,NY,63968,603,Utica city,3676540
+2022,Taunton,MA,60089,650,Taunton city,2569170
+2022,Youngstown,OH,59164,662,Youngstown city,3988000
+2022,Dubuque,IA,58895,668,Dubuque city,1922395
+2022,Terre Haute,IN,58313,676,Terre Haute city,1875428
+2022,Springfield,OH,57922,687,Springfield city,3974118
+2022,Hoboken,NJ,57642,693,Hoboken city,3432250
+2022,Lancaster,PA,57235,702,Lancaster city,4241216
+2022,New Brunswick,NJ,56048,717,New Brunswick city,3451210
+2022,Chicopee,MA,55042,733,Chicopee city,2513660
+2022,Galveston,TX,53234,755,Galveston city,4828068
+2022,Troy,NY,50390,799,Troy city,3675484
+2022,Harrisburg,PA,50150,800,Harrisburg city,4232800
+2022,Barnstable,MA,49679,802,Barnstable Town city,2503690
+2022,Middletown,CT,48006,839,Middletown city,0947290
+2022,Binghamton,NY,46939,860,Binghamton city,3606607
+2022,York,PA,44859,899,York city,4287048
+2022,Salem,MA,44648,902,Salem city,2559105
+2022,Concord,NH,44413,909,Concord city,3314200
+2022,Wilkes-Barre,PA,44259,913,Wilkes-Barre city,4285152
+2022,Hagerstown,MD,43653,927,Hagerstown city,2436075
+2022,Saginaw,MI,43460,930,Saginaw city,2670520
+2022,Altoona,PA,43029,936,Altoona city,4202184
+2022,Beverly,MA,42495,947,Beverly city,2505595
+2022,Covington,KY,41031,974,Covington city,2117848
+2022,Annapolis,MD,40623,985,Annapolis city,2401600
+2022,Norwich,CT,39878,1007,Norwich city,0956200
+2022,Chelsea,MA,39536,1022,Chelsea city,2513205
+2022,Quincy,IL,38986,1032,Quincy city,1762367
+2022,Holyoke,MA,37661,1075,Holyoke city,2530840
+2022,New Albany,IN,37388,1080,New Albany city,1852326
+2022,Leavenworth,KS,37023,1091,Leavenworth city,2039000
+2022,Cumberland,RI,36622,,Cumberland town,4400720080
+2022,Andover,MA,36517,,Andover town,2500901465
+2022,North Providence,RI,34053,,North Providence town,4400751760
+2022,Petersburg,VA,33484,1203,Petersburg city,5161832
+2022,Dover,NH,33337,1206,Dover city,3318820
+2022,New Bern,NC,32552,1233,New Bern city,3746340
+2022,Bay City,MI,32258,1246,Bay City city,2606020
+2022,Poughkeepsie,NY,31960,1259,Poughkeepsie city,3659641
+2022,Bangor,ME,31612,1275,Bangor city,2302795
+2022,Gloucester,MA,29967,1326,Gloucester city,2526150
+2022,Easton,PA,29549,1345,Easton city,4221648
+2022,Fredericksburg,VA,28708,1374,Fredericksburg city,5129744
+2022,Newburgh,NY,28600,1378,Newburgh city,3650034
+2022,Danvers,MA,27950,,Danvers town,2500916250
+2022,New London,CT,27934,1410,New London city,0952280
+2022,Williamsport,PA,27503,1431,Williamsport city,4285312
+2022,Wheeling,WV,26394,1499,Wheeling city,5486452
+2022,Auburn,NY,26112,1507,Auburn city,3603078
+2022,Elmira,NY,26077,1510,Elmira city,3624229
+2022,Newport,RI,25030,1573,Newport city,4449960
+2022,Zanesville,OH,24618,1599,Zanesville city,3988084
+2022,Middleborough,MA,24474,,Middleborough town,2502340850
+2022,Burlington,IA,23593,1664,Burlington city,1909550
+2022,Portsmouth,NH,22638,1712,Portsmouth city,3362900
+2022,Carlisle,PA,22136,1749,Carlisle borough,4211272
+2022,Chillicothe,OH,21889,1762,Chillicothe city,3914184
+2022,Lockport,NY,20544,1855,Lockport city,3643082
+2022,Marblehead,MA,20318,,Marblehead town,2500938400
+2022,Augusta,ME,19074,1975,Augusta city,2302100
+2022,Newburyport,MA,18725,2002,Newburyport city,2545245
+2022,Johnstown,PA,18074,2062,Johnstown city,4238288
+2022,Steubenville,OH,17962,2073,Steubenville city,3974608
+2022,East St. Louis,IL,17959,2074,East St. Louis city,1722255
+2022,Cohoes,NY,17877,2082,Cohoes city,3616749
+2022,Oswego,NY,17030,2165,Oswego city,3655574
+2022,Nantucket,MA,14502,,Nantucket town,2501943790
+2022,Natchez,MS,13993,2484,Natchez city,2850440
+2022,Newport,KY,13936,2494,Newport city,2155884
+2022,Pottsville,PA,13125,2607,Pottsville city,4262432
+2022,Madison,IN,12087,2778,Madison city,1845990
+2022,Watervliet,NY,10224,3126,Watervliet city,3678674
+2022,Bath,ME,8805,3440,Bath city,2303355
+2022,Gardiner,ME,6106,4326,Gardiner city,2327085
+2022,Hudson,NY,5836,4446,Hudson city,3635969
+2023,New York,NY,8433834,1,New York city,3651000
+2023,Los Angeles,CA,3848289,2,Los Angeles city,0644000
+2023,Chicago,IL,2698758,3,Chicago city,1714000
+2023,Houston,TX,2345418,4,Houston city,4835000
+2023,Phoenix,AZ,1648671,5,Phoenix city,0455000
+2023,Philadelphia,PA,1565822,6,Philadelphia city,4260000
+2023,San Antonio,TX,1505047,7,San Antonio city,4865000
+2023,San Diego,CA,1388747,8,San Diego city,0666000
+2023,Dallas,TX,1318565,9,Dallas city,4819000
+2023,Jacksonville,FL,996221,10,Jacksonville city,1235000
+2023,Austin,TX,990110,11,Austin city,4805000
+2023,Fort Worth,TX,983882,12,Fort Worth city,4827000
+2023,San Jose,CA,980125,13,San Jose city,0668000
+2023,Columbus,OH,919569,14,Columbus city,3918000
+2023,Charlotte,NC,918270,15,Charlotte city,3712000
+2023,Indianapolis,IN,890112,16,Indianapolis city (balance),1836003
+2023,San Francisco,CA,816926,17,San Francisco city,0667000
+2023,Seattle,WA,759395,18,Seattle city,5363000
+2023,Denver,CO,726763,19,Denver city,0820000
+2023,Oklahoma City,OK,704366,20,Oklahoma City city,4055000
+2023,Nashville,TN,696121,21,Nashville-Davidson metropolitan government (balance),4752006
+2023,Washington,DC,682559,22,Washington city,1150000
+2023,El Paso,TX,682050,23,El Paso city,4824000
+2023,Boston,MA,667453,24,Boston city,2507000
+2023,Las Vegas,NV,665642,25,Las Vegas city,3240000
+2023,Detroit,MI,637452,26,Detroit city,2622000
+2023,Portland,OR,633753,27,Portland city,4159000
+2023,Louisville,KY,633289,28,Louisville/Jefferson County metro government (balance),2148006
+2023,Memphis,TN,615634,29,Memphis city,4748000
+2023,Baltimore,MD,567952,30,Baltimore city,2404000
+2023,Milwaukee,WI,562904,31,Milwaukee city,5553000
+2023,Albuquerque,NM,560284,32,Albuquerque city,3502000
+2023,Fresno,CA,550189,33,Fresno city,0627000
+2023,Tucson,AZ,548213,34,Tucson city,0477000
+2023,Sacramento,CA,530494,35,Sacramento city,0664000
+2023,Atlanta,GA,513206,36,Atlanta city,1304000
+2023,Mesa,AZ,512433,37,Mesa city,0446000
+2023,Kansas City,MO,511549,38,Kansas City city,2938000
+2023,Raleigh,NC,490503,39,Raleigh city,3755000
+2023,Colorado Springs,CO,490094,40,Colorado Springs city,0816000
+2023,Omaha,NE,486784,41,Omaha city,3137000
+2023,Miami,FL,474744,42,Miami city,1245000
+2023,Virginia Beach,VA,453402,43,Virginia Beach city,5182000
+2023,Long Beach,CA,451843,44,Long Beach city,0643000
+2023,Oakland,CA,438301,45,Oakland city,0653000
+2023,Minneapolis,MN,426788,46,Minneapolis city,2743000
+2023,Bakersfield,CA,415043,47,Bakersfield city,0603526
+2023,Tulsa,OK,414177,48,Tulsa city,4075000
+2023,Tampa,FL,410079,49,Tampa city,1271000
+2023,Arlington,TX,400547,50,Arlington city,4804000
+2023,Aurora,CO,399712,51,Aurora city,0804000
+2023,Wichita,KS,397087,52,Wichita city,2079000
+2023,New Orleans,LA,365782,53,New Orleans city,2255000
+2023,Cleveland,OH,363056,54,Cleveland city,3916000
+2023,Anaheim,CA,342196,55,Anaheim city,0602000
+2023,Honolulu,HI,342003,56,Urban Honolulu CDP,1571550
+2023,Henderson,NV,338637,57,Henderson city,3231900
+2023,Orlando,FL,327997,58,Orlando city,1253000
+2023,Lexington,KY,323414,59,Lexington-Fayette urban county,2146027
+2023,Stockton,CA,322353,60,Stockton city,0675000
+2023,Riverside,CA,321596,61,Riverside city,0662000
+2023,Corpus Christi,TX,316883,62,Corpus Christi city,4817000
+2023,Irvine,CA,314442,63,Irvine city,0636770
+2023,Cincinnati,OH,312728,64,Cincinnati city,3915000
+2023,Santa Ana,CA,312247,65,Santa Ana city,0669000
+2023,Newark,NJ,310626,66,Newark city,3451000
+2023,St. Paul,MN,304836,67,St. Paul city,2758000
+2023,Pittsburgh,PA,304508,68,Pittsburgh city,4261000
+2023,Greensboro,NC,303093,69,Greensboro city,3728000
+2023,Jersey City,NJ,297555,70,Jersey City city,3436000
+2023,Lincoln,NE,296221,71,Lincoln city,3128000
+2023,Durham,NC,295264,72,Durham city,3719000
+2023,Plano,TX,293395,73,Plano city,4858016
+2023,Anchorage,AK,286771,74,Anchorage municipality,0203000
+2023,North Las Vegas,NV,286220,75,North Las Vegas city,3251800
+2023,Gilbert,AZ,285423,76,Gilbert town,0427400
+2023,St. Louis,MO,283190,77,St. Louis city,2965000
+2023,Madison,WI,280941,78,Madison city,5548000
+2023,Chandler,AZ,280300,79,Chandler city,0412000
+2023,Chula Vista,CA,275851,80,Chula Vista city,0613392
+2023,Buffalo,NY,275772,81,Buffalo city,3611000
+2023,Reno,NV,275768,82,Reno city,3260600
+2023,Fort Wayne,IN,270181,83,Fort Wayne city,1825000
+2023,Lubbock,TX,267247,84,Lubbock city,4845000
+2023,Toledo,OH,265250,85,Toledo city,3977000
+2023,St. Petersburg,FL,264921,86,St. Petersburg city,1263000
+2023,Laredo,TX,260319,87,Laredo city,4841464
+2023,Irving,TX,257427,88,Irving city,4837000
+2023,Glendale,AZ,254021,89,Glendale city,0427820
+2023,Chesapeake,VA,253782,90,Chesapeake city,5116000
+2023,Winston-Salem,NC,253320,91,Winston-Salem city,3775000
+2023,Port St. Lucie,FL,247573,92,Port St. Lucie city,1258715
+2023,Garland,TX,246232,93,Garland city,4829000
+2023,Scottsdale,AZ,244138,94,Scottsdale city,0465000
+2023,Boise,ID,236297,95,Boise City city,1608830
+2023,Arlington,VA,234369,,Arlington County,5103000
+2023,Norfolk,VA,232862,96,Norfolk city,5157000
+2023,Richmond,VA,230804,97,Richmond city,5167000
+2023,Hialeah,FL,230169,98,Hialeah city,1230000
+2023,Spokane,WA,229957,99,Spokane city,5367000
+2023,Santa Clarita,CA,229837,100,Santa Clarita city,0669088
+2023,Cape Coral,FL,227458,101,Cape Coral city,1210275
+2023,Frisco,TX,226878,102,Frisco city,4827684
+2023,Fremont,CA,226837,103,Fremont city,0626000
+2023,Huntsville,AL,226024,104,Huntsville city,0137000
+2023,Tacoma,WA,224965,105,Tacoma city,5370000
+2023,Baton Rouge,LA,221143,106,Baton Rouge city,2205000
+2023,San Bernardino,CA,221061,107,San Bernardino city,0665000
+2023,McKinney,TX,215834,110,McKinney city,4845744
+2023,Salt Lake City,UT,212428,112,Salt Lake City city,4967000
+2023,Des Moines,IA,210633,113,Des Moines city,1921000
+2023,Fayetteville,NC,209625,114,Fayetteville city,3722920
+2023,Worcester,MA,209554,115,Worcester city,2582000
+2023,Yonkers,NY,209192,116,Yonkers city,3684000
+2023,Rochester,NY,206673,117,Rochester city,3663000
+2023,Little Rock,AR,204625,119,Little Rock city,0541000
+2023,Amarillo,TX,202585,122,Amarillo city,4803000
+2023,Mobile,AL,202114,123,Mobile city,0150000
+2023,Columbus,GA,202073,124,Columbus city,1319000
+2023,Augusta,GA,201408,125,Augusta-Richmond County consolidated government (balance),1304204
+2023,Grand Rapids,MI,197880,129,Grand Rapids city,2634000
+2023,Knoxville,TN,197496,131,Knoxville city,4740000
+2023,Birmingham,AL,197001,132,Birmingham city,0107000
+2023,Montgomery,AL,195923,133,Montgomery city,0151000
+2023,Huntington Beach,CA,193011,134,Huntington Beach city,0636000
+2023,Providence,RI,191987,135,Providence city,4459000
+2023,Akron,OH,188934,138,Akron city,3901000
+2023,Glendale,CA,188309,139,Glendale city,0630000
+2023,Chattanooga,TN,187976,140,Chattanooga city,4714000
+2023,Fort Lauderdale,FL,187796,141,Fort Lauderdale city,1224000
+2023,Shreveport,LA,178152,150,Shreveport city,2270000
+2023,Paterson,NJ,159570,164,Paterson city,3457000
+2023,Charleston,SC,156771,171,Charleston city,4513330
+2023,Alexandria,VA,155798,173,Alexandria city,5101000
+2023,Kansas City,KS,154817,174,Kansas City city,2036000
+2023,Springfield,MA,154032,175,Springfield city,2567000
+2023,Bridgeport,CT,150117,180,Bridgeport city,0908000
+2023,Savannah,GA,148704,182,Savannah city,1369000
+2023,Rockford,IL,146578,189,Rockford city,1765000
+2023,Syracuse,NY,145716,191,Syracuse city,3673000
+2023,Jackson,MS,143623,194,Jackson city,2836000
+2023,Columbia,SC,141370,195,Columbia city,4516000
+2023,Elizabeth,NJ,139052,201,Elizabeth city,3421000
+2023,Warren,MI,136870,207,Warren city,2684000
+2023,New Haven,CT,135993,209,New Haven city,0952000
+2023,Dayton,OH,135989,210,Dayton city,3921000
+2023,Allentown,PA,125586,229,Allentown city,4202000
+2023,Topeka,KS,125509,230,Topeka city,2071000
+2023,Wilmington,NC,123607,233,Wilmington city,3774440
+2023,Cambridge,MA,121186,243,Cambridge city,2511000
+2023,Hartford,CT,121137,245,Hartford city,0937000
+2023,Berkeley,CA,119717,247,Berkeley city,0606000
+2023,Lowell,MA,118857,249,Lowell city,2537000
+2023,Evansville,IN,115632,258,Evansville city,1822000
+2023,Manchester,NH,115577,260,Manchester city,3345140
+2023,Waterbury,CT,115186,261,Waterbury city,0980000
+2023,Springfield,IL,112977,270,Springfield city,1772000
+2023,Peoria,IL,110719,286,Peoria city,1759000
+2023,Brockton,MA,105541,307,Brockton city,2509000
+2023,South Bend,IN,103534,315,South Bend city,1871000
+2023,Lynn,MA,102020,325,Lynn city,2537490
+2023,Albany,NY,101160,330,Albany city,3601000
+2023,New Bedford,MA,101139,331,New Bedford city,2545000
+2023,Davenport,IA,100296,335,Davenport city,1919000
+2023,Portsmouth,VA,97030,351,Portsmouth city,5164000
+2023,Reading,PA,95205,357,Reading city,4263624
+2023,Fall River,MA,94437,361,Fall River city,2523000
+2023,Erie,PA,92946,371,Erie city,4224000
+2023,Nashua,NH,91085,381,Nashua city,3350260
+2023,Trenton,NJ,90583,384,Trenton city,3474000
+2023,Lawrence,MA,88899,396,Lawrence city,2534550
+2023,Duluth,MN,87781,401,Duluth city,2717000
+2023,Sioux City,IA,86257,411,Sioux City city,1973335
+2023,Frederick,MD,86083,413,Frederick city,2430325
+2023,Somerville,MA,83258,430,Somerville city,2562535
+2023,Warwick,RI,83101,433,Warwick city,4474300
+2023,Lynchburg,VA,79769,459,Lynchburg city,5147672
+2023,Flint,MI,79632,460,Flint city,2629000
+2023,Pawtucket,RI,75901,496,Pawtucket city,4454640
+2023,Scranton,PA,75821,497,Scranton city,4269000
+2023,Wilmington,DE,72189,525,Wilmington city,1077580
+2023,Bayonne,NJ,71737,529,Bayonne city,3403580
+2023,Camden,NJ,71465,535,Camden city,3410000
+2023,St. Joseph,MO,70892,542,St. Joseph city,2964550
+2023,Passaic,NJ,70312,546,Passaic city,3456550
+2023,Portland,ME,69461,552,Portland city,2360545
+2023,Canton,OH,69205,557,Canton city,3912000
+2023,Schenectady,NY,68638,563,Schenectady city,3665508
+2023,Haverhill,MA,67961,571,Haverhill city,2529405
+2023,Gary,IN,67665,572,Gary city,1827000
+2023,Plymouth,MA,65914,,Plymouth town,2502354310
+2023,Utica,NY,63524,613,Utica city,3676540
+2023,Taunton,MA,61228,642,Taunton city,2569170
+2023,Youngstown,OH,59073,672,Youngstown city,3988000
+2023,Dubuque,IA,58885,675,Dubuque city,1922395
+2023,Terre Haute,IN,58442,684,Terre Haute city,1875428
+2023,Springfield,OH,58276,689,Springfield city,3974118
+2023,Hoboken,NJ,58131,694,Hoboken city,3432250
+2023,Lancaster,PA,57172,710,Lancaster city,4241216
+2023,New Brunswick,NJ,56407,721,New Brunswick city,3451210
+2023,Chicopee,MA,55339,737,Chicopee city,2513660
+2023,Galveston,TX,53411,760,Galveston city,4828068
+2023,Troy,NY,50560,798,Troy city,3675484
+2023,Harrisburg,PA,50242,805,Harrisburg city,4232800
+2023,Barnstable,MA,50117,807,Barnstable Town city,2503690
+2023,Middletown,CT,48038,843,Middletown city,0947290
+2023,Binghamton,NY,46568,871,Binghamton city,3606607
+2023,Salem,MA,45427,893,Salem city,2559105
+2023,York,PA,44974,901,York city,4287048
+2023,Concord,NH,44527,915,Concord city,3314200
+2023,Wilkes-Barre,PA,44363,920,Wilkes-Barre city,4285152
+2023,Hagerstown,MD,43714,931,Hagerstown city,2436075
+2023,Saginaw,MI,43171,943,Saginaw city,2670520
+2023,Beverly,MA,42819,948,Beverly city,2505595
+2023,Altoona,PA,42771,950,Altoona city,4202184
+2023,Covington,KY,41264,980,Covington city,2117848
+2023,Annapolis,MD,40470,1002,Annapolis city,2401600
+2023,Norwich,CT,39934,1022,Norwich city,0956200
+2023,Chelsea,MA,39568,1030,Chelsea city,2513205
+2023,Quincy,IL,38999,1044,Quincy city,1762367
+2023,Holyoke,MA,37919,1083,Holyoke city,2530840
+2023,New Albany,IN,37286,1099,New Albany city,1852326
+2023,Leavenworth,KS,37051,1107,Leavenworth city,2039000
+2023,Cumberland,RI,36868,,Cumberland town,4400720080
+2023,Andover,MA,36782,,Andover town,2500901465
+2023,North Providence,RI,34274,,North Providence town,4400751760
+2023,New Bern,NC,33784,1201,New Bern city,3746340
+2023,Dover,NH,33473,1214,Dover city,3318820
+2023,Petersburg,VA,33316,1219,Petersburg city,5161832
+2023,Bangor,ME,32495,1249,Bangor city,2302795
+2023,Bay City,MI,32161,1267,Bay City city,2606020
+2023,Poughkeepsie,NY,31843,1279,Poughkeepsie city,3659641
+2023,Easton,PA,30328,1329,Easton city,4221648
+2023,Gloucester,MA,30203,1338,Gloucester city,2526150
+2023,Fredericksburg,VA,29180,1365,Fredericksburg city,5129744
+2023,Newburgh,NY,28454,1393,Newburgh city,3650034
+2023,Danvers,MA,28133,,Danvers town,2500916250
+2023,New London,CT,28035,1419,New London city,0952280
+2023,Williamsport,PA,27598,1446,Williamsport city,4285312
+2023,Wheeling,WV,26168,1518,Wheeling city,5486452
+2023,Elmira,NY,26071,1521,Elmira city,3624229
+2023,Auburn,NY,25981,1525,Auburn city,3603078
+2023,Middleborough,MA,24696,,Middleborough town,2502340850
+2023,Zanesville,OH,24657,1613,Zanesville city,3988084
+2023,Newport,RI,24595,1620,Newport city,4449960
+2023,Burlington,IA,23599,1677,Burlington city,1909550
+2023,Portsmouth,NH,22731,1726,Portsmouth city,3362900
+2023,Carlisle,PA,22376,1749,Carlisle borough,4211272
+2023,Chillicothe,OH,21884,1776,Chillicothe city,3914184
+2023,Marblehead,MA,20454,,Marblehead town,2500938400
+2023,Lockport,NY,20420,1875,Lockport city,3643082
+2023,Augusta,ME,19179,1982,Augusta city,2302100
+2023,Newburyport,MA,18869,2009,Newburyport city,2545245
+2023,Cohoes,NY,18287,2059,Cohoes city,3616749
+2023,Steubenville,OH,18058,2077,Steubenville city,3974608
+2023,Johnstown,PA,17930,2091,Johnstown city,4238288
+2023,East St. Louis,IL,17909,2094,East St. Louis city,1722255
+2023,Oswego,NY,16965,2184,Oswego city,3655574
+2023,Nantucket,MA,14562,,Nantucket town,2501943790
+2023,Natchez,MS,14117,2487,Natchez city,2850440
+2023,Newport,KY,13877,2516,Newport city,2155884
+2023,Pottsville,PA,13154,2624,Pottsville city,4262432
+2023,Madison,IN,12164,2777,Madison city,1845990
+2023,Watervliet,NY,10209,3142,Watervliet city,3678674
+2023,Bath,ME,8853,3452,Bath city,2303355
+2023,Gardiner,ME,6170,4324,Gardiner city,2327085
+2023,Hudson,NY,5765,4494,Hudson city,3635969
+2024,New York,NY,8596825,1,New York city,3651000
+2024,Los Angeles,CA,3872710,2,Los Angeles city,0644000
+2024,Chicago,IL,2726332,3,Chicago city,1714000
+2024,Houston,TX,2385800,4,Houston city,4835000
+2024,Phoenix,AZ,1662324,5,Phoenix city,0455000
+2024,Philadelphia,PA,1572735,6,Philadelphia city,4260000
+2024,San Antonio,TX,1534063,7,San Antonio city,4865000
+2024,San Diego,CA,1400232,8,San Diego city,0666000
+2024,Dallas,TX,1331299,9,Dallas city,4819000
+2024,Jacksonville,FL,1009370,10,Jacksonville city,1235000
+2024,Fort Worth,TX,1008605,11,Fort Worth city,4827000
+2024,Austin,TX,998607,12,Austin city,4805000
+2024,San Jose,CA,987831,13,San Jose city,0668000
+2024,Charlotte,NC,944053,14,Charlotte city,3712000
+2024,Columbus,OH,930700,15,Columbus city,3918000
+2024,Indianapolis,IN,899274,16,Indianapolis city (balance),1836003
+2024,San Francisco,CA,820945,17,San Francisco city,0667000
+2024,Seattle,WA,773205,18,Seattle city,5363000
+2024,Denver,CO,741591,19,Denver city,0820000
+2024,Oklahoma City,OK,713745,20,Oklahoma City city,4055000
+2024,Nashville,TN,711830,21,Nashville-Davidson metropolitan government (balance),4752006
+2024,Washington,DC,691310,22,Washington city,1150000
+2024,El Paso,TX,685231,23,El Paso city,4824000
+2024,Las Vegas,NV,675152,24,Las Vegas city,3240000
+2024,Boston,MA,674311,25,Boston city,2507000
+2024,Detroit,MI,644035,26,Detroit city,2622000
+2024,Louisville,KY,641189,27,Louisville/Jefferson County metro government (balance),2148006
+2024,Portland,OR,634402,28,Portland city,4159000
+2024,Memphis,TN,614222,29,Memphis city,4748000
+2024,Baltimore,MD,570053,30,Baltimore city,2404000
+2024,Milwaukee,WI,563322,31,Milwaukee city,5553000
+2024,Albuquerque,NM,558878,32,Albuquerque city,3502000
+2024,Fresno,CA,555075,33,Fresno city,0627000
+2024,Tucson,AZ,550633,34,Tucson city,0477000
+2024,Sacramento,CA,534834,35,Sacramento city,0664000
+2024,Atlanta,GA,520760,36,Atlanta city,1304000
+2024,Kansas City,MO,516539,37,Kansas City city,2938000
+2024,Mesa,AZ,514789,38,Mesa city,0446000
+2024,Raleigh,NC,499017,39,Raleigh city,3755000
+2024,Colorado Springs,CO,492455,40,Colorado Springs city,0816000
+2024,Omaha,NE,489247,41,Omaha city,3137000
+2024,Miami,FL,483419,42,Miami city,1245000
+2024,Virginia Beach,VA,453763,43,Virginia Beach city,5182000
+2024,Long Beach,CA,451575,44,Long Beach city,0643000
+2024,Oakland,CA,440173,45,Oakland city,0653000
+2024,Minneapolis,MN,430125,46,Minneapolis city,2743000
+2024,Bakersfield,CA,419344,47,Bakersfield city,0603526
+2024,Tulsa,OK,416182,48,Tulsa city,4075000
+2024,Tampa,FL,412981,49,Tampa city,1271000
+2024,Aurora,CO,408325,50,Aurora city,0804000
+2024,Arlington,TX,403348,51,Arlington city,4804000
+2024,Wichita,KS,399763,52,Wichita city,2079000
+2024,New Orleans,LA,363477,53,New Orleans city,2255000
+2024,Cleveland,OH,363336,54,Cleveland city,3916000
+2024,Henderson,NV,347910,55,Henderson city,3231900
+2024,Anaheim,CA,342688,56,Anaheim city,0602000
+2024,Honolulu,HI,342391,57,Urban Honolulu CDP,1571550
+2024,Orlando,FL,332655,58,Orlando city,1253000
+2024,Lexington,KY,327071,59,Lexington-Fayette urban county,2146027
+2024,Stockton,CA,324643,60,Stockton city,0675000
+2024,Riverside,CA,323379,61,Riverside city,0662000
+2024,Newark,NJ,320162,62,Newark city,3451000
+2024,Irvine,CA,317865,63,Irvine city,0636770
+2024,Corpus Christi,TX,317147,64,Corpus Christi city,4817000
+2024,Cincinnati,OH,314855,65,Cincinnati city,3915000
+2024,Santa Ana,CA,314799,66,Santa Ana city,0669000
+2024,St. Paul,MN,306760,67,St. Paul city,2758000
+2024,Pittsburgh,PA,306719,68,Pittsburgh city,4261000
+2024,Greensboro,NC,306355,69,Greensboro city,3728000
+2024,Durham,NC,300834,70,Durham city,3719000
+2024,Jersey City,NJ,300723,71,Jersey City city,3436000
+2024,Lincoln,NE,299265,72,Lincoln city,3128000
+2024,Plano,TX,293395,73,Plano city,4858016
+2024,North Las Vegas,NV,292321,74,North Las Vegas city,3251800
+2024,Anchorage,AK,287369,75,Anchorage municipality,0203000
+2024,Gilbert,AZ,287133,76,Gilbert town,0427400
+2024,Madison,WI,284278,77,Madison city,5548000
+2024,Reno,NV,280646,78,Reno city,3260600
+2024,St. Louis,MO,280445,79,St. Louis city,2965000
+2024,Chandler,AZ,280014,80,Chandler city,0412000
+2024,Chula Vista,CA,276747,81,Chula Vista city,0613392
+2024,Buffalo,NY,275322,82,Buffalo city,3611000
+2024,Fort Wayne,IN,273030,83,Fort Wayne city,1825000
+2024,Lubbock,TX,270226,84,Lubbock city,4845000
+2024,Laredo,TX,268740,85,Laredo city,4841464
+2024,St. Petersburg,FL,265855,86,St. Petersburg city,1263000
+2024,Toledo,OH,264385,87,Toledo city,3977000
+2024,Port St. Lucie,FL,258931,88,Port St. Lucie city,1258715
+2024,Irving,TX,258637,89,Irving city,4837000
+2024,Glendale,AZ,256776,90,Glendale city,0427820
+2024,Winston-Salem,NC,255646,91,Winston-Salem city,3775000
+2024,Chesapeake,VA,254770,92,Chesapeake city,5116000
+2024,Garland,TX,251034,93,Garland city,4829000
+2024,Scottsdale,AZ,244686,94,Scottsdale city,0465000
+2024,Arlington,VA,239687,,Arlington County,5103000
+2024,Boise,ID,237730,95,Boise City city,1608830
+2024,Frisco,TX,235159,96,Frisco city,4827684
+2024,Richmond,VA,234807,97,Richmond city,5167000
+2024,Hialeah,FL,233178,98,Hialeah city,1230000
+2024,Cape Coral,FL,233108,99,Cape Coral city,1210275
+2024,Norfolk,VA,231105,100,Norfolk city,5157000
+2024,Huntsville,AL,230347,101,Huntsville city,0137000
+2024,Spokane,WA,230288,102,Spokane city,5367000
+2024,Santa Clarita,CA,229361,103,Santa Clarita city,0669088
+2024,Tacoma,WA,227909,104,Tacoma city,5370000
+2024,McKinney,TX,227497,105,McKinney city,4845744
+2024,Fremont,CA,226738,106,Fremont city,0626000
+2024,San Bernardino,CA,222163,107,San Bernardino city,0665000
+2024,Baton Rouge,LA,221540,108,Baton Rouge city,2205000
+2024,Salt Lake City,UT,217834,111,Salt Lake City city,4967000
+2024,Des Moines,IA,212277,113,Des Moines city,1921000
+2024,Worcester,MA,211946,114,Worcester city,2582000
+2024,Yonkers,NY,211546,115,Yonkers city,3684000
+2024,Fayetteville,NC,209047,117,Fayetteville city,3722920
+2024,Rochester,NY,206080,119,Rochester city,3663000
+2024,Little Rock,AR,206014,120,Little Rock city,0541000
+2024,Amarillo,TX,203513,122,Amarillo city,4803000
+2024,Columbus,GA,202072,124,Columbus city,1319000
+2024,Augusta,GA,201979,125,Augusta-Richmond County consolidated government (balance),1304204
+2024,Mobile,AL,201612,126,Mobile city,0150000
+2024,Grand Rapids,MI,199388,128,Grand Rapids city,2634000
+2024,Knoxville,TN,199084,129,Knoxville city,4740000
+2024,Birmingham,AL,196789,132,Birmingham city,0107000
+2024,Montgomery,AL,195872,133,Montgomery city,0151000
+2024,Providence,RI,194242,134,Providence city,4459000
+2024,Huntington Beach,CA,192619,135,Huntington Beach city,0636000
+2024,Chattanooga,TN,192010,137,Chattanooga city,4714000
+2024,Akron,OH,189332,139,Akron city,3901000
+2024,Fort Lauderdale,FL,188692,140,Fort Lauderdale city,1224000
+2024,Glendale,CA,187947,141,Glendale city,0630000
+2024,Shreveport,LA,176960,153,Shreveport city,2270000
+2024,Paterson,NJ,161737,164,Paterson city,3457000
+2024,Alexandria,VA,159367,168,Alexandria city,5101000
+2024,Charleston,SC,158791,169,Charleston city,4513330
+2024,Kansas City,KS,157195,173,Kansas City city,2036000
+2024,Springfield,MA,154390,176,Springfield city,2567000
+2024,Bridgeport,CT,151415,180,Bridgeport city,0908000
+2024,Savannah,GA,150080,182,Savannah city,1369000
+2024,Rockford,IL,147098,190,Rockford city,1765000
+2024,Syracuse,NY,145402,193,Syracuse city,3673000
+2024,Columbia,SC,144133,195,Columbia city,4516000
+2024,Jackson,MS,142042,196,Jackson city,2836000
+2024,Elizabeth,NJ,141555,197,Elizabeth city,3421000
+2024,New Haven,CT,137888,208,New Haven city,0952000
+2024,Warren,MI,137132,210,Warren city,2684000
+2024,Dayton,OH,136224,213,Dayton city,3921000
+2024,Allentown,PA,125808,230,Allentown city,4202000
+2024,Topeka,KS,125677,231,Topeka city,2071000
+2024,Wilmington,NC,125438,232,Wilmington city,3774440
+2024,Hartford,CT,121841,244,Hartford city,0937000
+2024,Cambridge,MA,121837,245,Cambridge city,2511000
+2024,Berkeley,CA,120665,248,Berkeley city,0606000
+2024,Lowell,MA,120095,250,Lowell city,2537000
+2024,Manchester,NH,116183,264,Manchester city,3345140
+2024,Evansville,IN,115907,266,Evansville city,1822000
+2024,Waterbury,CT,115501,267,Waterbury city,0980000
+2024,Springfield,IL,112996,281,Springfield city,1772000
+2024,Peoria,IL,110940,291,Peoria city,1759000
+2024,Brockton,MA,106190,309,Brockton city,2509000
+2024,Lynn,MA,103762,319,Lynn city,2537490
+2024,South Bend,IN,103411,323,South Bend city,1871000
+2024,New Bedford,MA,101624,332,New Bedford city,2545000
+2024,Albany,NY,101295,334,Albany city,3601000
+2024,Davenport,IA,100467,336,Davenport city,1919000
+2024,Portsmouth,VA,96845,353,Portsmouth city,5164000
+2024,Reading,PA,95708,359,Reading city,4263624
+2024,Fall River,MA,95033,366,Fall River city,2523000
+2024,Erie,PA,92287,378,Erie city,4224000
+2024,Nashua,NH,91921,380,Nashua city,3350260
+2024,Trenton,NJ,91310,382,Trenton city,3474000
+2024,Lawrence,MA,89493,396,Lawrence city,2534550
+2024,Frederick,MD,89346,397,Frederick city,2430325
+2024,Duluth,MN,88129,407,Duluth city,2717000
+2024,Sioux City,IA,86444,414,Sioux City city,1973335
+2024,Somerville,MA,84088,432,Somerville city,2562535
+2024,Warwick,RI,83422,436,Warwick city,4474300
+2024,Lynchburg,VA,80316,461,Lynchburg city,5147672
+2024,Flint,MI,79590,467,Flint city,2629000
+2024,Pawtucket,RI,76869,493,Pawtucket city,4454640
+2024,Scranton,PA,75681,504,Scranton city,4269000
+2024,Bayonne,NJ,74013,523,Bayonne city,3403580
+2024,Wilmington,DE,73179,525,Wilmington city,1077580
+2024,Camden,NJ,71679,540,Camden city,3410000
+2024,Passaic,NJ,71317,543,Passaic city,3456550
+2024,St. Joseph,MO,71104,546,St. Joseph city,2964550
+2024,Portland,ME,69752,556,Portland city,2360545
+2024,Schenectady,NY,69270,562,Schenectady city,3665508
+2024,Canton,OH,69125,564,Canton city,3912000
+2024,Haverhill,MA,68416,568,Haverhill city,2529405
+2024,Gary,IN,67559,574,Gary city,1827000
+2024,Plymouth,MA,66934,,Plymouth town,2502354310
+2024,Utica,NY,63288,623,Utica city,3676540
+2024,Taunton,MA,62207,639,Taunton city,2569170
+2024,Dubuque,IA,58823,687,Dubuque city,1922395
+2024,Youngstown,OH,58779,689,Youngstown city,3988000
+2024,Hoboken,NJ,58742,690,Hoboken city,3432250
+2024,Springfield,OH,58615,694,Springfield city,3974118
+2024,Terre Haute,IN,58530,696,Terre Haute city,1875428
+2024,Lancaster,PA,58151,701,Lancaster city,4241216
+2024,New Brunswick,NJ,57001,723,New Brunswick city,3451210
+2024,Chicopee,MA,55291,746,Chicopee city,2513660
+2024,Galveston,TX,53605,761,Galveston city,4828068
+2024,Troy,NY,50676,807,Troy city,3675484
+2024,Harrisburg,PA,50559,809,Harrisburg city,4232800
+2024,Barnstable,MA,50068,820,Barnstable Town city,2503690
+2024,Middletown,CT,48447,850,Middletown city,0947290
+2024,Binghamton,NY,46529,880,Binghamton city,3606607
+2024,Salem,MA,45417,903,Salem city,2559105
+2024,York,PA,45054,913,York city,4287048
+2024,Concord,NH,44573,923,Concord city,3314200
+2024,Wilkes-Barre,PA,44454,927,Wilkes-Barre city,4285152
+2024,Hagerstown,MD,44107,937,Hagerstown city,2436075
+2024,Beverly,MA,43276,950,Beverly city,2505595
+2024,Saginaw,MI,43015,955,Saginaw city,2670520
+2024,Altoona,PA,42595,969,Altoona city,4202184
+2024,Covington,KY,41645,985,Covington city,2117848
+2024,Annapolis,MD,40492,1015,Annapolis city,2401600
+2024,Chelsea,MA,40174,1025,Chelsea city,2513205
+2024,Norwich,CT,40033,1034,Norwich city,0956200
+2024,Quincy,IL,38853,1062,Quincy city,1762367
+2024,Holyoke,MA,38028,1096,Holyoke city,2530840
+2024,New Albany,IN,37568,1110,New Albany city,1852326
+2024,Cumberland,RI,37450,,Cumberland town,4400720080
+2024,Leavenworth,KS,37242,1117,Leavenworth city,2039000
+2024,Andover,MA,37060,,Andover town,2500901465
+2024,North Providence,RI,34720,,North Providence town,4400751760
+2024,New Bern,NC,34210,1206,New Bern city,3746340
+2024,Petersburg,VA,34030,1210,Petersburg city,5161832
+2024,Dover,NH,33903,1217,Dover city,3318820
+2024,Bangor,ME,32523,1263,Bangor city,2302795
+2024,Poughkeepsie,NY,32248,1273,Poughkeepsie city,3659641
+2024,Bay City,MI,32023,1285,Bay City city,2606020
+2024,Gloucester,MA,30544,1339,Gloucester city,2526150
+2024,Easton,PA,30399,1346,Easton city,4221648
+2024,Fredericksburg,VA,29985,1359,Fredericksburg city,5129744
+2024,Danvers,MA,29217,,Danvers town,2500916250
+2024,Newburgh,NY,28413,1412,Newburgh city,3650034
+2024,New London,CT,28021,1433,New London city,0952280
+2024,Williamsport,PA,27493,1459,Williamsport city,4285312
+2024,Elmira,NY,26130,1534,Elmira city,3624229
+2024,Wheeling,WV,26002,1539,Wheeling city,5486452
+2024,Auburn,NY,25948,1544,Auburn city,3603078
+2024,Middleborough,MA,24986,,Middleborough town,2502340850
+2024,Zanesville,OH,24860,1618,Zanesville city,3988084
+2024,Newport,RI,24412,1648,Newport city,4449960
+2024,Burlington,IA,23452,1693,Burlington city,1909550
+2024,Portsmouth,NH,22892,1730,Portsmouth city,3362900
+2024,Carlisle,PA,22625,1744,Carlisle borough,4211272
+2024,Chillicothe,OH,21789,1802,Chillicothe city,3914184
+2024,Marblehead,MA,20598,,Marblehead town,2500938400
+2024,Lockport,NY,20343,1900,Lockport city,3643082
+2024,Augusta,ME,19180,1998,Augusta city,2302100
+2024,Newburyport,MA,19180,1998,Newburyport city,2545245
+2024,Cohoes,NY,18511,2056,Cohoes city,3616749
+2024,Steubenville,OH,18010,2100,Steubenville city,3974608
+2024,East St. Louis,IL,17941,2104,East St. Louis city,1722255
+2024,Johnstown,PA,17809,2118,Johnstown city,4238288
+2024,Oswego,NY,16971,2200,Oswego city,3655574
+2024,Natchez,MS,14785,2416,Natchez city,2850440
+2024,Nantucket,MA,14713,,Nantucket town,2501943790
+2024,Newport,KY,13845,2541,Newport city,2155884
+2024,Pottsville,PA,13173,2634,Pottsville city,4262432
+2024,Madison,IN,12206,2788,Madison city,1845990
+2024,Watervliet,NY,10249,3143,Watervliet city,3678674
+2024,Bath,ME,8820,3495,Bath city,2303355
+2024,Gardiner,ME,6166,4345,Gardiner city,2327085
+2024,Hudson,NY,5721,4525,Hudson city,3635969
+2025,New York,NY,8584629,1,New York city,3651000
+2025,Los Angeles,CA,3869089,2,Los Angeles city,0644000
+2025,Chicago,IL,2731585,3,Chicago city,1714000
+2025,Houston,TX,2397315,4,Houston city,4835000
+2025,Phoenix,AZ,1665481,5,Phoenix city,0455000
+2025,Philadelphia,PA,1574281,6,Philadelphia city,4260000
+2025,San Antonio,TX,1548422,7,San Antonio city,4865000
+2025,San Diego,CA,1406106,8,San Diego city,0666000
+2025,Dallas,TX,1329491,9,Dallas city,4819000
+2025,Fort Worth,TX,1028117,10,Fort Worth city,4827000
+2025,Jacksonville,FL,1017689,11,Jacksonville city,1235000
+2025,Austin,TX,1002632,12,Austin city,4805000
+2025,San Jose,CA,989814,13,San Jose city,0668000
+2025,Charlotte,NC,964784,14,Charlotte city,3712000
+2025,Columbus,OH,938396,15,Columbus city,3918000
+2025,Indianapolis,IN,901116,16,Indianapolis city (balance),1836003
+2025,San Francisco,CA,826079,17,San Francisco city,0667000
+2025,Seattle,WA,784777,18,Seattle city,5363000
+2025,Denver,CO,740613,19,Denver city,0820000
+2025,Nashville,TN,721074,20,Nashville-Davidson metropolitan government (balance),4752006
+2025,Oklahoma City,OK,719849,21,Oklahoma City city,4055000
+2025,Washington,DC,693645,22,Washington city,1150000
+2025,El Paso,TX,683012,23,El Paso city,4824000
+2025,Las Vegas,NV,679817,24,Las Vegas city,3240000
+2025,Boston,MA,672973,25,Boston city,2507000
+2025,Detroit,MI,649095,26,Detroit city,2622000
+2025,Louisville,KY,641962,27,Louisville/Jefferson County metro government (balance),2148006
+2025,Portland,OR,635109,28,Portland city,4159000
+2025,Memphis,TN,609647,29,Memphis city,4748000
+2025,Baltimore,MD,569997,30,Baltimore city,2404000
+2025,Milwaukee,WI,562407,31,Milwaukee city,5553000
+2025,Albuquerque,NM,556588,32,Albuquerque city,3502000
+2025,Fresno,CA,555549,33,Fresno city,0627000
+2025,Tucson,AZ,548371,34,Tucson city,0477000
+2025,Sacramento,CA,536449,35,Sacramento city,0664000
+2025,Atlanta,GA,529110,36,Atlanta city,1304000
+2025,Kansas City,MO,521220,37,Kansas City city,2938000
+2025,Mesa,AZ,513656,38,Mesa city,0446000
+2025,Raleigh,NC,506306,39,Raleigh city,3755000
+2025,Colorado Springs,CO,494743,40,Colorado Springs city,0816000
+2025,Miami,FL,489812,41,Miami city,1245000
+2025,Omaha,NE,488797,42,Omaha city,3137000
+2025,Virginia Beach,VA,453737,43,Virginia Beach city,5182000
+2025,Long Beach,CA,450469,44,Long Beach city,0643000
+2025,Oakland,CA,440838,45,Oakland city,0653000
+2025,Minneapolis,MN,430324,46,Minneapolis city,2743000
+2025,Bakersfield,CA,422165,47,Bakersfield city,0603526
+2025,Tulsa,OK,416209,48,Tulsa city,4075000
+2025,Tampa,FL,413554,49,Tampa city,1271000
+2025,Aurora,CO,410053,50,Aurora city,0804000
+2025,Arlington,TX,402134,51,Arlington city,4804000
+2025,Wichita,KS,400987,52,Wichita city,2079000
+2025,Cleveland,OH,363608,53,Cleveland city,3916000
+2025,New Orleans,LA,362154,54,New Orleans city,2255000
+2025,Henderson,NV,353289,55,Henderson city,3231900
+2025,Honolulu,HI,341868,56,Urban Honolulu CDP,1571550
+2025,Anaheim,CA,341008,57,Anaheim city,0602000
+2025,Orlando,FL,333888,58,Orlando city,1253000
+2025,Lexington,KY,329751,59,Lexington-Fayette urban county,2146027
+2025,Stockton,CA,324597,60,Stockton city,0675000
+2025,Newark,NJ,323808,61,Newark city,3451000
+2025,Riverside,CA,323057,62,Riverside city,0662000
+2025,Irvine,CA,318764,63,Irvine city,0636770
+2025,Corpus Christi,TX,317247,64,Corpus Christi city,4817000
+2025,Santa Ana,CA,315586,65,Santa Ana city,0669000
+2025,Cincinnati,OH,314367,66,Cincinnati city,3915000
+2025,Greensboro,NC,308667,67,Greensboro city,3728000
+2025,Pittsburgh,PA,307632,68,Pittsburgh city,4261000
+2025,St. Paul,MN,306684,69,St. Paul city,2758000
+2025,Durham,NC,305561,70,Durham city,3719000
+2025,Jersey City,NJ,302013,71,Jersey City city,3436000
+2025,Lincoln,NE,301522,72,Lincoln city,3128000
+2025,North Las Vegas,NV,296653,73,North Las Vegas city,3251800
+2025,Plano,TX,293028,74,Plano city,4858016
+2025,Gilbert,AZ,287285,75,Gilbert town,0427400
+2025,Anchorage,AK,287155,76,Anchorage municipality,0203000
+2025,Madison,WI,286233,77,Madison city,5548000
+2025,Reno,NV,283621,78,Reno city,3260600
+2025,Chandler,AZ,278748,79,Chandler city,0412000
+2025,St. Louis,MO,278144,80,St. Louis city,2965000
+2025,Chula Vista,CA,275533,81,Chula Vista city,0613392
+2025,Fort Wayne,IN,275203,82,Fort Wayne city,1825000
+2025,Buffalo,NY,274613,83,Buffalo city,3611000
+2025,Lubbock,TX,273071,84,Lubbock city,4845000
+2025,Laredo,TX,269515,85,Laredo city,4841464
+2025,Port St. Lucie,FL,268062,86,Port St. Lucie city,1258715
+2025,St. Petersburg,FL,264033,87,St. Petersburg city,1263000
+2025,Toledo,OH,263423,88,Toledo city,3977000
+2025,Glendale,AZ,260572,89,Glendale city,0427820
+2025,Winston-Salem,NC,257271,90,Winston-Salem city,3775000
+2025,Irving,TX,257076,91,Irving city,4837000
+2025,Chesapeake,VA,255332,92,Chesapeake city,5116000
+2025,Garland,TX,249625,93,Garland city,4829000
+2025,Arlington,VA,243931,,Arlington County,5103000
+2025,Scottsdale,AZ,243006,94,Scottsdale city,0465000
+2025,Boise,ID,238429,95,Boise City city,1608830
+2025,Richmond,VA,237257,96,Richmond city,5167000
+2025,Frisco,TX,236955,97,Frisco city,4827684
+2025,Cape Coral,FL,236264,98,Cape Coral city,1210275
+2025,McKinney,TX,236001,99,McKinney city,4845744
+2025,Huntsville,AL,233627,100,Huntsville city,0137000
+2025,Norfolk,VA,231013,101,Norfolk city,5157000
+2025,Hialeah,FL,230968,102,Hialeah city,1230000
+2025,Spokane,WA,230783,103,Spokane city,5367000
+2025,Tacoma,WA,229816,104,Tacoma city,5370000
+2025,Santa Clarita,CA,228430,105,Santa Clarita city,0669088
+2025,Fremont,CA,226442,106,Fremont city,0626000
+2025,Baton Rouge,LA,222795,107,Baton Rouge city,2205000
+2025,San Bernardino,CA,222044,108,San Bernardino city,0665000
+2025,Salt Lake City,UT,218428,111,Salt Lake City city,4967000
+2025,Worcester,MA,213862,113,Worcester city,2582000
+2025,Yonkers,NY,212603,115,Yonkers city,3684000
+2025,Des Moines,IA,212086,116,Des Moines city,1921000
+2025,Fayetteville,NC,209120,118,Fayetteville city,3722920
+2025,Little Rock,AR,206427,119,Little Rock city,0541000
+2025,Rochester,NY,206108,120,Rochester city,3663000
+2025,Amarillo,TX,205130,121,Amarillo city,4803000
+2025,Columbus,GA,202171,124,Columbus city,1319000
+2025,Knoxville,TN,202021,125,Knoxville city,4740000
+2025,Augusta,GA,201999,126,Augusta-Richmond County consolidated government (balance),1304204
+2025,Grand Rapids,MI,201183,127,Grand Rapids city,2634000
+2025,Mobile,AL,200824,129,Mobile city,0150000
+2025,Birmingham,AL,195893,132,Birmingham city,0107000
+2025,Providence,RI,195310,133,Providence city,4459000
+2025,Montgomery,AL,195300,134,Montgomery city,0151000
+2025,Chattanooga,TN,194144,135,Chattanooga city,4714000
+2025,Huntington Beach,CA,191451,137,Huntington Beach city,0636000
+2025,Akron,OH,189691,139,Akron city,3901000
+2025,Fort Lauderdale,FL,188677,141,Fort Lauderdale city,1224000
+2025,Glendale,CA,187160,142,Glendale city,0630000
+2025,Shreveport,LA,175902,153,Shreveport city,2270000
+2025,Paterson,NJ,161793,165,Paterson city,3457000
+2025,Alexandria,VA,160662,167,Alexandria city,5101000
+2025,Charleston,SC,159423,168,Charleston city,4513330
+2025,Kansas City,KS,157805,170,Kansas City city,2036000
+2025,Springfield,MA,154702,176,Springfield city,2567000
+2025,Bridgeport,CT,152273,179,Bridgeport city,0908000
+2025,Savannah,GA,149440,184,Savannah city,1369000
+2025,Rockford,IL,147384,192,Rockford city,1765000
+2025,Columbia,SC,147035,193,Columbia city,4516000
+2025,Syracuse,NY,144896,196,Syracuse city,3673000
+2025,Elizabeth,NJ,141675,199,Elizabeth city,3421000
+2025,Jackson,MS,141196,202,Jackson city,2836000
+2025,New Haven,CT,138774,206,New Haven city,0952000
+2025,Warren,MI,137138,213,Warren city,2684000
+2025,Dayton,OH,136688,214,Dayton city,3921000
+2025,Wilmington,NC,126809,230,Wilmington city,3774440
+2025,Allentown,PA,126044,231,Allentown city,4202000
+2025,Topeka,KS,125795,232,Topeka city,2071000
+2025,Cambridge,MA,122588,244,Cambridge city,2511000
+2025,Hartford,CT,121981,249,Hartford city,0937000
+2025,Berkeley,CA,121911,250,Berkeley city,0606000
+2025,Lowell,MA,119971,255,Lowell city,2537000
+2025,Manchester,NH,116818,263,Manchester city,3345140
+2025,Evansville,IN,116176,266,Evansville city,1822000
+2025,Waterbury,CT,115771,267,Waterbury city,0980000
+2025,Springfield,IL,112989,283,Springfield city,1772000
+2025,Peoria,IL,110920,291,Peoria city,1759000
+2025,Brockton,MA,106134,310,Brockton city,2509000
+2025,Lynn,MA,104236,322,Lynn city,2537490
+2025,South Bend,IN,103201,325,South Bend city,1871000
+2025,New Bedford,MA,101834,331,New Bedford city,2545000
+2025,Albany,NY,101698,333,Albany city,3601000
+2025,Davenport,IA,100358,341,Davenport city,1919000
+2025,Portsmouth,VA,96777,357,Portsmouth city,5164000
+2025,Reading,PA,95832,364,Reading city,4263624
+2025,Fall River,MA,95298,367,Fall River city,2523000
+2025,Nashua,NH,92435,377,Nashua city,3350260
+2025,Frederick,MD,92059,379,Frederick city,2430325
+2025,Erie,PA,91838,382,Erie city,4224000
+2025,Trenton,NJ,91506,383,Trenton city,3474000
+2025,Lawrence,MA,89320,402,Lawrence city,2534550
+2025,Duluth,MN,88330,410,Duluth city,2717000
+2025,Sioux City,IA,86356,420,Sioux City city,1973335
+2025,Somerville,MA,84211,435,Somerville city,2562535
+2025,Warwick,RI,84187,436,Warwick city,4474300
+2025,Lynchburg,VA,81347,459,Lynchburg city,5147672
+2025,Flint,MI,79306,469,Flint city,2629000
+2025,Pawtucket,RI,77065,496,Pawtucket city,4454640
+2025,Scranton,PA,75514,513,Scranton city,4269000
+2025,Bayonne,NJ,74744,521,Bayonne city,3403580
+2025,Wilmington,DE,73512,529,Wilmington city,1077580
+2025,Camden,NJ,71430,547,Camden city,3410000
+2025,Passaic,NJ,71337,548,Passaic city,3456550
+2025,St. Joseph,MO,71001,551,St. Joseph city,2964550
+2025,Portland,ME,69911,557,Portland city,2360545
+2025,Schenectady,NY,69471,563,Schenectady city,3665508
+2025,Canton,OH,69001,568,Canton city,3912000
+2025,Haverhill,MA,68361,572,Haverhill city,2529405
+2025,Plymouth,MA,67846,,Plymouth town,2502354310
+2025,Gary,IN,67289,583,Gary city,1827000
+2025,Utica,NY,62978,636,Utica city,3676540
+2025,Taunton,MA,62522,643,Taunton city,2569170
+2025,Dubuque,IA,59148,688,Dubuque city,1922395
+2025,Hoboken,NJ,59027,689,Hoboken city,3432250
+2025,Youngstown,OH,58832,692,Youngstown city,3988000
+2025,Terre Haute,IN,58764,698,Terre Haute city,1875428
+2025,Lancaster,PA,58366,704,Lancaster city,4241216
+2025,Springfield,OH,58281,706,Springfield city,3974118
+2025,New Brunswick,NJ,57133,727,New Brunswick city,3451210
+2025,Chicopee,MA,55310,747,Chicopee city,2513660
+2025,Galveston,TX,53636,768,Galveston city,4828068
+2025,Troy,NY,50912,804,Troy city,3675484
+2025,Harrisburg,PA,50522,813,Harrisburg city,4232800
+2025,Barnstable,MA,50101,818,Barnstable Town city,2503690
+2025,Middletown,CT,48439,854,Middletown city,0947290
+2025,Binghamton,NY,46418,885,Binghamton city,3606607
+2025,Salem,MA,45381,916,Salem city,2559105
+2025,York,PA,45342,917,York city,4287048
+2025,Concord,NH,44597,932,Concord city,3314200
+2025,Wilkes-Barre,PA,44523,935,Wilkes-Barre city,4285152
+2025,Hagerstown,MD,44228,941,Hagerstown city,2436075
+2025,Beverly,MA,43363,955,Beverly city,2505595
+2025,Saginaw,MI,42863,964,Saginaw city,2670520
+2025,Altoona,PA,42347,981,Altoona city,4202184
+2025,Covington,KY,41847,992,Covington city,2117848
+2025,Annapolis,MD,40634,1024,Annapolis city,2401600
+2025,Chelsea,MA,40130,1038,Chelsea city,2513205
+2025,Norwich,CT,40001,1040,Norwich city,0956200
+2025,Quincy,IL,38918,1068,Quincy city,1762367
+2025,Holyoke,MA,38023,1105,Holyoke city,2530840
+2025,Cumberland,RI,37615,,Cumberland town,4400720080
+2025,New Albany,IN,37463,1116,New Albany city,1852326
+2025,Andover,MA,37014,,Andover town,2500901465
+2025,Leavenworth,KS,37012,1127,Leavenworth city,2039000
+2025,North Providence,RI,34833,,North Providence town,4400751760
+2025,New Bern,NC,34724,1198,New Bern city,3746340
+2025,Dover,NH,34623,1205,Dover city,3318820
+2025,Petersburg,VA,33734,1237,Petersburg city,5161832
+2025,Bangor,ME,32518,1271,Bangor city,2302795
+2025,Poughkeepsie,NY,32499,1273,Poughkeepsie city,3659641
+2025,Bay City,MI,31868,1299,Bay City city,2606020
+2025,Gloucester,MA,30627,1341,Gloucester city,2526150
+2025,Easton,PA,30402,1351,Easton city,4221648
+2025,Fredericksburg,VA,30393,1352,Fredericksburg city,5129744
+2025,Danvers,MA,29211,,Danvers town,2500916250
+2025,Newburgh,NY,28059,1439,Newburgh city,3650034
+2025,New London,CT,28003,1442,New London city,0952280
+2025,Williamsport,PA,27384,1470,Williamsport city,4285312
+2025,Elmira,NY,26089,1549,Elmira city,3624229
+2025,Auburn,NY,25947,1552,Auburn city,3603078
+2025,Wheeling,WV,25680,1572,Wheeling city,5486452
+2025,Middleborough,MA,25149,,Middleborough town,2502340850
+2025,Zanesville,OH,25138,1612,Zanesville city,3988084
+2025,Newport,RI,24251,1656,Newport city,4449960
+2025,Burlington,IA,23336,1706,Burlington city,1909550
+2025,Portsmouth,NH,23028,1731,Portsmouth city,3362900
+2025,Carlisle,PA,22693,1750,Carlisle borough,4211272
+2025,Chillicothe,OH,21815,1809,Chillicothe city,3914184
+2025,Marblehead,MA,20583,,Marblehead town,2500938400
+2025,Lockport,NY,20248,1927,Lockport city,3643082
+2025,Augusta,ME,19155,2011,Augusta city,2302100
+2025,Newburyport,MA,19148,2012,Newburyport city,2545245
+2025,Cohoes,NY,18518,2067,Cohoes city,3616749
+2025,Steubenville,OH,17922,2117,Steubenville city,3974608
+2025,East St. Louis,IL,17682,2140,East St. Louis city,1722255
+2025,Johnstown,PA,17654,2145,Johnstown city,4238288
+2025,Oswego,NY,17024,2208,Oswego city,3655574
+2025,Natchez,MS,14880,2418,Natchez city,2850440
+2025,Nantucket,MA,14758,,Nantucket town,2501943790
+2025,Newport,KY,13998,2530,Newport city,2155884
+2025,Pottsville,PA,13170,2651,Pottsville city,4262432
+2025,Madison,IN,12304,2784,Madison city,1845990
+2025,Watervliet,NY,10242,3159,Watervliet city,3678674
+2025,Bath,ME,8835,3507,Bath city,2303355
+2025,Gardiner,ME,6206,4346,Gardiner city,2327085
+2025,Hudson,NY,5721,4546,Hudson city,3635969

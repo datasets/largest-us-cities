@@ -1,0 +1,873 @@
+{
+  "name": "largest-us-cities",
+  "title": "Largest US Cities by Population since 1790",
+  "description": "The 100 largest US cities at every census since 1790, with rank, population and land area, plus yearly estimates. St. Louis, the fourth largest in 1900, has lost two-thirds of its people since 1950.",
+  "keywords": [
+    "largest us cities",
+    "us cities by population",
+    "us city population history",
+    "largest cities in the united states",
+    "historical population of us cities",
+    "top 100 us cities",
+    "city population 1790 to 2020",
+    "biggest cities in america",
+    "shrinking cities",
+    "us census cities",
+    "city population estimates"
+  ],
+  "licenses": [
+    {
+      "name": "US-PD",
+      "title": "US Public Domain",
+      "path": "https://www.law.cornell.edu/uscode/text/17/105"
+    }
+  ],
+  "sources": [
+    {
+      "title": "US Census Bureau, Population of the 100 Largest Cities and Other Urban Places in the United States: 1790 to 1990 (Working Paper 27)",
+      "path": "https://www.census.gov/library/working-papers/1998/demo/POP-twps0027.html"
+    },
+    {
+      "title": "US Census Bureau, TIGERweb: 2000, 2010 and 2020 census counts of places",
+      "path": "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer"
+    },
+    {
+      "title": "US Census Bureau, City and Town Population Totals",
+      "path": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "annual",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 600,
+    "gate": {
+      "minRows": 2154,
+      "key": [
+        "year",
+        "city",
+        "state"
+      ],
+      "maxKeyLoss": 0,
+      "dateField": "year",
+      "resources": {
+        "data/annual-estimates.csv": {
+          "minRows": 1590,
+          "key": [
+            "year",
+            "city",
+            "state"
+          ],
+          "maxKeyLoss": 30,
+          "dateField": "year"
+        },
+        "data/cities.csv": {
+          "minRows": 277,
+          "key": [
+            "city",
+            "state"
+          ],
+          "maxKeyLoss": 0,
+          "dateField": "latest_year"
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "path": "data/census-top-100.csv",
+      "name": "census-top-100",
+      "title": "The 100 largest US cities at each census, 1790 to 2020",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "city",
+          "state"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Census year. All census dates fall in that year, on 1 April since 1930."
+          },
+          {
+            "name": "rank",
+            "type": "integer",
+            "description": "Rank by population at that census. Tied places share a rank.",
+            "constraints": {
+              "minimum": 1,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "city",
+            "type": "string",
+            "description": "City name today, the same at every census."
+          },
+          {
+            "name": "state",
+            "type": "string",
+            "description": "Two-letter code of the state the city is in today.",
+            "constraints": {
+              "pattern": "[A-Z]{2}"
+            }
+          },
+          {
+            "name": "population",
+            "type": "integer",
+            "description": "People counted within the city's boundaries at the time.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "land_area_sq_miles",
+            "type": "number",
+            "description": "Land area in square miles. Blank before 1910.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "name_as_published",
+            "type": "string",
+            "description": "Name, legal type and state as the Census Bureau printed them, slips included."
+          },
+          {
+            "name": "fips",
+            "type": "string",
+            "description": "Census place code today (state and place, seven digits; ten digits, with the county, for New England towns). Blank for places that no longer exist."
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/annual-estimates.csv",
+      "name": "annual-estimates",
+      "title": "Yearly population estimates since 2020",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "city",
+          "state"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year of the estimate, at 1 July."
+          },
+          {
+            "name": "city",
+            "type": "string",
+            "description": "City name, as in the census file."
+          },
+          {
+            "name": "state",
+            "type": "string",
+            "description": "Two-letter code of the state the city is in today.",
+            "constraints": {
+              "pattern": "[A-Z]{2}"
+            }
+          },
+          {
+            "name": "population",
+            "type": "integer",
+            "description": "Estimated population on 1 July.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "rank",
+            "type": "integer",
+            "description": "Rank among all US incorporated places and Honolulu. Blank for New England towns and Arlington, Virginia.",
+            "constraints": {
+              "minimum": 1
+            }
+          },
+          {
+            "name": "name_as_published",
+            "type": "string",
+            "description": "Name as the Census Bureau prints it."
+          },
+          {
+            "name": "fips",
+            "type": "string",
+            "description": "Census place code today (state and place, seven digits; ten digits, with the county, for New England towns)."
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/cities.csv",
+      "name": "cities",
+      "title": "Every city that has ever been in the top 100, with its peak",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "city",
+          "state"
+        ],
+        "fields": [
+          {
+            "name": "city",
+            "type": "string",
+            "description": "City name today, or the last name of a place that no longer exists."
+          },
+          {
+            "name": "state",
+            "type": "string",
+            "description": "Two-letter code of the state the city is in today.",
+            "constraints": {
+              "pattern": "[A-Z]{2}"
+            }
+          },
+          {
+            "name": "fips",
+            "type": "string",
+            "description": "Census place code today (state and place, seven digits; ten digits, with the county, for New England towns). Blank for places that no longer exist."
+          },
+          {
+            "name": "first_census",
+            "type": "year",
+            "description": "First census at which it was in the top 100."
+          },
+          {
+            "name": "last_census",
+            "type": "year",
+            "description": "Latest census at which it was in the top 100."
+          },
+          {
+            "name": "censuses_on_list",
+            "type": "integer",
+            "description": "Number of censuses at which it was in the top 100, out of 24.",
+            "constraints": {
+              "minimum": 1,
+              "maximum": 24
+            }
+          },
+          {
+            "name": "best_rank",
+            "type": "integer",
+            "description": "Highest rank it has held.",
+            "constraints": {
+              "minimum": 1,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "peak_census",
+            "type": "year",
+            "description": "Census with its highest count, whether or not it was in the top 100 then."
+          },
+          {
+            "name": "peak_population",
+            "type": "integer",
+            "description": "Population at that census.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "latest_population",
+            "type": "integer",
+            "description": "Latest yearly estimate. Blank for places that no longer exist and those with no estimate.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "latest_year",
+            "type": "year",
+            "description": "Year of the latest estimate."
+          },
+          {
+            "name": "change_from_peak_pct",
+            "type": "number",
+            "description": "Change from the peak census to the latest estimate, %. Positive if the city has grown since."
+          },
+          {
+            "name": "merged_into",
+            "type": "string",
+            "description": "City that absorbed it, for places that no longer exist."
+          },
+          {
+            "name": "merged_year",
+            "type": "year",
+            "description": "Year it was absorbed."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "former-giants",
+      "title": "Five big American cities have lost more than half their people",
+      "description": "How far the population of each city has fallen from its highest census count, for cities that once passed 500,000 and are down by at least a tenth. St. Louis, Detroit, Cleveland, Pittsburgh and Buffalo all peaked in 1950. Their borders have hardly moved since, so they have lost people, not land.",
+      "resources": [
+        "cities"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 440,
+        "transform": [
+          {
+            "calculate": "toNumber(datum.peak_population)",
+            "as": "peak"
+          },
+          {
+            "calculate": "toNumber(datum.latest_population)",
+            "as": "now"
+          },
+          {
+            "calculate": "isDate(datum.peak_census) ? utcyear(datum.peak_census) : toNumber(datum.peak_census)",
+            "as": "peak_year"
+          },
+          {
+            "filter": "datum.peak >= 500000 && datum.now > 0"
+          },
+          {
+            "calculate": "100 * (1 - datum.now / datum.peak)",
+            "as": "loss"
+          },
+          {
+            "filter": "datum.loss >= 10"
+          },
+          {
+            "calculate": "'−' + format(datum.loss, '.0f') + '% (' + (datum.peak >= 1000000 ? format(datum.peak / 1000000, '.1f') + ' million' : format(round(datum.peak / 1000) * 1000, ',')) + ' → ' + (datum.now >= 1000000 ? format(datum.now / 1000000, '.1f') + ' million' : format(round(datum.now / 1000) * 1000, ',')) + ')'",
+            "as": "label"
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "city",
+            "type": "nominal",
+            "title": null,
+            "sort": {
+              "field": "loss",
+              "order": "descending"
+            },
+            "axis": {
+              "ticks": false,
+              "domain": false,
+              "labelFontSize": 12
+            }
+          },
+          "x": {
+            "field": "loss",
+            "type": "quantitative",
+            "title": "Fall from the city's highest census count, %",
+            "scale": {
+              "domain": [
+                0,
+                100
+              ]
+            },
+            "axis": {
+              "values": [
+                0,
+                25,
+                50,
+                75,
+                100
+              ],
+              "grid": false
+            }
+          },
+          "tooltip": [
+            {
+              "field": "city",
+              "title": "City"
+            },
+            {
+              "field": "peak_year",
+              "title": "Peak census"
+            },
+            {
+              "field": "peak",
+              "title": "Population at the peak",
+              "format": ","
+            },
+            {
+              "field": "now",
+              "title": "Latest estimate",
+              "format": ","
+            },
+            {
+              "field": "loss",
+              "title": "Fall, %",
+              "format": ".1f"
+            }
+          ]
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "bar",
+              "height": {
+                "band": 0.7
+              }
+            },
+            "encoding": {
+              "color": {
+                "condition": {
+                  "test": "datum.loss > 50",
+                  "value": "#111827"
+                },
+                "value": "#b6bcc6"
+              }
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 6,
+              "fontSize": 11,
+              "color": "#4b5563"
+            },
+            "encoding": {
+              "text": {
+                "field": "label"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "top-ten",
+      "title": "Only three of the ten biggest US cities of 1900 are still in the top ten",
+      "description": "The ten largest cities at the 1900 and 2020 censuses, with each newcomer's rank in 1900 and each leaver's rank in 2020. New York, Chicago and Philadelphia are on both lists. The other seven in 2020 are all in Texas, California or Arizona; Phoenix, San Diego and San Jose were not even in the top 100 in 1900.",
+      "resources": [
+        "census-top-100"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 400,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "filter": "datum.yr == 1900 || datum.yr == 2020"
+          },
+          {
+            "calculate": "toNumber(datum.rank)",
+            "as": "rk"
+          },
+          {
+            "calculate": "datum.yr == 1900 ? datum.rk : 0",
+            "as": "a"
+          },
+          {
+            "calculate": "datum.yr == 2020 ? datum.rk : 0",
+            "as": "b"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "a",
+                "as": "r1900"
+              },
+              {
+                "op": "max",
+                "field": "b",
+                "as": "r2020"
+              }
+            ],
+            "groupby": [
+              "city",
+              "state"
+            ]
+          },
+          {
+            "filter": "datum.rk <= 10"
+          },
+          {
+            "calculate": "datum.r1900 > 0 && datum.r1900 <= 10 && datum.r2020 > 0 && datum.r2020 <= 10",
+            "as": "stayed"
+          },
+          {
+            "calculate": "datum.yr == 1900 ? 0.42 : 0.58",
+            "as": "x"
+          },
+          {
+            "calculate": "datum.yr == 1900 ? datum.rk + '  ' + datum.city + (datum.stayed ? '' : datum.r2020 ? ', ' + (datum.r2020 + ((datum.r2020 % 100 >= 11 && datum.r2020 % 100 <= 13) ? 'th' : datum.r2020 % 10 == 1 ? 'st' : datum.r2020 % 10 == 2 ? 'nd' : datum.r2020 % 10 == 3 ? 'rd' : 'th')) + ' in 2020' : ', not in top 100') : datum.rk + '  ' + datum.city + (datum.stayed ? '' : datum.r1900 ? ', ' + (datum.r1900 + ((datum.r1900 % 100 >= 11 && datum.r1900 % 100 <= 13) ? 'th' : datum.r1900 % 10 == 1 ? 'st' : datum.r1900 % 10 == 2 ? 'nd' : datum.r1900 % 10 == 3 ? 'rd' : 'th')) + ' in 1900' : ', not in top 100')",
+            "as": "label"
+          }
+        ],
+        "layer": [
+          {
+            "transform": [
+              {
+                "filter": "datum.stayed"
+              }
+            ],
+            "mark": {
+              "type": "line",
+              "color": "#111827",
+              "strokeWidth": 2,
+              "point": {
+                "color": "#111827",
+                "size": 45
+              }
+            },
+            "encoding": {
+              "x": {
+                "field": "x",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    0,
+                    1
+                  ],
+                  "nice": false
+                },
+                "axis": null
+              },
+              "y": {
+                "field": "rk",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    0,
+                    10.4
+                  ],
+                  "reverse": true,
+                  "nice": false,
+                  "zero": false
+                },
+                "axis": null
+              },
+              "detail": [
+                {
+                  "field": "city"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "!datum.stayed"
+              }
+            ],
+            "mark": {
+              "type": "point",
+              "filled": true,
+              "color": "#b6bcc6",
+              "size": 45,
+              "opacity": 1
+            },
+            "encoding": {
+              "x": {
+                "field": "x",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    0,
+                    1
+                  ],
+                  "nice": false
+                },
+                "axis": null
+              },
+              "y": {
+                "field": "rk",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    0,
+                    10.4
+                  ],
+                  "reverse": true,
+                  "nice": false,
+                  "zero": false
+                },
+                "axis": null
+              },
+              "tooltip": [
+                {
+                  "field": "city",
+                  "title": "City"
+                },
+                {
+                  "field": "yr",
+                  "title": "Census",
+                  "format": "d"
+                },
+                {
+                  "field": "rk",
+                  "title": "Rank"
+                },
+                {
+                  "field": "population",
+                  "title": "Population",
+                  "format": ",",
+                  "type": "quantitative"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr == 1900"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "dx": -10,
+              "fontSize": 13,
+              "baseline": "middle"
+            },
+            "encoding": {
+              "x": {
+                "field": "x",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    0,
+                    1
+                  ],
+                  "nice": false
+                },
+                "axis": null
+              },
+              "y": {
+                "field": "rk",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    0,
+                    10.4
+                  ],
+                  "reverse": true,
+                  "nice": false,
+                  "zero": false
+                },
+                "axis": null
+              },
+              "text": {
+                "field": "label"
+              },
+              "color": {
+                "condition": {
+                  "test": "datum.stayed",
+                  "value": "#111827"
+                },
+                "value": "#6b7280"
+              },
+              "tooltip": [
+                {
+                  "field": "city",
+                  "title": "City"
+                },
+                {
+                  "field": "yr",
+                  "title": "Census",
+                  "format": "d"
+                },
+                {
+                  "field": "rk",
+                  "title": "Rank"
+                },
+                {
+                  "field": "population",
+                  "title": "Population",
+                  "format": ",",
+                  "type": "quantitative"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr == 2020"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 10,
+              "fontSize": 13,
+              "baseline": "middle"
+            },
+            "encoding": {
+              "x": {
+                "field": "x",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    0,
+                    1
+                  ],
+                  "nice": false
+                },
+                "axis": null
+              },
+              "y": {
+                "field": "rk",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    0,
+                    10.4
+                  ],
+                  "reverse": true,
+                  "nice": false,
+                  "zero": false
+                },
+                "axis": null
+              },
+              "text": {
+                "field": "label"
+              },
+              "color": {
+                "condition": {
+                  "test": "datum.stayed",
+                  "value": "#111827"
+                },
+                "value": "#6b7280"
+              },
+              "tooltip": [
+                {
+                  "field": "city",
+                  "title": "City"
+                },
+                {
+                  "field": "yr",
+                  "title": "Census",
+                  "format": "d"
+                },
+                {
+                  "field": "rk",
+                  "title": "Rank"
+                },
+                {
+                  "field": "population",
+                  "title": "Population",
+                  "format": ",",
+                  "type": "quantitative"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr == 1900 && datum.rk == 1"
+              },
+              {
+                "calculate": "0.1",
+                "as": "top"
+              },
+              {
+                "calculate": "'1900 census'",
+                "as": "h"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "dx": -10,
+              "fontSize": 13,
+              "fontWeight": "bold",
+              "color": "#111827",
+              "baseline": "middle"
+            },
+            "encoding": {
+              "x": {
+                "field": "x",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    0,
+                    1
+                  ],
+                  "nice": false
+                },
+                "axis": null
+              },
+              "y": {
+                "field": "top",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "h"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr == 2020 && datum.rk == 1"
+              },
+              {
+                "calculate": "0.1",
+                "as": "top"
+              },
+              {
+                "calculate": "'2020 census'",
+                "as": "h"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 10,
+              "fontSize": 13,
+              "fontWeight": "bold",
+              "color": "#111827",
+              "baseline": "middle"
+            },
+            "encoding": {
+              "x": {
+                "field": "x",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    0,
+                    1
+                  ],
+                  "nice": false
+                },
+                "axis": null
+              },
+              "y": {
+                "field": "top",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "h"
+              }
+            }
+          }
+        ],
+        "config": {
+          "view": {
+            "stroke": null
+          }
+        }
+      }
+    }
+  ]
+}
