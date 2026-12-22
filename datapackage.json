@@ -357,7 +357,8 @@
             "title": null,
             "sort": {
               "field": "loss",
-              "order": "descending"
+              "order": "descending",
+              "op": "max"
             },
             "axis": {
               "ticks": false,
