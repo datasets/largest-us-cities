@@ -29,9 +29,11 @@ DataHub's [city populations worldwide](https://datahub.io/core/population-city),
 ## Caveats
 
 - **City limits, not metro areas.** Each count uses the borders of the time.
-- **Mergers make sudden jumps.** New York went from 1.5 million in 1890 to 3.4 million in 1900 after taking in Brooklyn, until then the fourth-largest city. Philadelphia absorbed five of its neighbours on this list in 1854. Jacksonville, Nashville and Indianapolis jump in 1970, Lexington by 1980 and Louisville in 2010, after joining with their counties. For Nashville, Indianapolis and Louisville, the figures leave out towns inside the county that kept their own government.
+- **Mergers make sudden jumps.** New York went from 1.5 million in 1890 to 3.4 million in 1900 after taking in Brooklyn, until then the fourth-largest city. Philadelphia absorbed five of its neighbours on this list in 1854. Jacksonville, Nashville and Indianapolis jump in 1970, Columbus (Georgia) and Lexington by 1980, Augusta in 2000 and Louisville in 2010, after joining with their counties. For Nashville, Indianapolis and Louisville, the figures leave out towns inside the county that kept their own government.
+- **Three merged cities differ from other Bureau tables.** Louisville's 2020 count adds two parts that the Bureau lists separately, 246,161 and 386,884. In its [2000 ranking](https://www.census.gov/data/tables/2000/dec/phc-t-05.html), Nashville (569,891), Indianapolis (791,926) and Augusta (199,775) are 1% to 4% higher than here, so Nashville is 22nd there and 25th here, and a few cities are one place higher here than there.
+- **Missing means outside the top 100,** not empty. Yearly ranks leave out unincorporated places such as Arlington, so they can differ by one or two from the census ranks.
 - **Not every place was a city.** Early lists include New England towns, boroughs and districts such as Northern Liberties, next to Philadelphia. From 1950 they include a few unincorporated places: Honolulu, Arlington (Virginia), Metairie (Louisiana) and Paradise (Nevada). Metairie and Paradise have no yearly estimates.
-- **Honolulu's fall after 2000 is a redrawn boundary**, and it is left out before 1960, when Hawaii was not yet a state. San Francisco is missing in 1850 because its returns burned.
+- **Honolulu's fall from 2000 to 2010 is a redrawn boundary**, and it is left out before 1960, when Hawaii was not yet a state. San Francisco is missing in 1850 because its returns burned.
 - **Estimates are not counts.** The Bureau revises all years since 2020 with each release. A few figures before 1870 are its own later estimates too.
 
 ## Source and licence
